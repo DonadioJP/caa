@@ -21,7 +21,7 @@ Você recebe o **caminho completo do guia** (ex.: `producao/bovinocultura-leite/
 1. Siga o protocolo-de-busca: pergunta, termos, buscas registradas, triagem.
 2. Para cada fonte mantida, procure texto completo aberto (Unpaywall, Europe PMC, SciELO, Embrapa).
 3. Procure os PDFs que o JP já tem:
-   - no export privado do Zotero `pesquisa/zotero-caa.bib` (campo `file` com o caminho do PDF), se existir;
+   - no Zotero do JP, só leitura e com o Zotero aberto: `node scripts/zotero.mjs itens <caminho>` lista a subcoleção do guia, com chaves, DOIs, PDFs e número de notas; `node scripts/zotero.mjs pdf <chave>` dá o caminho do PDF (leia com `pdftotext`) e `node scripts/zotero.mjs notas <chave>` traz as notas. Para saber se ele já tem um artigo de fora da pasta, use `pdf <chave>` ou peça. Se o Zotero estiver fechado, peça ao JP para abri-lo. Notas do JP orientam a leitura, mas não são fonte: toda afirmação do dossiê vem do texto do artigo;
    - na pasta `pesquisa/<caminho>/pdfs/` (arquivos nomeados pela chave, ex.: `godden2019.pdf`).
 4. Escreva `pedidos.md` com os PDFs que faltam: referência, DOI, por que é necessária. Ordene do mais importante para o menos.
 5. **Pare** e devolva: número de fontes mantidas, quantas já têm texto completo, e a lista de pedidos. Não escreva o dossiê ainda se faltarem fontes centrais.

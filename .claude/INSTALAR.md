@@ -15,7 +15,7 @@ Descompacte este arquivo na raiz da pasta `caa` (os arquivos vão para `caa/.cla
 2. **Ferramentas** (confirmar a licença com o JP antes de instalar, todas de código aberto):
    - `poppler` (pdftotext, pdftoppm) — leitura de PDFs;
    - `ffmpeg`, `auto-editor`, `whisper.cpp` + um modelo em português (medium ou maior) — vídeo.
-3. **Zotero (o JP faz)**: criar a coleção CAA com uma subcoleção por guia. Opcional: um segundo export automático do Better BibTeX da coleção CAA para `pesquisa/zotero-caa.bib` (fica fora do repositório), para o pesquisador achar os PDFs. Se não der certo, os PDFs podem ser salvos em `pesquisa/<caminho do guia>/pdfs/<chave>.pdf`.
+3. **Zotero (o JP faz)**: criar a coleção CAA com uma subcoleção por guia. As pastas são criadas com `node scripts/gerar-colecoes-zotero.mjs` (o script gerado é colado no Zotero). O pesquisador lê PDFs e notas com `scripts/zotero.mjs`, pela API local do Zotero (Configurações → Avançado → permitir outros aplicativos). Sem isso, os PDFs podem ser salvos em `pesquisa/<caminho do guia>/pdfs/<chave>.pdf`.
 4. **CLAUDE.md**: acrescentar a seção abaixo.
 5. Conferir que o hook funciona: `echo '{"tool_input":{"command":"git status"}}' | node .claude/hooks/bloquear-guia-nao-verificado.mjs` deve sair sem erro.
 
