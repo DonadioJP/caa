@@ -97,3 +97,13 @@ Produtores rurais no celular, com sinal fraco. Páginas leves, nada que dependa 
 ## Pendências
 
 A lista atualizada fica no fim do `README.md`. O modelo de guia está completo (Caderno de Campo no fim da página, tabela de referências com achado principal, Exemplo real, Árvore de decisão, Resumo em PDF).
+
+## Produção de guias (agentes)
+
+Guias são produzidos por agentes em `.claude/agents/`, com skills em `.claude/skills/`:
+`/pesquisar <guia>` → checagem 1 do JP (dossiê) → `/escrever <guia>` → checagem 2 do JP → `/publicar <guia>`. Vídeo: `/editar-video <guia>`.
+
+- Todo conteúdo factual de um guia vem do dossiê aprovado em `pesquisa/<caminho>/dossie.md`. Nada de conhecimento próprio.
+- Só o JP aprova dossiês e guias.
+- `pesquisa/` e `videos/` são privados.
+- Um hook bloqueia o commit de guias publicados sem verificação aprovada. Guias isentos: `.claude/hooks/isentos.txt`.

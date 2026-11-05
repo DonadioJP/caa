@@ -226,6 +226,8 @@ O **painel de produção** em `/painel/` compara os guias planejados (em `taxono
 
 ## Novo guia, passo a passo
 
+Com os agentes: `/pesquisar <guia>`, depois `/escrever <guia>`, depois `/publicar <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
+
 1. Crie a pasta na seção certa, com o nome do slug planejado.
 2. Copie `guia.mdx` de um guia existente e preencha.
 3. Adicione as referências no Zotero (vão para `biblioteca.bib` sozinhas).
