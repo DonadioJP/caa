@@ -4,3 +4,5 @@ dist/
 .DS_Store
 pesquisa/
 videos/
+# Arquivos por subcoleção do Better BibTeX: só o biblioteca.bib é usado
+bibliografia/biblioteca-*.bib
