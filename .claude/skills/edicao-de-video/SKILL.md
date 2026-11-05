@@ -22,7 +22,7 @@ videos/                    (fora do repositório público, no .gitignore)
 
 ```bash
 ffmpeg -i videos/brutos/<guia>.mp4 -ar 16000 -ac 1 -c:a pcm_s16le videos/trabalho/<guia>/audio.wav
-whisper-cli -m <modelo ggml-medium ou maior> -l pt -ovtt -otxt -f videos/trabalho/<guia>/audio.wav
+whisper-cli -m "$LOCALAPPDATA/Programs/whisper.cpp/models/ggml-large-v3-turbo.bin" -l pt -ovtt -otxt -f videos/trabalho/<guia>/audio.wav
 ```
 
 A transcrição com marcas de tempo é o mapa do vídeo: é com ela que você encontra erros e trechos.

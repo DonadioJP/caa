@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Hook PreToolUse (Bash): bloqueia `git commit` de guias publicados (sem `rascunho: true`)
+ * Hook PreToolUse (Bash e PowerShell): bloqueia `git commit` de guias publicados (sem `rascunho: true`)
  * cuja última verificação em pesquisa/<caminho>/verificacao.md não seja APROVADO.
  * Guias listados em .claude/hooks/isentos.txt são ignorados.
  * Código de saída 2 = bloqueia e mostra a mensagem ao Claude.
@@ -15,13 +15,21 @@ try { comando = JSON.parse(entrada)?.tool_input?.command ?? ''; } catch { proces
 if (!/\bgit\b[^;&|]*\bcommit\b/.test(comando)) process.exit(0);
 
 const sh = (c) => { try { return execSync(c, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return ''; } };
+// O Git devolve caminhos a partir da raiz: trabalha sempre lá, mesmo se o comando vier de uma subpasta
+const raiz = sh('git rev-parse --show-toplevel').trim();
+if (raiz) process.chdir(raiz);
 const isentos = existsSync('.claude/hooks/isentos.txt')
   ? readFileSync('.claude/hooks/isentos.txt', 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'))
   : [];
 
-// Considera o que já está no stage e, se o comando usa -a/--all, também o que foi modificado
-const arquivos = new Set(sh('git diff --cached --name-only').split('\n').filter(Boolean));
-if (/\s(-a|--all|-am)\b/.test(comando)) sh('git diff --name-only').split('\n').filter(Boolean).forEach((f) => arquivos.add(f));
+// O hook roda antes do comando. Com -a/--all, ou com `git add` na mesma linha, o que vai para o
+// commit ainda não está no stage: nesses casos, considera também o que mudou na pasta de trabalho.
+const linhas = (saida) => saida.split('\n').map((l) => l.trim()).filter(Boolean);
+const arquivos = new Set(linhas(sh('git diff --cached --name-only')));
+const comA = /\s(-a|--all|-am)\b/.test(comando);
+const comAdd = /\bgit\b[^;&|]*\badd\b/.test(comando);
+if (comA || comAdd) linhas(sh('git diff --name-only')).forEach((f) => arquivos.add(f));
+if (comAdd) linhas(sh('git ls-files --others --exclude-standard')).forEach((f) => arquivos.add(f));
 
 const guias = new Set();
 for (const f of arquivos) {
@@ -33,7 +41,10 @@ const problemas = [];
 for (const caminho of guias) {
   if (isentos.includes(caminho)) continue;
   const arquivoGuia = `src/content/guias/${caminho}/guia.mdx`;
-  const conteudo = sh(`git show :${arquivoGuia}`) || (existsSync(arquivoGuia) ? readFileSync(arquivoGuia, 'utf8') : '');
+  // Lê a versão que vai para o commit: a da pasta de trabalho com -a ou `git add`, a do stage nos demais casos
+  const daPasta = () => (existsSync(arquivoGuia) ? readFileSync(arquivoGuia, 'utf8') : '');
+  const conteudo = comA || comAdd ? daPasta() : sh(`git show :${arquivoGuia}`) || daPasta();
+  if (!conteudo) continue; // guia removido: não há o que verificar
   if (/^rascunho:\s*true\s*$/m.test(conteudo)) continue; // rascunhos podem ser salvos
   const verif = `pesquisa/${caminho}/verificacao.md`;
   if (!existsSync(verif)) { problemas.push(`${caminho}: não há ${verif}`); continue; }
