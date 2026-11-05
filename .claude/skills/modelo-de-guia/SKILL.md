@@ -18,8 +18,8 @@ Os nomes de campos e componentes abaixo seguem o esquema do site (`src/content.c
 2. **A ciência por trás** (`## A ciência por trás`), com subseções nesta ordem:
    - `### Contexto e importância`: 1–2 parágrafos.
    - `### Mecanismos`: a ciência em linguagem acessível; subseções se preciso.
-   - `### O que dizem as evidências`: o que a literatura mostra, tipos de estudo, tamanho dos efeitos.
-   - `### Controvérsias e limitações`: conflitos e lacunas do dossiê, incluindo o quanto a evidência vale para pasto e clima tropical.
+   - `### Resumo das evidências`: o que a literatura mostra, tipos de estudo, tamanho dos efeitos.
+   - `### Controvérsias, lacunas e limitações`: conflitos e lacunas do dossiê, incluindo o quanto a evidência vale para pasto e clima tropical.
    - `### Direções futuras`: 1–2 frases.
 3. **Práticas no campo** (`## Práticas no campo`): protocolos, métodos, checklists, árvores de decisão, dicas, links para guias relacionados.
 4. **Exemplo real** (`## Exemplo real`), opcional: só com material real fornecido pelo JP (vídeo, entrevista, caso). Agentes nunca inventam exemplos.

@@ -55,7 +55,7 @@ Ordem: cabeçalho (título, tags) → botões "Iniciar aula" e "Resumo em PDF" �
 
 **Vídeo**: não é a gravação dos slides. O roteiro (`roteiro.md`) diz, por bloco, o que se fala e o que aparece na tela (campo, demonstração, entrevista).
 
-**Resumo em PDF**: A4, uma página, tema claro, gerado no build para todo guia publicado: título, mensagem científica principal (`resumo.mensagem`, ou a `descricao`), pontos práticos (o "Em 1 minuto"), diagrama opcional (`resumo.diagrama`, `resumo.legenda`), link e QR code do guia. Página-fonte em `src/pages/resumos/[...slug].astro`; `scripts/gerar-resumos.mjs` faz o PDF com Playwright e para o build se passar de uma página ou de 600 KB.
+**Resumo em PDF**: A4, uma página, tema claro, gerado no build para todo guia publicado: título, mensagem científica principal (`resumo.mensagem`, ou a `descricao`), pontos práticos (o "Em 1 minuto"), diagrama opcional (`resumo.diagrama`, `resumo.legenda`), link e QR code do guia. Página-fonte em `src/pages/resumos/[...slug].astro`; `scripts/gerar-resumos.mjs` faz o PDF com Playwright e para o build se passar de uma página. Texto de no mínimo 9 pt; o tamanho do arquivo não tem limite.
 
 ## Escrita
 

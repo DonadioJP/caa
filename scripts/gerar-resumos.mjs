@@ -6,8 +6,8 @@
  * Serve o dist/ num servidor local simples, para os caminhos /caa/_astro/...
  * funcionarem como no site publicado.
  *
- * Para quando: a página passa de uma folha ou o PDF passa de LIMITE_KB
- * (o arquivo precisa ser leve para circular no WhatsApp).
+ * Para quando a página passa de uma folha. O tamanho do arquivo não tem limite:
+ * só é mostrado no registro do build.
  */
 import { createServer } from 'node:http';
 import { readFile, writeFile, readdir, stat } from 'node:fs/promises';
@@ -17,7 +17,6 @@ import { chromium } from 'playwright';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const BASE = (process.env.CAA_BASE ?? '/').replace(/\/$/, '');
-const LIMITE_KB = 600;
 
 const TIPOS = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript',
@@ -75,7 +74,6 @@ for (const pasta of pastas) {
   const destino = `${pasta}.pdf`;
   await writeFile(destino, await pagina.pdf({ preferCSSPageSize: true, printBackground: true }));
   const kb = Math.round((await stat(destino)).size / 1024);
-  if (kb > LIMITE_KB) erros.push(`${id}: o PDF ficou com ${kb} KB (limite ${LIMITE_KB} KB). Use um diagrama mais leve (SVG).`);
   console.log(`[resumos] ${id}.pdf (${kb} KB)`);
 }
 

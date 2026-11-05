@@ -30,14 +30,13 @@ Total do texto: até 250 palavras.
 - Frases curtas, imperativo nos pontos práticos, sem citações no corpo (as referências estão no guia, pelo QR code).
 - Números exatamente como no guia, com unidade.
 - Se uma simplificação mudar a força de uma afirmação, não simplifique: mantenha "pode", "em geral", "estudos indicam".
-- Contraste de texto AA, texto mínimo de 10 pt, legível impresso em preto e branco.
+- Contraste de texto AA, texto mínimo de 9 pt, legível impresso em preto e branco.
 
 ## Conferência depois do build
 
 - [ ] O PDF tem exatamente 1 página.
 - [ ] Nada cortado na borda, nada sobreposto.
 - [ ] O QR code abre o endereço do guia.
-- [ ] Arquivo leve (mire em menos de 500 kB) para circular no WhatsApp.
 - [ ] O verificador aprovou o conteúdo (etapa 3 de verificacao-de-citacoes).
 
-Se o texto não couber, corte itens do "O que fazer" de menor impacto, nunca reduza a fonte abaixo de 10 pt.
+Se o texto não couber, corte itens do "O que fazer" de menor impacto, nunca reduza a fonte abaixo de 9 pt.

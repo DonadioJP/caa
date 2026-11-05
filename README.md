@@ -145,7 +145,7 @@ resumo:
   legenda: "O que a figura mostra."
 ```
 
-Como funciona: a página `/resumos/<guia>/` tem o tamanho exato de um A4; depois do `astro build`, `scripts/gerar-resumos.mjs` a abre no Chromium (Playwright) e salva `/resumos/<guia>.pdf`. O build **para com erro** se um resumo passar de uma página ou de 600 KB, para o arquivo continuar leve para o WhatsApp. No `npm run dev` não há PDF: o botão abre a página do resumo, que mostra como o PDF vai ficar.
+Como funciona: a página `/resumos/<guia>/` tem o tamanho exato de um A4; depois do `astro build`, `scripts/gerar-resumos.mjs` a abre no Chromium (Playwright) e salva `/resumos/<guia>.pdf`. O build **para com erro** se um resumo passar de uma página. O tamanho do arquivo não tem limite, e o texto tem no mínimo 9 pt. No `npm run dev` não há PDF: o botão abre a página do resumo, que mostra como o PDF vai ficar.
 
 ### caderno.md — Caderno de Campo
 

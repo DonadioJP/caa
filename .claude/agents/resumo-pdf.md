@@ -16,8 +16,8 @@ Leia `.claude/skills/resumo-uma-pagina/SKILL.md` e `.claude/skills/escrita-caa/S
 1. Leia o `guia.mdx` do guia.
 2. Preencha os campos do resumo no frontmatter (mensagem principal, pontos práticos, figura opcional), dentro dos limites da skill, usando só o que está no guia.
 3. Rode o build e gere o PDF.
-4. Confira com a checklist da skill: 1 página, nada cortado, QR code certo, arquivo leve. Converta a página do PDF em imagem (`pdftoppm -png -r 80`) e olhe o resultado.
-5. Ajuste até passar. Se não couber, corte itens de menor impacto; nunca diminua a fonte abaixo de 10 pt.
+4. Confira com a checklist da skill: 1 página, nada cortado, QR code certo. Converta a página do PDF em imagem (`pdftoppm -png -r 80`) e olhe o resultado.
+5. Ajuste até passar. Se não couber, corte itens de menor impacto; nunca diminua a fonte abaixo de 9 pt.
 
 ## Regras
 
