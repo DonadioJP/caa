@@ -1,4 +1,1 @@
 # Guias que o hook não verifica (um caminho por linha).
-# O guia de colostro atual é só um exemplo do modelo: remova esta linha
-# quando o guia real for produzido com /pesquisar e /escrever.
-producao/bovinocultura-leite/bezerras/colostro

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Prazos para o primeiro colostro segundo quatro fontes</title>
+  <desc id="d">Barras numa escala de 0 a 24 horas: Embrapa, para cruzados na Amazônia, no máximo 1 hora; Godden e colaboradores, 1 a 2 horas; EFSA, até 6 horas; WOAH, edição de 2021, 24 horas, que é mínimo de bem-estar e não meta de manejo, com maior benefício nas 6 primeiras.</desc>
+  <rect width="880" height="340" fill="#F7F9F5"/>
+  <g font-size="21" fill="#1B2318">
+    <text x="10" y="42">Embrapa, Ferreira et al. 2020</text>
+    <text x="10" y="64" font-size="18" fill="#4E5A4A">para cruzados na Amazônia</text>
+    <text x="10" y="112">Godden et al. 2019 (revisão)</text>
+    <text x="10" y="172">EFSA 2023 (União Europeia)</text>
+    <text x="10" y="236">WOAH, edição de 2021</text>
+  </g>
+  <!-- escala: 0 h em x=320, 24 h em x=848 (22 px por hora) -->
+  <line x1="320" y1="20" x2="320" y2="280" stroke="#4E5A4A" stroke-width="2"/>
+  <rect x="320" y="30" width="22" height="30" fill="#1F6596"/>
+  <rect x="320" y="90" width="44" height="30" fill="#1F6596"/>
+  <rect x="320" y="150" width="132" height="30" fill="#1F6596"/>
+  <rect x="321.5" y="203.5" width="525" height="62" fill="none" stroke="#4E5A4A" stroke-width="3" stroke-dasharray="10 6"/>
+  <g font-size="21" fill="#1B2318">
+    <text x="354" y="52">no máximo 1 h</text>
+    <text x="376" y="112">1 a 2 h</text>
+    <text x="464" y="172">até 6 h</text>
+  </g>
+  <g font-size="20" fill="#1B2318">
+    <text x="334" y="229">24 h: mínimo de bem-estar,</text>
+    <text x="334" y="254">não meta de manejo; maior benefício nas 6 primeiras</text>
+  </g>
+  <g font-size="18" fill="#4E5A4A" text-anchor="middle">
+    <text x="320" y="306">0 h</text>
+    <text x="452" y="306">6 h</text>
+    <text x="584" y="306">12 h</text>
+    <text x="716" y="306">18 h</text>
+    <text x="848" y="306">24 h</text>
+  </g>
+</svg>
