@@ -169,16 +169,14 @@ Fontes: Westhoff et al., 2024 (revisão: efeito sobre bactérias e IgG; o aqueci
 
 ## Os cortes de imunidade vêm dos EUA
 
-| Classe | Proteína sérica, g/dL (revisão) | IgG sérica, g/L (consenso) |
+| Classe | Proteína, g/dL (Godden et al.) | IgG, g/L (Lombard et al.) |
 |---|---|---|
 | Excelente | 6,2 ou mais | 25,0 ou mais |
 | Boa | 5,8 a 6,1 | 18,0 a 24,9 |
 | Regular | 5,1 a 5,7 | 10,0 a 17,9 |
 | Ruim | abaixo de 5,1 | abaixo de 10 |
 
-Proteína: sangue de bezerras saudáveis, de 24 h depois do primeiro colostro até 10 dias de idade. IgG: sangue colhido de 24 h de vida até 7 dias. Cortes padronizados de proteína previram mal doença e morte na única fazenda brasileira analisada; não se sabe quais valem no Brasil além dela. Cautela ao comparar cortes entre métodos. Este guia ainda não orienta o que fazer com um resultado baixo.
-
-<small>Godden et al., 2019; Lombard et al., 2020; Moreira et al., 2024; Silper et al., 2012.</small>
+Proteína: sangue de bezerras saudáveis, de 24 h depois do primeiro colostro até 10 dias de idade. IgG: sangue colhido de 24 h de vida até 7 dias. Cortes padronizados de proteína previram mal doença e morte na única fazenda brasileira analisada (Moreira et al., 2024); não se sabe quais valem no Brasil além dela. Um estudo sugere cautela ao comparar cortes entre métodos (Silper et al., 2012). Este guia ainda não orienta o que fazer com um resultado baixo.
 
 Note:
 Proteína sérica, segundo revisão: colha sangue de bezerras saudáveis de 24 horas depois do primeiro colostro até 10 dias de idade; quanto mais cedo, maior a exatidão (Godden et al., 2019). IgG sérica, segundo o consenso de Lombard et al. (2020): sangue colhido de 24 horas de vida até 7 dias. Os valores de corte vêm de consenso e revisão dos EUA, e cortes padronizados de proteína sérica previram mal a doença e a morte na única fazenda brasileira analisada (Moreira et al., 2024). Em bezerros de vacas F1, a proteína sérica média foi de 7 g/dL por espectrofotômetro e de 10,1 g/dL por refratômetro; um estudo sugere cautela ao comparar cortes entre métodos (Silper et al., 2012). Este guia ainda não orienta o que fazer com um resultado baixo.
