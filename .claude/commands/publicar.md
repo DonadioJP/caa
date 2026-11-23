@@ -1,16 +1,16 @@
 ---
-description: Etapa 3 de um guia — publica o guia aprovado pelo JP
+description: Publica o guia aprovado pelo JP
 argument-hint: <nome ou slug do guia>
 ---
 
-Vamos publicar o guia: **$ARGUMENTS**
+Guia: **$ARGUMENTS**
 
-1. Identifique o caminho completo em `src/data/taxonomia.ts`.
-2. Confira, e pare se algo faltar:
-   - o JP aprovou o guia nesta conversa (checagem 2);
-   - a última seção de `pesquisa/<caminho>/verificacao.md` é `Resultado: APROVADO` e cobre a etapa `materiais`.
-3. No `guia.mdx`: tire `rascunho: true` e confira a data de `publicado` (hoje).
-4. Rode `npm run check` e `npm run build`.
-5. Faça um commit só com os arquivos do guia (`src/content/guias/<caminho>/`) e da bibliografia, se mudou. Mensagem: `Publica o guia <título>`. Nunca inclua nada de `pesquisa/` ou `videos/`.
-6. Envie ao repositório remoto (`git push`), se ele estiver configurado.
-7. Diga ao JP: o endereço do guia no site, que pode marcar o guia na lista de guias, e que o vídeo pode ser gravado quando ele quiser, com base nas notas do apresentador da aula.
+1. Ache o caminho completo em `src/data/taxonomia.ts`.
+2. Pare se `pesquisa/<caminho>/aprovacao.md` não tiver a linha "Aprovado pelo JP". Só ele a escreve.
+3. Rode `node scripts/achados.mjs conferir <caminho>`: o JP pode ter editado o texto. Mostre erros ou números novos antes de seguir.
+4. Pare se a pasta do guia ainda tiver conteúdo de exemplo (`aula.md`, `caderno.md`, `video`, figuras) e pergunte ao JP.
+5. Rode `node scripts/achados.mjs publicar <caminho>` (planilha pública).
+6. No `guia.mdx`, tire `rascunho: true` e confira a data de `publicado` (hoje).
+7. Rode `npm run check` e `npm run build`. Confira que o PDF do resumo saiu.
+8. Commit só com os arquivos do guia e da bibliografia, se mudou. Mensagem: `Publica o guia <título>`. Nunca inclua `pesquisa/` ou `videos/`.
+9. Pergunte ao JP antes do `git push`, que publica o site. Depois do push, confira a página, a planilha e o QR code no endereço público.

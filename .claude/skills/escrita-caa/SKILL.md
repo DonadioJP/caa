@@ -35,7 +35,7 @@ Produtores rurais, estudantes, extensionistas e pesquisadores no Brasil. O leito
 
 ## Rigor
 
-- Toda informação factual vem do dossiê aprovado, com marca de afirmação. Ver skills dossie-de-evidencias e verificacao-de-citacoes.
+- Toda informação factual vem de um achado marcado "sim" na planilha, com marca `{/* A07 */}`. Ver skill planilha-de-achados.
 - A força da frase acompanha o nível da evidência (skill graduacao-de-evidencias, seção 6).
 - Evidência de outro sistema ou clima é identificada: "Em estudos com vacas confinadas nos EUA...".
 - Perspectiva agroecológica é bem-vinda, mas quando for posição e não evidência, diga ("Do ponto de vista agroecológico, ...") e nunca a apresente como resultado de pesquisa.

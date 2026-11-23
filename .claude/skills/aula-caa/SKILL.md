@@ -21,10 +21,10 @@ Total: 10 a 20 slides, para uma aula de 15 a 25 minutos (`duracaoMin`).
 
 ## Regras de cada slide
 
-- Um título que diz a mensagem do slide ("O intestino absorve anticorpos só nas primeiras horas", e não "Absorção").
+- Um título que diz a mensagem do slide ("O intestino absorve anticorpos só nas primeiras horas", e não "Absorção"). Ressalva que muda a decisão fica na tela, mesmo que passe do limite de palavras.
 - No máximo 5 itens e 30 palavras na tela. O resto vai para as notas.
-- Uma figura vale mais que uma lista: esquema, gráfico redesenhado com dados do dossiê, foto com licença aberta. Figuras na pasta `imagens/` do guia, referenciadas como `./imagens/nome.svg`.
-- Gráficos: redesenhe a partir dos números do dossiê, com a fonte no rodapé do slide ("Dados: Autor et al., Ano"). Nunca copie figura de artigo sem licença aberta.
+- Uma figura vale mais que uma lista: esquema, gráfico redesenhado com dados da planilha, foto com licença aberta. Figuras na pasta `imagens/` do guia, referenciadas como `./imagens/nome.svg`.
+- Gráficos: redesenhe a partir dos números da planilha, com a fonte no rodapé do slide ("Dados: Autor et al., Ano"). Nunca copie figura de artigo sem licença aberta.
 - Cores e fontes vêm do tema do site; não defina estilos no slide.
 
 ## Notas do apresentador
@@ -38,9 +38,9 @@ Cada slide do miolo tem notas (`Note:` no fim do slide) com o que o JP pode fala
 
 ## Rigor
 
-- Só conteúdo do `guia.mdx` aprovado e do dossiê que o sustenta. Nada novo.
+- Só conteúdo do `guia.mdx` aprovado e dos achados marcados "sim" que o sustentam. Nada novo.
 - Mesma força de afirmação do guia.
-- Depois de pronto, passa pelo verificador (etapa 3 de verificacao-de-citacoes).
+- Depois de pronto, passa pelo conferente.
 
 ## Conferência
 

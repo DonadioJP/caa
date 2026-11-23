@@ -83,5 +83,10 @@ export const url = (caminho: string) =>
 
 export const urlDoGuia = (id: string) => url(`${id}/`);
 export const urlDaAula = (id: string) => url(`aulas/${id}/`);
+
+/** Planilha pública de achados do guia (achados.csv, na pasta do guia), se existir. */
+const planilhas = import.meta.glob<string>('../content/guias/**/achados.csv', { query: '?raw', import: 'default', eager: true });
+export const achadosDoGuia = (id: string): string | undefined => planilhas[`../content/guias/${id}/achados.csv`];
+export const urlDosAchados = (id: string) => url(`achados/${id}.csv`);
 export const slugTag = (t: string) =>
   t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, '-');

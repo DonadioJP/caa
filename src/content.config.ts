@@ -10,6 +10,7 @@
  *     ├── aula.md       → slides da aula          (opcional)
  *     ├── roteiro.md    → roteiro do vídeo        (opcional, não publicado)
  *     ├── caderno.md    → Caderno de Campo, no fim da página (opcional)
+ *     ├── achados.csv   → planilha pública de achados (opcional, gerada por scripts/achados.mjs)
  *     └── imagens/      → figuras do guia e da aula
  *
  * As coleções guias, aulas, roteiros e cadernosDosGuias compartilham o mesmo id

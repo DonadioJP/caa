@@ -42,9 +42,11 @@ Astro (site estático) + MDX, Reveal.js (aulas), rehype-citation (citações a p
 
 ## Modelo de guia (definido pelo JP)
 
+Cada guia tem o seu esquema, escrito pelo JP a partir de `modelos/esquema.md`. Obrigatórios em todos: Em 1 minuto, selo de evidência e Referências. O restante abaixo é a base, e o esquema do guia pode mudá-la.
+
 Ordem: cabeçalho (título, tags) → botões "Iniciar aula" e "Resumo em PDF" → **A ciência por trás** → **Práticas no campo** → **Exemplo real** → **Calculadora** → **Referências** → **Caderno de Campo** (opcional, em `caderno.md`; o layout o põe sempre no fim da página).
 
-- *A ciência por trás*, com subestrutura fixa: Contexto e importância; Mecanismos; Resumo das evidências; Controvérsias, lacunas e limitações; Direções futuras.
+- *A ciência por trás*, com subestrutura sugerida: Contexto e importância; Mecanismos; Resumo das evidências; Controvérsias, lacunas e limitações; Direções futuras.
 - *Práticas no campo*: protocolos numerados, métodos e equipamentos, checklists, árvores de decisão (`<ArvoreDeDecisao arvore={{ pergunta, sim, nao }}>`, folhas com `acao`; funciona sem JavaScript), dicas, links para guias relacionados.
 - *Exemplo real*: componente `<ExemploReal>` com `tipo="video"` (URL de incorporação do PeerTube, título, legenda), `tipo="entrevista"` (citação no corpo; nome, função, local) ou `tipo="estudo"` (título, contexto, feito, resultados). Cor `--ceu`.
 - *Referências*: tabela gerada automaticamente com Referência (APA), Achado principal e Link (DOI). O achado vem do campo `achados` do frontmatter (chave do `.bib` → frase curta); se faltar, a tabela mostra "—" e o build avisa. As citações no texto levam à linha da referência.
@@ -98,13 +100,20 @@ Produtores rurais no celular, com sinal fraco. Páginas leves, nada que dependa 
 
 A lista atualizada fica no fim do `README.md`. O modelo de guia está completo (Caderno de Campo no fim da página, tabela de referências com achado principal, Exemplo real, Árvore de decisão, Resumo em PDF).
 
-## Produção de guias (agentes)
+## Produção de guias
 
-Guias são produzidos por agentes em `.claude/agents/`, com skills em `.claude/skills/`:
-`/pesquisar <guia>` → checagem 1 do JP (dossiê) → `/escrever <guia>` → checagem 2 do JP → `/publicar <guia>`. Vídeo: `/editar-video <guia>`.
+O JP decide a ciência e a edição; o Claude extrai, monta e confere.
 
-- Todo conteúdo factual de um guia vem do dossiê aprovado em `pesquisa/<caminho>/dossie.md`. Nada de conhecimento próprio.
-- Só o JP aprova dossiês e guias.
-- `pesquisa/` e `videos/` são privados.
-- Zotero: uma pasta por guia em `CAA > seção > guia`. O `biblioteca.bib` já inclui os itens das subpastas; deixe desmarcado "Export all child collections", que só cria um arquivo vazio por pasta. O pesquisador lê PDFs e notas com `scripts/zotero.mjs`, com o Zotero aberto. Taxonomia nova: rode `node scripts/gerar-colecoes-zotero.mjs` e cole o resultado no Zotero.
-- Um hook bloqueia o commit de guias publicados sem verificação aprovada. Guias isentos: `.claude/hooks/isentos.txt`.
+1. **JP**: põe os artigos na pasta do guia no Zotero e escreve `pesquisa/<caminho>/esquema.md` (base: `modelos/esquema.md`; `node scripts/achados.mjs novo <caminho>` cria os arquivos).
+2. `/achados <guia>`: o agente **extrator** lê só esses artigos e preenche `pesquisa/<caminho>/achados.csv`.
+3. **JP**: marca cada achado na coluna `usar` (sim, talvez, não), decide conflitos e o selo.
+4. `/montar <guia>`: o Claude escreve o `guia.mdx` (rascunho) só com os achados "sim"; o script confere e o agente **conferente** lê uma vez. Erro de conteúdo é corrigido uma vez; observação de redação vai para o JP.
+5. **JP**: edita o texto e escreve a linha "Aprovado pelo JP" em `pesquisa/<caminho>/aprovacao.md`.
+6. `/publicar <guia>`. Aula (agente **aulas**) e vídeo (`/editar-video`) só quando o JP pedir.
+
+- Todo conteúdo factual vem de um achado marcado "sim". Nada de conhecimento próprio. Não buscar artigos sem o JP pedir.
+- Só o JP escreve `aprovacao.md`: nunca crie nem edite esse arquivo. Um hook bloqueia o commit de guia publicado sem ele. Isentos: `.claude/hooks/isentos.txt`.
+- Tamanho: até cerca de 1.600 palavras, flexível; ressalvas não contam e nunca são cortadas para caber.
+- `pesquisa/` e `videos/` são privados. A planilha pública (`achados.csv` na pasta do guia, gerada com `node scripts/achados.mjs publicar <caminho>`) não leva as citações exatas nem as observações do JP, e aparece para baixar abaixo das Referências.
+- Zotero: uma pasta por guia em `CAA > seção > guia`. O `biblioteca.bib` já inclui os itens das subpastas; deixe desmarcado "Export all child collections", que só cria um arquivo vazio por pasta. PDFs e notas são lidos com `scripts/zotero.mjs`, com o Zotero aberto. Taxonomia nova: rode `node scripts/gerar-colecoes-zotero.mjs` e cole o resultado no Zotero.
+- O guia de colostro foi feito com o processo antigo (dossiê e verificações) e está parado como rascunho.

@@ -52,6 +52,7 @@ src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
 ├── aula.md        → os slides da aula                     (opcional)
 ├── roteiro.md     → roteiro do vídeo, não é publicado     (opcional)
 ├── caderno.md     → Caderno de Campo, no fim da página    (opcional)
+├── achados.csv    → planilha pública de achados, para baixar (opcional, gerada)
 └── imagens/       → figuras usadas no guia e na aula
 ```
 
@@ -226,7 +227,7 @@ O **painel de produção** em `/painel/` compara os guias planejados (em `taxono
 
 ## Novo guia, passo a passo
 
-Com os agentes: `/pesquisar <guia>`, depois `/escrever <guia>`, depois `/publicar <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
+Com o Claude Code: artigos no Zotero e esquema do guia, depois `/achados <guia>`, escolha dos achados na planilha, `/montar <guia>`, edição e aprovação do JP, `/publicar <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
 
 1. Crie a pasta na seção certa, com o nome do slug planejado.
 2. Copie `guia.mdx` de um guia existente e preencha.

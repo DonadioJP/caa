@@ -1,11 +1,11 @@
 ---
 name: graduacao-de-evidencias
-description: Como graduar a força das evidências de cada afirmação e de cada guia do portal CAA (forte, moderada, limitada, posicionamento). Use ao montar ou verificar o dossiê de evidências e ao definir o selo de evidência de um guia.
+description: Como graduar a força das evidências de cada afirmação e de cada guia do portal CAA (forte, moderada, limitada, posicionamento). Use ao preencher ou conferir a planilha de achados e ao definir o selo de evidência de um guia.
 ---
 
 # Graduação de evidências
 
-Método inspirado no GRADE, simplificado para o portal. Cada **afirmação** do dossiê recebe um nível; o **guia** recebe um selo que resume os níveis das afirmações que sustentam suas recomendações práticas.
+Método inspirado no GRADE, simplificado para o portal. Cada **achado** da planilha recebe um nível; o **guia** recebe um selo que resume os níveis das afirmações que sustentam suas recomendações práticas.
 
 ## 1. Nível de partida, pelo tipo de fonte
 
@@ -42,7 +42,7 @@ Método inspirado no GRADE, simplificado para o portal. Cada **afirmação** do 
 - **Moderada**: a conclusão é provável, mas novos estudos podem mudá-la.
 - **Limitada**: a conclusão é incerta; poucos estudos, estudos fracos ou evidência muito indireta.
 
-Registre no dossiê o nível **e o motivo em uma frase** (ex.: "Moderada: dois ensaios controlados, ambos em confinamento nos EUA; rebaixado por evidência indireta").
+Registre na planilha o nível **e o motivo em uma frase** (ex.: "Moderada: dois ensaios controlados, ambos em confinamento nos EUA; rebaixado por evidência indireta").
 
 ## 5. Selo do guia
 

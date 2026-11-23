@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Hook PreToolUse (Bash e PowerShell): bloqueia `git commit` de guias publicados (sem `rascunho: true`)
- * cuja última verificação em pesquisa/<caminho>/verificacao.md não seja APROVADO.
+ * sem a aprovação do JP: uma linha "Aprovado pelo JP", escrita por ele, em pesquisa/<caminho>/aprovacao.md.
  * Guias listados em .claude/hooks/isentos.txt são ignorados.
  * Código de saída 2 = bloqueia e mostra a mensagem ao Claude.
  */
@@ -33,7 +33,7 @@ if (comAdd) linhas(sh('git ls-files --others --exclude-standard')).forEach((f) =
 
 const guias = new Set();
 for (const f of arquivos) {
-  const m = f.match(/^src\/content\/guias\/(.+)\/(guia\.mdx|aula\.md|caderno\.md)$/);
+  const m = f.match(/^src\/content\/guias\/(.+)\/(guia\.mdx|aula\.md|caderno\.md|achados\.csv)$/);
   if (m) guias.add(m[1]);
 }
 
@@ -46,16 +46,13 @@ for (const caminho of guias) {
   const conteudo = comA || comAdd ? daPasta() : sh(`git show :${arquivoGuia}`) || daPasta();
   if (!conteudo) continue; // guia removido: não há o que verificar
   if (/^rascunho:\s*true\s*$/m.test(conteudo)) continue; // rascunhos podem ser salvos
-  const verif = `pesquisa/${caminho}/verificacao.md`;
-  if (!existsSync(verif)) { problemas.push(`${caminho}: não há ${verif}`); continue; }
-  const resultados = [...readFileSync(verif, 'utf8').matchAll(/^Resultado:\s*(\S+)/gm)].map((r) => r[1]);
-  const ultimo = resultados.at(-1);
-  if (ultimo !== 'APROVADO') problemas.push(`${caminho}: última verificação = ${ultimo ?? 'nenhuma'}`);
+  const aprovacao = `pesquisa/${caminho}/aprovacao.md`;
+  if (!existsSync(aprovacao) || !/^aprovado pelo JP\b/im.test(readFileSync(aprovacao, 'utf8'))) problemas.push(`${caminho}: falta a linha "Aprovado pelo JP" em ${aprovacao}`);
 }
 
 if (problemas.length) {
-  console.error('Commit bloqueado: guia publicado sem verificação aprovada.\n- ' + problemas.join('\n- ') +
-    '\nRode o verificador (ou mantenha `rascunho: true`) antes de fazer o commit.');
+  console.error('Commit bloqueado: guia publicado sem a aprovação do JP.\n- ' + problemas.join('\n- ') +
+    '\nSó o JP escreve essa linha. Até lá, mantenha `rascunho: true`.');
   process.exit(2);
 }
 process.exit(0);
