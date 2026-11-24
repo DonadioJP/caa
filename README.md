@@ -14,16 +14,22 @@ npm run dev        # site local em http://localhost:4321, mostra rascunhos
 npm run build      # gera o site final em dist/ + resumos em PDF + índice de busca
 npm run preview    # abre o site final (a busca só funciona aqui)
 npm run check      # confere erros de tipo e de esquema
+npm run guias      # atualiza guias.csv, a lista de guias
 ```
 
 ## Estrutura
 
 ```
 caa/
+├── guias.csv                  ← LISTA DE GUIAS: descrição e situação de cada um (npm run guias)
+├── modelos/esquema.md         ← modelo do esquema de um guia
+├── pesquisa/                  ← privada: esquema, planilha e artigos de cada guia
 ├── bibliografia/
 │   ├── biblioteca.bib         ← exportação automática do Zotero (Better BibTeX)
 │   ├── apa.csl                ← estilo de citação
 │   └── locales-pt-BR.xml      ← termos em português ("et al.", "In", etc.)
+├── marca/                     ← desenho e geradores da marca
+├── scripts/                   ← Zotero, planilha de achados, lista de guias, PDFs
 ├── ferramentas-shiny/         ← código R das calculadoras (exportadas com shinylive)
 ├── public/                    ← arquivos servidos como estão (favicon, ferramentas, PDFs)
 └── src/
@@ -235,8 +241,19 @@ Com o Claude Code: artigos no Zotero e esquema do guia, depois `/achados <guia>`
 4. Rode `npm run dev` e confira.
 5. Quando der: `aula.md`, depois `roteiro.md`, depois o vídeo.
 
+## Programas e Zotero
+
+Todos de código aberto; confira a licença antes de instalar outro.
+
+- **PDFs:** `poppler` (`pdftotext`, `pdftoppm`).
+- **Vídeo:** `ffmpeg`, `auto-editor` e `whisper.cpp`. No Windows: `uv tool install auto-editor`; o `whisper-bin-x64.zip` de uma versão do whisper.cpp que traga binários (hoje a v1.9.2) e o modelo `ggml-large-v3-turbo.bin` ficam em `%LOCALAPPDATA%\Programs\whisper.cpp\`, com um atalho `whisper-cli` em `~/.local/bin`. Confira o SHA-256 de cada download.
+- **Zotero:** em Configurações → Avançado, permita outros aplicativos. As pastas dos guias são criadas com `node scripts/gerar-colecoes-zotero.mjs`.
+- O hook de aprovação vale só para os commits feitos pelo Claude Code.
+
 ## Pendências
 
+- [ ] Primeiro guia pelo processo novo (esquema e planilha)
+- [ ] Guia de colostro: rascunho parado, feito pelo processo antigo
 - [ ] Primeira calculadora (colostro)
 - [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)
 - [x] Caderno de Campo no fim da página do guia (`caderno.md`)
@@ -244,7 +261,5 @@ Com o Claude Code: artigos no Zotero e esquema do guia, depois `/achados <guia>`
 - [x] Componente Exemplo real (vídeo, entrevista, estudo de caso)
 - [x] Componente de árvore de decisão
 - [x] Resumo em PDF de uma página para cada guia
-- [ ] Diagrama do resumo do colostro na identidade visual (hoje é uma figura provisória)
 - [ ] Escolher a instância do PeerTube para o CAATube
-- [ ] Configurar exportação automática do Zotero para `bibliografia/biblioteca.bib`
-- [ ] Substituir o conteúdo de exemplo do guia de colostro
+- [x] Exportação automática do Zotero para `bibliografia/biblioteca.bib`

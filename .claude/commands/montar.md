@@ -18,6 +18,8 @@ Escreva você mesmo, nesta conversa, sem agentes de redação.
    - palavras, selo, número de fontes, seções sem achado;
    - erros corrigidos, o que ele precisa decidir e as observações.
 
+   Rode `npm run guias` para atualizar a lista.
+
    Peça que ele edite `guia.mdx` direto, mantendo as marcas `{/* A07 */}`, e, quando estiver bom, escreva "Aprovado pelo JP" e a data em `pesquisa/<caminho>/aprovacao.md`. O próximo passo é `/publicar $ARGUMENTS`.
 
 Aula: só se o JP pedir, com o agente **aulas** e uma leitura do **conferente**.

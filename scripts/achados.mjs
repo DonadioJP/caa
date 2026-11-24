@@ -11,54 +11,14 @@
  * Excel do JP. A pública usa ponto e vírgula, o padrão do Excel no Brasil, e leva só as
  * linhas marcadas "sim", sem a citação exata (texto dos artigos) nem as observações do JP.
  */
-import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { escreverCsv, lerCsv, lerTexto } from './csv.mjs';
 
 const COLUNAS = ['id', 'usar', 'secao', 'chave', 'referencia', 'doi', 'achado', 'contexto', 'tipo_de_estudo', 'limites', 'nivel', 'pagina', 'citacao', 'observacao_jp'];
 const PUBLICAS = ['id', 'secao', 'referencia', 'doi', 'achado', 'contexto', 'tipo_de_estudo', 'limites', 'nivel', 'pagina'];
 const OBRIGATORIAS = ['id', 'secao', 'chave', 'referencia', 'achado', 'contexto', 'tipo_de_estudo', 'nivel', 'pagina', 'citacao'];
 
 const sair = (mensagem) => { console.error(mensagem); process.exit(1); };
-
-/** Lê texto em UTF-8; se o Excel tiver salvo em ANSI, lê como Windows-1252. */
-function lerTexto(arquivo) {
-  const bytes = readFileSync(arquivo);
-  let texto;
-  try { texto = new TextDecoder('utf-8', { fatal: true }).decode(bytes); }
-  catch { texto = new TextDecoder('windows-1252').decode(bytes); }
-  return texto.replace(/\r\n/g, '\n');
-}
-
-/** CSV com aspas; o separador (vírgula, ponto e vírgula ou tabulação) vem do cabeçalho. */
-function lerCsv(texto) {
-  const cabecalho = texto.split('\n', 1)[0];
-  const sep = [',', ';', '\t'].sort((a, b) => cabecalho.split(b).length - cabecalho.split(a).length)[0];
-  const linhas = [];
-  let campo = '', linha = [], aspas = false;
-  for (let i = 0; i < texto.length; i++) {
-    const c = texto[i];
-    if (aspas) {
-      if (c === '"' && texto[i + 1] === '"') { campo += '"'; i++; }
-      else if (c === '"') aspas = false;
-      else campo += c;
-    } else if (c === '"') aspas = true;
-    else if (c === sep) { linha.push(campo); campo = ''; }
-    else if (c === '\n') { linha.push(campo); linhas.push(linha); linha = []; campo = ''; }
-    else campo += c;
-  }
-  if (campo || linha.length) { linha.push(campo); linhas.push(linha); }
-  const [nomes = [], ...dados] = linhas;
-  const colunas = nomes.map((n) => n.trim());
-  return {
-    colunas,
-    linhas: dados.filter((l) => l.some((v) => v.trim()))
-      .map((l) => Object.fromEntries(colunas.map((n, i) => [n, (l[i] ?? '').trim()]))),
-  };
-}
-
-const escreverCsv = (colunas, linhas, sep) => {
-  const celula = (v = '') => (/["\n,;]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
-  return '﻿' + [colunas, ...linhas.map((l) => colunas.map((c) => l[c]))].map((l) => l.map(celula).join(sep)).join('\r\n') + '\r\n';
-};
 
 /** Normaliza para comparar com o texto do PDF: ligaduras, hifens, traços, aspas e espaços. */
 const normalizar = (t) => t.normalize('NFKC').replace(/­/g, '')

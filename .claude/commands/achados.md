@@ -16,4 +16,6 @@ Guia: **$ARGUMENTS**
    - decida os conflitos na coluna `observacao_jp`;
    - escreva o selo em "Decisões do JP" no esquema.
 
+   Rode `npm run guias` para atualizar a lista.
+
    O próximo passo é `/montar $ARGUMENTS`. Não escreva o guia agora.

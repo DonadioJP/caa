@@ -37,6 +37,7 @@ Astro (site estático) + MDX, Reveal.js (aulas), rehype-citation (citações a p
 - **Mapa da página inicial**: destinos em `src/data/mapa.ts`, desenho em `src/components/marca/MapaPropriedade.astro`.
 - **Calculadoras**: `src/data/ferramentas.yaml`; código R em `ferramentas-shiny/<id>/app.R`, exportado com shinylive para `public/ferramentas/<id>/`.
 - **Componentes do guia** (usáveis no MDX sem importar): `Protocolo`, `Checklist`, `Dica`, `Aviso`, `ExemploReal`, `ArvoreDeDecisao`. Ficam em `src/components/guia/` e são registrados em `src/components/guia/index.ts`.
+- **Lista de guias**: `guias.csv` (um por linha: descrição, situação, endereço). `npm run guias` atualiza a situação e mantém as descrições e as colunas do JP. Rode depois de mudar a situação de um guia ou a taxonomia.
 - **Painel de produção** em `/painel/`: compara o planejado com o publicado.
 - Rascunhos (`rascunho: true`) aparecem só no `npm run dev`.
 
@@ -116,4 +117,4 @@ O JP decide a ciência e a edição; o Claude extrai, monta e confere.
 - Tamanho: até cerca de 1.600 palavras, flexível; ressalvas não contam e nunca são cortadas para caber.
 - `pesquisa/` e `videos/` são privados. A planilha pública (`achados.csv` na pasta do guia, gerada com `node scripts/achados.mjs publicar <caminho>`) não leva as citações exatas nem as observações do JP, e aparece para baixar abaixo das Referências.
 - Zotero: uma pasta por guia em `CAA > seção > guia`. O `biblioteca.bib` já inclui os itens das subpastas; deixe desmarcado "Export all child collections", que só cria um arquivo vazio por pasta. PDFs e notas são lidos com `scripts/zotero.mjs`, com o Zotero aberto. Taxonomia nova: rode `node scripts/gerar-colecoes-zotero.mjs` e cole o resultado no Zotero.
-- O guia de colostro foi feito com o processo antigo (dossiê e verificações) e está parado como rascunho.
+- O guia de colostro foi feito com o processo antigo e está parado como rascunho; dossiê e verificações estão em `processo-antigo/`, na pasta dele em `pesquisa/`. As marcas `{/* C001 */}` são desse dossiê.
