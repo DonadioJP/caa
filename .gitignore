@@ -6,3 +6,6 @@ pesquisa/
 videos/
 # Arquivos por subcoleção do Better BibTeX: só o biblioteca.bib é usado
 bibliografia/biblioteca-*.bib
+
+# Artigos em PDF nunca vão para o repositório público
+bibliografia/**/*.pdf
