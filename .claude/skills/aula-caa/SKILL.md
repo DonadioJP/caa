@@ -23,8 +23,17 @@ Você escreve o miolo, em Markdown, com slides separados por uma linha `---` ent
 
 - Título que diz a mensagem ("O intestino absorve anticorpos só nas primeiras horas", e não "Absorção").
 - No máximo 5 itens e 30 palavras na tela. Ressalva que muda a decisão fica na tela.
-- Prefira figura a lista: esquema, gráfico redesenhado com dados da planilha, foto com licença aberta. Figuras em `imagens/`, como `./imagens/nome.svg`.
-- Gráficos: fonte no rodapé ("Dados: Autor et al., Ano"). Nunca copie figura de artigo sem licença aberta.
+- Nenhum slide vazio: o slide de título de cada seção leva 2 a 3 itens do que vem na parte e, quando houver, o esquema que resume a parte. Nada de slide com uma frase só.
+
+## Figuras (regra do JP: sempre)
+
+Os slides nunca são só texto. Em toda aula:
+
+- **Esquemas e gráficos, feitos por você**: um por seção, no mínimo, e em todo slide com número que caiba num gráfico. Esquema de conceito (ciclos, camadas, comparações, linhas do tempo, escadas) e gráfico redesenhado com os números do guia. SVG nas cores e fontes do portal (`--pasto`, `--ceu`, `--terra`, `--ilu-*`; Alegreya Sans), texto de no mínimo 17 px no viewBox, com a fonte no rodapé ("Dados: Autor et al., Ano" ou "Esquema a partir de Autor et al., Ano"). Salve em `imagens/`.
+- **Fotos, ideias suas, arquivos do JP**: proponha fotos (o que mostrar, em que slide) numa lista em `pesquisa/<caminho>/fotos-para-slides.md`. O JP consegue as fotos; só entram fotos dele ou com licença aberta, com fonte e licença.
+- **Posição**: no `aula.md`, a imagem antes da lista fica ao lado do texto (até 3 itens curtos); a imagem depois da lista, ou sozinha, ocupa a largura abaixo do título. O PowerPoint segue o mesmo arranjo.
+- Texto alternativo (`![...]`) que descreve a figura e os números.
+- Nunca copie figura de artigo sem licença aberta: redesenhe.
 - Mesmo modelo visual em todos: cores e fontes do tema; não defina estilos no slide. Sem marca d'água nem assinatura pessoal.
 
 ## Notas do apresentador
@@ -41,3 +50,5 @@ Cada slide do miolo tem notas (`Note:` no fim) com o que o JP pode falar: a expl
 
 - [ ] `npm run dev`, abra `/aulas/<caminho do guia>/`: nenhum texto transborda, as imagens carregam.
 - [ ] Até 50 slides (o build confere).
+- [ ] Toda seção tem ao menos um esquema ou gráfico; nenhum slide com uma frase só.
+- [ ] A lista de fotos para o JP está em `pesquisa/<caminho>/fotos-para-slides.md`.

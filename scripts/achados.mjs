@@ -5,6 +5,8 @@
  *   node scripts/achados.mjs conferir <caminho>   confere a planilha e, se já existir, o guia.mdx
  *   node scripts/achados.mjs publicar <caminho>   grava a versão pública ao lado do guia.mdx
  *
+ * Coluna opcional cita_original: chave do autor citado pelo artigo (citação de segunda mão).
+ *
  * <caminho> é o do guia: producao/bovinocultura-leite/bezerras/colostro
  *
  * A planilha de trabalho (pesquisa/, privada) é um CSV com vírgula, que abre direto no
@@ -90,11 +92,19 @@ if (existsSync(guia)) {
   const mdx = lerTexto(guia);
   const bib = new Set([...lerTexto('bibliografia/biblioteca.bib').matchAll(/^@\w+\{([^,\s]+),/gm)].map((m) => m[1]));
   const [, frontmatter = '', corpo = mdx] = mdx.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/) ?? [];
-  const citadas = new Set([...corpo.matchAll(/\[[^\]]*@[^\]]*\]/g)].flatMap((c) => [...c[0].matchAll(/@([\w:-]+)/g)].map((m) => m[1])));
+  const citadas = new Set([...corpo.matchAll(/\[[^\]]*@[^\]]*\]/g)].flatMap((c) => [...c[0].matchAll(/@([\w:.-]*\w)/g)].map((m) => m[1])));
   for (const c of citadas) {
     if (!bib.has(c)) erros.push(`guia: a chave @${c} não está em biblioteca.bib`);
-    if (!usadas.some((l) => l.chave === c)) erros.push(`guia: @${c} não tem achado marcado "sim"`);
+    // Citação de segunda mão: vale a chave do autor original na coluna cita_original (opcional)
+    const original = (l) => (l.cita_original ?? '').split(/[;,\s]+/).includes(c);
+    if (!usadas.some((l) => l.chave === c || original(l))) erros.push(`guia: @${c} não tem achado marcado "sim" (nem em cita_original)`);
     if (!new RegExp(`^ +['"]?${c}['"]?:`, 'm').test(frontmatter)) erros.push(`guia: falta o achado principal de ${c} no frontmatter`);
+  }
+  // A mesma fonte cita-se uma vez por parágrafo
+  for (const par of corpo.split(/\n\s*\n/)) {
+    const chaves = [...par.matchAll(/\[[^\]]*@[^\]]*\]/g)].flatMap((c) => [...c[0].matchAll(/@([\w:.-]*\w)/g)].map((m) => m[1]));
+    const repetidas = [...new Set(chaves.filter((k, i) => chaves.indexOf(k) !== i))];
+    for (const k of repetidas) erros.push(`guia: @${k} citada mais de uma vez no parágrafo "${par.trim().slice(0, 50)}..."`);
   }
   const marcas = [...corpo.matchAll(/\{\/\*\s*(A\d{2,3}(?:\s*,\s*A\d{2,3})*)\s*\*\/\}/g)];
   if (!marcas.length) erros.push('guia: nenhuma marca {/* A01 */} no corpo');

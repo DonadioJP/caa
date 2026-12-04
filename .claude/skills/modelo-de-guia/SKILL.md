@@ -19,19 +19,19 @@ Três regras de prioridade: o **esquema do JP** (`pesquisa/<caminho>/esquema.md`
 
 ## Base de seções
 
-`## A ciência por trás` (Contexto e importância; Mecanismos; Resumo das evidências; Controvérsias, lacunas e limitações; Direções futuras), `## Práticas no campo`, `## Exemplo real` (só com material do JP). Calculadora, teste, referências, planilha e Caderno de Campo são montados pelo layout. Caderno é só do JP.
+`## A ciência por trás` (Contexto e importância; Mecanismos; Resumo das evidências; Controvérsias, lacunas e limitações; Direções futuras), `## Práticas no campo` (só quando as fontes recomendam práticas para o produtor e o esquema do JP pede; guias de fundamentos em geral não têm), `## Exemplo real` (só com material do JP). Calculadora, teste, referências, planilha e Caderno de Campo são montados pelo layout. Caderno é só do JP.
 
 ## Tamanho
 
-Referência longa, sem limite de palavras: cada seção do esquema tratada com profundidade, com ressalvas, conflitos e contexto dos estudos. Cerca de 40 referências por guia; várias fontes podem sustentar a mesma afirmação, e o guia não precisa dizer tudo o que cada artigo diz. Parágrafos de até 4 frases.
+Referência longa, sem limite de palavras: cada seção do esquema tratada com profundidade, com ressalvas, conflitos e contexto dos estudos. Cerca de 40 referências por guia; várias fontes podem sustentar a mesma afirmação, e o guia não precisa dizer tudo o que cada artigo diz. Parágrafos com introdução, desenvolvimento e conclusão, nunca de uma ou duas frases; citações como manda a skill escrita-caa.
 
 ## Componentes (no MDX, sem importar)
 
 | Componente | Quando usar |
 |---|---|
 | `<Protocolo titulo="...">` + lista numerada | Procedimento com ordem. Cada passo começa com verbo |
-| `<Checklist titulo="...">` + lista | Itens a conferir, sem ordem |
-| `<ArvoreDeDecisao>` | Escolha que depende de condições. As folhas aparecem como "Ação recomendada": use só se os achados recomendam a ação |
+| `<Checklist titulo="...">` + lista | Itens a conferir, sem ordem, só se a própria fonte traz a lista. Nunca monte um checklist a partir de princípios |
+| `<ArvoreDeDecisao>` | Escolha que depende de condições, só se a fonte propõe a decisão. Nunca invente perguntas nem folhas |
 | `<Dica>` | Truque prático que esteja num achado |
 | `<Aviso>` | Risco ou conteúdo provisório. No máximo um |
 | `<ExemploReal>` | Só com material real do JP |

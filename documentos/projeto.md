@@ -9,7 +9,7 @@ Portal aberto, em português do Brasil, sobre criação animal em bases agroecol
 | Produto | Para quê | Tamanho | Quem faz |
 |---|---|---|---|
 | **Guia** (página do site) | Referência completa e detalhada sobre o tema | Longo, sem limite de palavras; cerca de 40 referências | Claude monta, JP edita e aprova |
-| **Vídeo** | Apresentação dos dados, com o JP falando | Cerca de 15 minutos | Claude faz o roteiro em tópicos; JP grava |
+| **Vídeo** | Explicação do tema, sem mencionar o guia, com o JP falando | Cerca de 15 minutos | Claude faz o roteiro em tópicos; JP grava |
 | **Slides** | As seções do guia, de forma leve, para estudar ou apresentar | Até 50 slides | Claude monta, JP revisa |
 | **Resumo em PDF** | Uma página com o essencial de tudo | 1 página A4 | Gerado no build |
 

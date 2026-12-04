@@ -11,7 +11,7 @@ Escreva o guia você mesmo, nesta conversa, sem agentes de redação.
 2. **Achados (interno).** Se `achados.csv` estiver vazio, chame o agente **extrator** uma vez. Ele lê só os artigos do guia e anota, por parte do esquema, cada achado com página e citação exata. A planilha é a sua base de trabalho; o JP não precisa marcá-la.
 3. Rode `node scripts/achados.mjs conferir <caminho>`. Corrija os erros da planilha antes de escrever.
 4. Se `guia.mdx` já existir com texto real, pergunte antes de substituir.
-5. Escreva `src/content/guias/<caminho>/guia.mdx` com `rascunho: true`, na ordem do esquema. Toda afirmação factual vem de um achado marcado "sim", com a marca `{/* A07 */}` e a citação `[@chave]`. Parte do esquema sem achado: não invente; avise o JP. Conflito entre artigos: mostre os dois lados no texto.
+5. Escreva `src/content/guias/<caminho>/guia.mdx` com `rascunho: true`, na ordem do esquema. Toda afirmação factual vem de um achado marcado "sim", com a marca `{/* A07 */}`; as citações `[@chave]` seguem a skill escrita-caa (sem citação direta, uma por parágrafo para a mesma fonte, não em toda frase), e todo parágrafo tem introdução, desenvolvimento e conclusão. Parte do esquema sem achado: não invente; avise o JP. Conflito entre artigos: mostre os dois lados no texto.
 6. Rode `node scripts/achados.mjs conferir <caminho>`, `npm run check` e `npm run build`. Corrija os erros e veja cada aviso.
 7. Chame o agente **conferente** uma vez. Corrija cada erro de conteúdo com a menor mudança possível, uma vez só, e rode o passo 6 de novo. **Não chame o conferente outra vez.** O que sobrar vai para o JP.
 8. Rode `npm run guias` e mostre ao JP:

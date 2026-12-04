@@ -5,7 +5,9 @@ description: Como escrever o roteiro do vídeo de um guia do portal CAA (roteiro
 
 # Roteiro do vídeo (roteiro.md)
 
-O vídeo apresenta os dados do guia em cerca de 15 minutos. O JP fala para a câmera durante a maior parte do tempo; de vez em quando, aparecem na tela capas de livros e artigos, trechos, esquemas e figuras do guia.
+O vídeo é sobre o **tema**, e não sobre o guia (regra do JP): explica o assunto para quem nunca leu nada, com começo, meio e fim próprios. **Nunca mencione o guia**, o portal, os slides ou o PDF, nem "neste guia" ou "as fontes do guia". As informações continuam vindo só das fontes do guia (achados "sim"), com a mesma força e as mesmas ressalvas, mas a ordem e os blocos seguem as perguntas que o espectador faria, e não as seções do guia. Dê exemplos práticos, sobretudo de criação animal, quando o tema permitir.
+
+O vídeo dura cerca de 15 minutos. O JP fala para a câmera durante a maior parte do tempo; de vez em quando, aparecem na tela capas de livros e artigos, trechos, esquemas e figuras do guia.
 
 O roteiro é **em tópicos**: a ideia do que dizer, não o texto para ler. O JP fala com as próprias palavras.
 
@@ -15,7 +17,7 @@ Confira `src/content.config.ts` (coleção `roteiros`). Use `formato: explicativ
 
 ## Blocos
 
-De 6 a 10 blocos, na ordem das seções do guia. Cada bloco:
+De 6 a 10 blocos, na ordem das perguntas do tema (o que é, quem define, de onde vem, qual a ideia, como se faz, o que se critica), não na ordem das seções do guia. Cada bloco:
 
 ```markdown
 ## 3. Os animais na agroecologia (2 min)
@@ -29,12 +31,12 @@ De 6 a 10 blocos, na ordem das seções do guia. Cada bloco:
 **Na tela:** capa de Dumont et al. (2013); esquema dos cinco princípios (imagens/principios.svg).
 ```
 
-- Primeiro bloco: a pergunta do guia e por que importa (1 min).
-- Último bloco: o essencial (o Em 1 minuto) e onde achar o guia, os slides e o PDF (1 min).
+- Primeiro bloco: um gancho sobre o tema e as perguntas que o vídeo responde (1 min).
+- Último bloco: a síntese e uma pergunta para o espectador levar para a propriedade (1 min). Sem convite para o guia, os slides ou o site.
 - A soma das durações dá cerca de 15 minutos.
 
 ## Rigor
 
-- Só conteúdo do guia aprovado. Mesma força de afirmação; as ressalvas aparecem.
+- Só conteúdo das fontes do guia aprovado, sem citar o guia. Mesma força de afirmação; as ressalvas aparecem.
 - Toda fonte citada no tópico está nas referências do guia.
-- Capa ou trecho de artigo na tela: só para identificar a fonte. Figura de artigo só com licença aberta; senão, use a figura redesenhada do guia.
+- Capa ou trecho de artigo na tela: só para identificar a fonte. Figura de artigo só com licença aberta; senão, use os esquemas e as fotos dos slides (`imagens/`).

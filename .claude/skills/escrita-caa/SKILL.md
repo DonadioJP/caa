@@ -27,11 +27,27 @@ Produtores rurais, estudantes, extensionistas e pesquisadores no Brasil. O leito
 
 ## Frases e parágrafos
 
-- Frases de até 25 palavras. Parágrafos de até 4 frases.
+- Frases de até 25 palavras.
+- **Todo parágrafo tem introdução, desenvolvimento e conclusão**: abre com a ideia, desenvolve com os fatos e fecha dizendo o que isso mostra. Nunca um parágrafo de uma ou duas frases. Em geral, de 3 a 6 frases.
+- **Nada de fato solto.** Cada número ou dado serve ao argumento do parágrafo e é explicado. Errado: "Em entrevistas na África, 57% definiram agroecologia como agricultura que não prejudica o ambiente." jogado sem dizer o que isso mostra nem por que importa.
 - Uma ideia por frase. A informação mais importante primeiro.
 - Voz ativa ("A vaca absorve" e não "É absorvido pela vaca").
 - Números concretos em vez de adjetivos ("nas primeiras 6 horas" e não "rapidamente"), sempre com fonte.
 - Prefira verbos a substantivos abstratos ("avaliar o colostro" e não "a realização da avaliação do colostro").
+
+## Citações (regra do JP)
+
+- **Sem citação direta.** Nunca o autor como sujeito da frase: nada de "Para Loconto e Fouilleux, ...", "Dumont e colaboradores propõem ...", "Segundo Hernandez, ...", "Os dados vêm do estudo de Hernandez". Escreva a ideia e ponha a fonte no fim: "São propostos cinco princípios para sistemas de produção animal agroecológicos (Dumont et al., 2013):".
+- Quando for posição ou crítica, e não resultado, diga isso sem nomear o autor no texto: "Há quem critique ...", "Uma das críticas é ...", com a fonte no fim.
+- **Mesma fonte, uma citação por parágrafo**, no fim do trecho que ela sustenta. Nunca repetir a mesma citação em frases seguidas. Várias fontes no mesmo parágrafo: cite onde a fonte muda, ou todas juntas no fim.
+- **Não cite em toda frase.** Contexto geral, ligações entre ideias e conclusões do próprio texto ficam sem citação. A citação vai onde o leitor precisa conferir um dado, um número ou uma posição específica.
+- As marcas `{/* A07 */}` continuam em toda frase factual: são invisíveis no site e servem só à conferência.
+- **Citação de segunda mão é bem-vinda.** Se um artigo do guia cita outro autor com uma frase útil, cite o autor original (Gliessman, 2006), não só o artigo que o citou. A referência original vem copiada da lista de referências do artigo (nunca inventada) e entra no `.bib`; o "Achado principal" dela é a ideia como o artigo a apresenta. Na planilha, o achado fica com a chave do artigo lido e a coluna `cita_original` com a chave do autor original.
+
+## Ficar no tema do guia
+
+- Cada guia responde a uma pergunta (o título). Tudo no texto, incluindo o Em 1 minuto e as lacunas, fala dessa pergunta.
+- Não traga recortes de outro guia: num guia de fundamentos ("O que é agroecologia?"), nada de "faltam comparações em propriedades leiteiras" ou de dados de leite. Lacunas e limites são as do tema do guia.
 
 ## Rigor
 

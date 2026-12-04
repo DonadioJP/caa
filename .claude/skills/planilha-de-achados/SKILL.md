@@ -24,6 +24,7 @@ CSV em UTF-8 com BOM, separado por vírgula, com aspas nos campos que tiverem v�
 | `nivel` | Forte, Moderada ou Limitada, segundo graduacao-de-evidencias |
 | `pagina` | Sempre com "p." ("p. 12-15"; sem isso o Excel troca por data) |
 | `citacao` | Trecho exato e curto, no idioma original. Dois trechos: separe com ` / ` |
+| `cita_original` | Opcional. Quando o achado é de segunda mão (o artigo cita outro autor), a chave do autor original, com a referência copiada da lista do artigo para o `.bib`. O guia pode então citar o original. Ver escrita-caa |
 | `observacao_jp` | **Só o JP preenche** |
 
 ## Regras de extração
@@ -37,7 +38,7 @@ CSV em UTF-8 com BOM, separado por vírgula, com aspas nos campos que tiverem v�
 
 ## No texto do guia
 
-- Toda frase factual termina com a marca `{/* A07 */}` (ou `{/* A07, A12 */}`) e traz a citação `[@chave]`.
+- Toda frase factual termina com a marca `{/* A07 */}` (ou `{/* A07, A12 */}`), invisível no site. A citação `[@chave]` segue a skill escrita-caa: uma vez por parágrafo para a mesma fonte, no fim, sem nomear o autor no texto.
 - Nunca afirme que "as fontes não dizem" algo. Lacuna é só a que está no esquema do JP ou num achado. Se o guia não orienta um ponto, escreva "este guia ainda não orienta...".
 - Ao cortar, nunca tire ressalva, conflito nem contexto do estudo, e nunca junte duas fontes numa frase que só uma sustenta.
 - Todo número tem de estar num achado da marca.
