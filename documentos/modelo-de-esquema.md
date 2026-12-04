@@ -1,39 +1,26 @@
 # Esquema: <título do guia>
 
-<!-- Modelo: mude, apague e acrescente seções à vontade. Só três coisas são
-     obrigatórias em todo guia: Em 1 minuto, selo de evidência e Referências. -->
+<!-- Proposta do Claude, feita a partir dos artigos que o JP escolheu.
+     Curta: títulos das partes e, para cada uma, um ou dois parágrafos sobre o que ela explora.
+     O JP comenta no chat ou edita aqui; o guia segue a versão final deste arquivo.
+     Obrigatórios em todo guia: Em 1 minuto, selo de evidência e Referências. -->
 
-## Mensagem principal
-<!-- Uma ou duas frases: o que o leitor deve levar deste guia. -->
+**Mensagem principal:** <uma frase>
 
-## Leitor e escopo
-<!-- Para quem é, o que entra e o que fica de fora. -->
+**Selo de evidência proposto:** <forte, moderada, limitada ou posicionamento>, porque <motivo em uma frase>
 
-## Seções
-<!-- Um bloco por seção, na ordem da página. O código (S1, S2...) liga a seção aos
-     achados da planilha. Artigos: chaves do Zotero, se você já souber. -->
+## 1. <Título da parte>
 
-### S1. A ciência por trás
-- Pergunta:
-- Artigos:
-- Formato: texto
+<O que esta parte explora, em um ou dois parágrafos curtos, e quais artigos a sustentam.>
 
-### S2. Práticas no campo
-- Pergunta:
-- Artigos:
-- Formato: protocolo, checklist, árvore de decisão ou texto
+## 2. <Título da parte>
 
-### S3. Controvérsias e lacunas
-- Pergunta: o que não se sabe, e o que vale para pasto e clima tropical?
-- Artigos:
-- Formato: texto
+<...>
 
-## Precisa aparecer
+## Práticas no campo
 
-## Não pode aparecer
+<O que o produtor vai encontrar: passos, checklist, decisões.>
 
-## Decisões do JP
-- Selo de evidência: (forte, moderada, limitada ou posicionamento; pode decidir depois dos achados)
-- Referências: cerca de 40
-- Slides e roteiro do vídeo: depois da aprovação
-- Exemplo real, figuras ou calculadora:
+## Lacunas
+
+<O que os artigos não respondem, sobretudo para pasto e clima tropical no Brasil.>

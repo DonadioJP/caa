@@ -103,17 +103,19 @@ A lista atualizada fica no fim do `README.md`. O modelo de guia está completo (
 
 ## Produção de guias
 
-O JP decide a ciência e a edição; o Claude extrai, monta e confere.
+O JP escolhe os artigos, ajusta o esquema e aprova o texto; o Claude propõe o esquema, escreve e confere.
 
-1. **JP**: põe os artigos na pasta do guia no Zotero e escreve `pesquisa/<caminho>/esquema.md` (base: `documentos/modelo-de-esquema.md`; `node scripts/achados.mjs novo <caminho>` cria os arquivos).
-2. `/achados <guia>`: o agente **extrator** lê só esses artigos e preenche `pesquisa/<caminho>/achados.csv`.
-3. **JP**: marca cada achado na coluna `usar` (sim, talvez, não), decide conflitos e o selo.
-4. `/montar <guia>`: o Claude escreve o `guia.mdx` (rascunho) só com os achados "sim"; o script confere e o agente **conferente** lê uma vez. Erro de conteúdo é corrigido uma vez; observação de redação vai para o JP.
-5. **JP**: edita o texto e escreve a linha "Aprovado pelo JP" em `pesquisa/<caminho>/aprovacao.md`.
+1. **JP**: põe os artigos (cerca de 40), com PDF, na pasta do guia no Zotero.
+2. `/esquema <guia>`: o Claude lê os artigos e propõe `pesquisa/<caminho>/esquema.md`, curto: títulos das partes, um ou dois parágrafos sobre cada uma e o selo proposto (modelo: `documentos/modelo-de-esquema.md`).
+3. **JP**: diz o que mudar, até aprovar o esquema.
+4. `/montar <guia>`: o agente **extrator** anota os achados na planilha interna `achados.csv` (todos "sim"; o JP não marca), e o Claude escreve o `guia.mdx` (rascunho) seguindo o esquema; o script confere e o agente **conferente** lê uma vez. Erro de conteúdo é corrigido uma vez; o resto vai para o JP.
+5. **JP**: lê e edita, ou pede mudanças, até aprovar; então escreve a linha "Aprovado pelo JP" em `pesquisa/<caminho>/aprovacao.md`.
 6. `/publicar <guia>`.
-7. `/slides <guia>` (agente **aulas**, até 50 slides) e `/roteiro <guia>` (roteiro do vídeo em tópicos). Depois da gravação, `/editar-video`.
+7. `/slides <guia>` (agente **aulas**, até 50 slides, PDF e PowerPoint).
+8. `/roteiro <guia>` (roteiro do vídeo em tópicos).
+9. **JP** grava; `/editar-video <guia>`.
 
-- Todo conteúdo factual vem de um achado marcado "sim". Nada de conhecimento próprio. Não buscar artigos sem o JP pedir.
+- Todo conteúdo factual vem de um achado da planilha, tirado de um artigo do guia, com página e citação. Nada de conhecimento próprio. Não buscar artigos sem o JP pedir.
 - Só o JP escreve `aprovacao.md`: nunca crie nem edite esse arquivo. Um hook bloqueia o commit de guia publicado sem ele. Isentos: `.claude/hooks/isentos.txt`.
 - Tamanho: referência longa, sem limite de palavras, com cerca de 40 referências. Várias fontes podem sustentar a mesma afirmação; o guia não precisa dizer tudo o que cada artigo diz.
 - `pesquisa/` e `videos/` são privados. A planilha pública (`achados.csv` na pasta do guia, gerada com `node scripts/achados.mjs publicar <caminho>`) não leva as citações exatas nem as observações do JP, e aparece para baixar abaixo das Referências.

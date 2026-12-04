@@ -17,16 +17,15 @@ O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
 
 ## As etapas de um guia
 
-1. **Esquema (JP).** Escreve `pesquisa/<caminho>/esquema.md`: seções, a pergunta de cada seção, o que precisa e o que não pode aparecer.
-2. **Artigos (JP).** Põe cerca de 40 artigos, com PDF, na pasta do guia no Zotero.
-3. **Achados (Claude).** `/achados`: o agente extrator lê os artigos e preenche `achados.csv`. Se o JP pedir, Claude pré-marca sugestões.
-4. **Seleção (JP).** Marca cada achado (sim ou não), decide os conflitos e o selo.
-5. **Guia (Claude).** `/montar`: escreve o guia só com os achados "sim"; script, build e uma leitura do conferente.
-6. **Edição e aprovação (JP).** Edita o texto e escreve "Aprovado pelo JP" em `aprovacao.md`.
-7. **Publicação.** `/publicar`: tira o rascunho, gera o PDF e a planilha pública. O push só com o JP.
-8. **Slides (Claude).** `/slides`: até 50 slides a partir do guia aprovado, sempre no mesmo modelo.
-9. **Roteiro do vídeo (Claude).** `/roteiro`: tópicos de cada bloco, não texto para ler.
-10. **Vídeo (JP e Claude).** O JP grava; `/editar-video` corta, põe legendas e insere as figuras.
+1. **Artigos (JP).** Escolhe os artigos, cerca de 40, e os põe com PDF na pasta do guia no Zotero.
+2. **Esquema (Claude).** `/esquema`: lê os artigos e propõe o esquema de forma curta: os títulos das partes e um ou dois parágrafos sobre o que cada uma explora, mais o selo de evidência proposto.
+3. **Ajustes (JP).** Diz o que mudar no esquema, até aprová-lo.
+4. **Guia (Claude).** `/montar`: lê os artigos, anota os achados com página e citação (planilha interna) e escreve o guia seguindo o esquema aprovado; script, build e uma leitura do conferente.
+5. **Leitura e edição (JP).** Lê, edita ou pede mudanças, até aprovar. Então escreve "Aprovado pelo JP" em `aprovacao.md`.
+6. **Publicação.** `/publicar`: tira o rascunho, gera o PDF e a planilha pública. O push só com o JP.
+7. **Slides (Claude).** `/slides`: até 50 slides a partir do guia aprovado, sempre no mesmo modelo, em PDF e PowerPoint.
+8. **Roteiro do vídeo (Claude).** `/roteiro`: tópicos de cada bloco, não texto para ler.
+9. **Gravação e edição (JP e Claude).** O JP grava; `/editar-video` corta, põe legendas e insere as figuras.
 
 ## O guia: referência longa
 

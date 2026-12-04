@@ -5,14 +5,14 @@ description: Formato da planilha de achados de um guia do portal CAA (pesquisa/<
 
 # Planilha de achados
 
-A planilha liga cada fato do guia a um artigo e a uma página. Se um fato não está num achado marcado "sim" pelo JP, ele não entra no guia, no PDF nem na aula.
+A planilha liga cada fato do guia a um artigo e a uma página. É a base interna do Claude para escrever o guia: o JP não precisa marcá-la. Se um fato não está num achado marcado "sim", ele não entra no guia, no PDF nem nos slides.
 
 CSV em UTF-8 com BOM, separado por vírgula, com aspas nos campos que tiverem vírgula, aspas ou quebra de linha. Crie com `node scripts/achados.mjs novo <caminho>` e confira com `node scripts/achados.mjs conferir <caminho>`.
 
 | Coluna | Conteúdo |
 |---|---|
 | `id` | A01, A02... Não reaproveite nem renumere |
-| `usar` | **Só o JP preenche**: sim, talvez ou não. Deixe vazio |
+| `usar` | O extrator preenche "sim". O JP pode trocar por "não" para tirar um achado |
 | `secao` | Código do esquema (S1, S2...) |
 | `chave` | Chave do artigo em `biblioteca.bib` |
 | `referencia` | Autor et al. (Ano), como no `.bib` |

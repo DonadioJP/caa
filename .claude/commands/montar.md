@@ -1,25 +1,24 @@
 ---
-description: Monta a página do guia com os achados marcados "sim", na ordem do esquema do JP
+description: Escreve o guia a partir do esquema aprovado pelo JP e dos artigos dele
 argument-hint: <nome ou slug do guia>
 ---
 
 Guia: **$ARGUMENTS**
 
-Escreva você mesmo, nesta conversa, sem agentes de redação.
+Escreva o guia você mesmo, nesta conversa, sem agentes de redação.
 
-1. Ache o caminho em `src/data/taxonomia.ts`. Leia `pesquisa/<caminho>/esquema.md` e `achados.csv`, e as skills planilha-de-achados, modelo-de-guia, escrita-caa e graduacao-de-evidencias. Pare se não houver achado "sim" ou se o selo não estiver decidido. "Talvez" não entra.
-2. Rode `node scripts/achados.mjs conferir <caminho>`. Erros na planilha: mostre ao JP e pare.
-3. Se `guia.mdx` já existir com texto real, pergunte antes de substituir.
-4. Escreva `src/content/guias/<caminho>/guia.mdx` com `rascunho: true`, na ordem do esquema, seguindo as decisões de `observacao_jp`. Seção sem achado "sim": não invente; avise o JP.
-5. Rode `node scripts/achados.mjs conferir <caminho>`, `npm run check` e `npm run build`. Corrija os erros e veja cada aviso.
-6. Chame o agente **conferente** uma vez. Corrija cada erro de conteúdo com a menor mudança possível, uma vez só, e rode o passo 5 de novo. **Não chame o conferente outra vez.** O que sobrar vai para o JP.
-7. Mostre ao JP:
-   - endereços em `npm run dev`: a página, `http://localhost:4321/<caminho>/`, e o resumo, `http://localhost:4321/resumos/<caminho>/`;
-   - palavras, selo, número de fontes, seções sem achado;
-   - erros corrigidos, o que ele precisa decidir e as observações.
+1. Ache o caminho em `src/data/taxonomia.ts`. Leia `pesquisa/<caminho>/esquema.md` e as skills planilha-de-achados, modelo-de-guia, escrita-caa e graduacao-de-evidencias. Pare se o JP ainda não aprovou o esquema nesta conversa ou no próprio arquivo.
+2. **Achados (interno).** Se `achados.csv` estiver vazio, chame o agente **extrator** uma vez. Ele lê só os artigos do guia e anota, por parte do esquema, cada achado com página e citação exata. A planilha é a sua base de trabalho; o JP não precisa marcá-la.
+3. Rode `node scripts/achados.mjs conferir <caminho>`. Corrija os erros da planilha antes de escrever.
+4. Se `guia.mdx` já existir com texto real, pergunte antes de substituir.
+5. Escreva `src/content/guias/<caminho>/guia.mdx` com `rascunho: true`, na ordem do esquema. Toda afirmação factual vem de um achado marcado "sim", com a marca `{/* A07 */}` e a citação `[@chave]`. Parte do esquema sem achado: não invente; avise o JP. Conflito entre artigos: mostre os dois lados no texto.
+6. Rode `node scripts/achados.mjs conferir <caminho>`, `npm run check` e `npm run build`. Corrija os erros e veja cada aviso.
+7. Chame o agente **conferente** uma vez. Corrija cada erro de conteúdo com a menor mudança possível, uma vez só, e rode o passo 6 de novo. **Não chame o conferente outra vez.** O que sobrar vai para o JP.
+8. Rode `npm run guias` e mostre ao JP:
+   - o endereço em `npm run dev`: `http://localhost:4321/<caminho>/`, e o resumo, `http://localhost:4321/resumos/<caminho>/`;
+   - palavras, selo, número de referências, partes sem achado;
+   - erros corrigidos e o que ele precisa decidir.
 
-   Rode `npm run guias` para atualizar a lista.
+Peça que ele leia e edite `guia.mdx` direto (mantendo as marcas `{/* A07 */}`) ou peça as mudanças no chat. Repita até ele aprovar. Quando aprovar, ele escreve "Aprovado pelo JP" e a data em `pesquisa/<caminho>/aprovacao.md`. O próximo passo é `/publicar $ARGUMENTS`.
 
-   Peça que ele edite `guia.mdx` direto, mantendo as marcas `{/* A07 */}`, e, quando estiver bom, escreva "Aprovado pelo JP" e a data em `pesquisa/<caminho>/aprovacao.md`. O próximo passo é `/publicar $ARGUMENTS`.
-
-Aula: só se o JP pedir, com o agente **aulas** e uma leitura do **conferente**.
+Mudança pedida pelo JP que traga fato novo: só com achado de um artigo do guia. Se não houver, diga isso a ele.
