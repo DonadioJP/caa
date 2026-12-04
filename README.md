@@ -11,7 +11,7 @@ Feito com [Astro](https://astro.build): o conteúdo é escrito em Markdown/MDX, 
 npm install
 npx playwright install chromium   # uma vez: o navegador que gera os PDFs
 npm run dev        # site local em http://localhost:4321, mostra rascunhos
-npm run build      # gera o site final em dist/ + resumos em PDF + índice de busca
+npm run build      # gera o site final em dist/ + resumos em PDF + slides em PDF e PowerPoint + índice de busca
 npm run preview    # abre o site final (a busca só funciona aqui)
 npm run check      # confere erros de tipo e de esquema
 npm run guias      # atualiza guias.csv, a lista de guias
@@ -165,7 +165,7 @@ Até 50 slides, sempre no mesmo modelo, sem teste de conhecimento. O build para 
 
 Você escreve só o miolo. Separe os slides com uma linha `---` entre linhas em branco. O **primeiro** slide que você escreve é o "Por que é importante?". Notas do apresentador começam com `Note:`.
 
-A capa, "O que você vai ver" (opcional), os pontos-chave e o último slide de contato são gerados. O contato é o mesmo em todas as apresentações e fica em `src/data/contato.ts`.
+A capa, "O que você vai ver" (opcional), os pontos-chave e o último slide de contato são gerados. No `npm run build`, `scripts/gerar-slides.mjs` salva cada apresentação em `/aulas/<guia>.pdf` e `/aulas/<guia>.pptx` (PowerPoint editável, com as notas do apresentador), e a página do guia ganha os links para baixar. No PowerPoint, as fontes Alegreya e Alegreya Sans só aparecem se estiverem instaladas no computador. O contato é o mesmo em todas as apresentações e fica em `src/data/contato.ts`.
 
 Na apresentação: **F** = tela cheia, **S** = notas do apresentador, **Esc** = visão geral.
 
@@ -256,8 +256,7 @@ Todos de código aberto; confira a licença antes de instalar outro.
 
 - [x] Primeiro guia pelo processo novo (O que é agroecologia?, rascunho)
 - [ ] Refazer "O que é agroecologia?" como referência longa (cerca de 40 artigos)
-- [ ] Slides para baixar em PDF e PowerPoint
-- [ ] Perfil do Bluesky em `src/data/contato.ts`
+- [x] Slides para baixar em PDF e PowerPoint
 - [ ] Guia de colostro: rascunho parado, feito pelo processo antigo
 - [ ] Primeira calculadora (colostro)
 - [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)

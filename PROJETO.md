@@ -42,7 +42,7 @@ O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
 - Seguem as seções do guia, com pouco texto por slide, figuras e esquemas. Só informação: sem teste de conhecimento.
 - Capa com o título do guia. Último slide sempre igual: o portal, o site, o Bluesky e a licença (`src/data/contato.ts`).
 - Sem marca d'água nem assinatura pessoal nos slides. Livres para usar, com atribuição (CC BY-SA 4.0).
-- Abrem no site e serão baixáveis em PDF e PowerPoint (a fazer).
+- Abrem no site e podem ser baixados em PDF e em PowerPoint editável, gerados no build (`scripts/gerar-slides.mjs`).
 
 ## O vídeo
 
@@ -67,6 +67,4 @@ Uma página A4: título, mensagem principal, Em 1 minuto, um diagrama opcional, 
 
 ## A fazer
 
-- [ ] Perfil do Bluesky em `src/data/contato.ts`
-- [ ] Baixar os slides em PDF e PowerPoint
 - [ ] Refazer o guia "O que é agroecologia?" como referência longa, com mais artigos

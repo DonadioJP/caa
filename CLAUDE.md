@@ -17,7 +17,7 @@ npm install        # uma vez, e sempre que package.json mudar
 npx playwright install chromium   # uma vez: navegador dos PDFs e dos PNGs da marca
 npm run dev        # site local em http://localhost:4321, mostra rascunhos
 npm run check      # erros de tipo e de esquema: rode antes de cada commit
-npm run build      # site final em dist/ + resumos em PDF + índice de busca (Pagefind)
+npm run build      # site final em dist/ + resumos em PDF + slides em PDF e PowerPoint + índice de busca (Pagefind)
 npm run preview    # abre o site final; a busca só funciona aqui
 node marca/gerar-marca.mjs   # regenera os SVGs da marca em public/marca/
 node marca/gerar-png.cjs     # regenera os PNGs da marca (usa Playwright)
@@ -54,7 +54,7 @@ Ordem: cabeçalho (título, tags) → botões "Ver slides" e "Resumo em PDF" →
 - Cada guia tem "Em 1 minuto" (2 a 5 frases para o produtor) e um selo de evidência (`forte`, `moderada`, `limitada`, `posicionamento`).
 - Um guia pode ser publicado só com texto e referências e ganhar aula, calculadora e vídeo depois.
 
-**Slides** (`aula.md`, Reveal.js): até 50, sempre no mesmo modelo, sem teste de conhecimento. Capa, pontos-chave e o último slide de contato (`src/data/contato.ts`, igual em todos) são gerados; o autor escreve o miolo, uma parte por seção do guia. Sem marca d'água nem assinatura pessoal; livres para usar (CC BY-SA). Em breve, também para baixar em PDF e PowerPoint.
+**Slides** (`aula.md`, Reveal.js): até 50, sempre no mesmo modelo, sem teste de conhecimento. Capa, pontos-chave e o último slide de contato (`src/data/contato.ts`, igual em todos) são gerados; o autor escreve o miolo, uma parte por seção do guia. Sem marca d'água nem assinatura pessoal; livres para usar (CC BY-SA). O build gera também o PDF e o PowerPoint editável para baixar (`scripts/gerar-slides.mjs`, com PptxGenJS).
 
 **Vídeo**: cerca de 15 minutos, o JP falando para a câmera, com capas de artigos e livros, trechos e esquemas na tela de vez em quando. O roteiro (`roteiro.md`, skill roteiro-de-video) é em tópicos por bloco: a ideia, os pontos, as fontes, o que mostrar e a duração. Não é texto para ler.
 

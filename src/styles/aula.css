@@ -45,4 +45,5 @@
 .reveal .fim h2 { font-size: 2em; }
 .reveal .fim small { color: #4E5A4A; }
 
+@media print { .voltar { display: none; } }
 .voltar { position: fixed; top: 12px; left: 12px; z-index: 30; font: 700 15px 'Alegreya Sans', system-ui, sans-serif; color: #1F6596; background: #FFFFFFE6; padding: 6px 12px; border-radius: 8px; text-decoration: none; }

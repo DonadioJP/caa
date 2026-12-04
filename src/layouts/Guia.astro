@@ -33,6 +33,9 @@ const migalhas = secao ? [...secao.ancestrais, { nome: secao.nome, caminho: seca
 // resumo não sair; então, no site publicado, o PDF sempre existe. No `npm run dev`
 // não há PDF: o botão abre a página que vira o PDF.
 const urlDoResumo = import.meta.env.DEV ? url(`resumos/${guia.id}/`) : url(`resumos/${guia.id}.pdf`);
+// Os slides para baixar também saem depois do build (scripts/gerar-slides.mjs):
+// só aparecem no site final (npm run build e npm run preview).
+const baixarSlides = aula && !import.meta.env.DEV;
 const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
 ---
 <Base titulo={d.titulo} descricao={d.descricao}>
@@ -54,6 +57,12 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
       {aula?.data.duracaoMin && <span class="duracao">{aula.data.duracaoMin} min</span>}
       <a class="botao secundario" href={urlDoResumo}>Resumo em PDF</a>
     </div>
+    {baixarSlides && (
+      <p class="baixar">Baixar os slides, livres para usar e adaptar:
+        <a href={url(`aulas/${guia.id}.pdf`)} download>PDF</a> ·
+        <a href={url(`aulas/${guia.id}.pptx`)} download>PowerPoint</a>
+      </p>
+    )}
   </header>
 
   <EmUmMinuto itens={d.emUmMinuto} />
@@ -93,4 +102,5 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
   .acoes { margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
   .duracao { color: var(--tinta-suave); font-size: .9rem; }
   .datas { color: var(--tinta-suave); font-size: .85rem; margin-top: 2rem; }
+  .baixar { font-size: .9em; color: var(--tinta-suave); margin: .6rem 0 0; }
 </style>

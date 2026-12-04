@@ -6,5 +6,5 @@ export const contato = {
   /** Endereço público do portal. */
   site: 'https://donadiojp.github.io',
   /** Perfil no Bluesky, sem o @ (ex.: nome.bsky.social). */
-  bluesky: '',
+  bluesky: 'jpdonadio.bsky.social',
 };
