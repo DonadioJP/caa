@@ -26,7 +26,7 @@ function situacao(id) {
   }
   if (existsSync(`${pasta}/achados.csv`) && lerCsv(lerTexto(`${pasta}/achados.csv`)).linhas.length) return 'achados';
   const esquema = `${pasta}/esquema.md`;
-  if (existsSync(esquema) && lerTexto(esquema) !== lerTexto('modelos/esquema.md')) return 'esquema';
+  if (existsSync(esquema) && lerTexto(esquema) !== lerTexto('documentos/modelo-de-esquema.md')) return 'esquema';
   return 'planejado';
 }
 

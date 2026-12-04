@@ -1,8 +1,8 @@
 # Criação Animal Agroecológica
 
-> Projeto aberto. Conteúdo sob **CC BY-SA 4.0**, código sob **GPL-3.0-or-later**, fontes sob **SIL OFL**. Detalhes em [LICENCAS.md](LICENCAS.md); para participar, veja [CONTRIBUINDO.md](CONTRIBUINDO.md).
+> Projeto aberto. Conteúdo sob **CC BY-SA 4.0**, código sob **GPL-3.0-or-later**, fontes sob **SIL OFL**. Detalhes em [licencas/](licencas/README.md); para participar, veja [documentos/contribuindo.md](documentos/contribuindo.md).
 
-Portal educativo sobre produção animal em bases agroecológicas. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). Veja [PROJETO.md](PROJETO.md).
+Portal educativo sobre produção animal em bases agroecológicas. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). Veja [documentos/projeto.md](documentos/projeto.md).
 Feito com [Astro](https://astro.build): o conteúdo é escrito em Markdown/MDX, e o site é gerado como páginas estáticas, leves e rápidas no celular.
 
 ## Rodar no computador
@@ -22,7 +22,8 @@ npm run guias      # atualiza guias.csv, a lista de guias
 ```
 caa/
 ├── guias.csv                  ← LISTA DE GUIAS: descrição e situação de cada um (npm run guias)
-├── modelos/esquema.md         ← modelo do esquema de um guia
+├── documentos/                ← plano do projeto, modelo de esquema, como contribuir
+├── licencas/                  ← licenças do conteúdo, do código e das fontes
 ├── pesquisa/                  ← privada: esquema, planilha e artigos de cada guia
 ├── bibliografia/
 │   ├── biblioteca.bib         ← exportação automática do Zotero (Better BibTeX)

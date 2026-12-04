@@ -1,6 +1,6 @@
 # Criação Animal Agroecológica (CAA)
 
-Portal educativo, aberto e em português do Brasil sobre produção animal em bases agroecológicas, para produtores, estudantes, pesquisadores e extensionistas. Começa pela bovinocultura de leite a pasto e foi feito para crescer para outras espécies. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). O plano completo está em `PROJETO.md`. Autor: João Pedro Donadio (JP), engenheiro agrônomo e pesquisador.
+Portal educativo, aberto e em português do Brasil sobre produção animal em bases agroecológicas, para produtores, estudantes, pesquisadores e extensionistas. Começa pela bovinocultura de leite a pasto e foi feito para crescer para outras espécies. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). O plano completo está em `documentos/projeto.md`. Autor: João Pedro Donadio (JP), engenheiro agrônomo e pesquisador.
 
 ## Como trabalhar com o JP
 
@@ -43,7 +43,7 @@ Astro (site estático) + MDX, Reveal.js (aulas), rehype-citation (citações a p
 
 ## Modelo de guia (definido pelo JP)
 
-Cada guia tem o seu esquema, escrito pelo JP a partir de `modelos/esquema.md`. Obrigatórios em todos: Em 1 minuto, selo de evidência e Referências. O restante abaixo é a base, e o esquema do guia pode mudá-la.
+Cada guia tem o seu esquema, escrito pelo JP a partir de `documentos/modelo-de-esquema.md`. Obrigatórios em todos: Em 1 minuto, selo de evidência e Referências. O restante abaixo é a base, e o esquema do guia pode mudá-la.
 
 Ordem: cabeçalho (título, tags) → botões "Ver slides" e "Resumo em PDF" → **A ciência por trás** → **Práticas no campo** → **Exemplo real** → **Calculadora** → **Referências** → **Caderno de Campo** (opcional, em `caderno.md`; o layout o põe sempre no fim da página).
 
@@ -91,7 +91,7 @@ Produtores rurais no celular, com sinal fraco. Páginas leves, nada que dependa 
 
 ## Código aberto (princípio do projeto)
 
-- Conteúdo sob CC BY-SA 4.0, código sob GPL-3.0-or-later, fontes sob SIL OFL. Veja `LICENCAS.md`.
+- Conteúdo sob CC BY-SA 4.0, código sob GPL-3.0-or-later, fontes sob SIL OFL. Veja `licencas/README.md`.
 - **Só adicione dependências de código aberto**, com licença compatível (MIT, BSD, Apache-2.0, ISC, MPL, LGPL, GPL). Confira a licença antes de instalar e avise o JP.
 - Nada de serviços proprietários de rastreamento, anúncios ou CDNs de terceiros para fontes e scripts: tudo é servido pelo próprio site.
 - Imagens de terceiros só com licença aberta (CC BY, CC BY-SA, CC0, domínio público), com fonte e licença na legenda.
@@ -105,7 +105,7 @@ A lista atualizada fica no fim do `README.md`. O modelo de guia está completo (
 
 O JP decide a ciência e a edição; o Claude extrai, monta e confere.
 
-1. **JP**: põe os artigos na pasta do guia no Zotero e escreve `pesquisa/<caminho>/esquema.md` (base: `modelos/esquema.md`; `node scripts/achados.mjs novo <caminho>` cria os arquivos).
+1. **JP**: põe os artigos na pasta do guia no Zotero e escreve `pesquisa/<caminho>/esquema.md` (base: `documentos/modelo-de-esquema.md`; `node scripts/achados.mjs novo <caminho>` cria os arquivos).
 2. `/achados <guia>`: o agente **extrator** lê só esses artigos e preenche `pesquisa/<caminho>/achados.csv`.
 3. **JP**: marca cada achado na coluna `usar` (sim, talvez, não), decide conflitos e o selo.
 4. `/montar <guia>`: o Claude escreve o `guia.mdx` (rascunho) só com os achados "sim"; o script confere e o agente **conferente** lê uma vez. Erro de conteúdo é corrigido uma vez; observação de redação vai para o JP.

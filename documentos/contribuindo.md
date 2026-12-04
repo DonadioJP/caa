@@ -15,7 +15,7 @@ O portal é aberto e aceita contribuições de produtores, estudantes, pesquisad
 - Siga o modelo de guia (veja `README.md`): A ciência por trás, Práticas no campo, Exemplo real, Calculadora, Referências, Caderno de Campo.
 - "A ciência por trás" é escrita em terceira pessoa, com citações (Autor et al., Ano) e uma seção de limitações.
 - Toda afirmação científica tem referência com DOI ou link estável.
-- Imagens só com licença aberta e fonte indicada (veja `LICENCAS.md`).
+- Imagens só com licença aberta e fonte indicada (veja `licencas/README.md`).
 
 ## Licença das contribuições
 

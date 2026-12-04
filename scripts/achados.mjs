@@ -36,7 +36,7 @@ const guia = `src/content/guias/${caminho}/guia.mdx`;
 if (comando === 'novo') {
   mkdirSync(`${pasta}/textos`, { recursive: true });
   if (existsSync(`${pasta}/esquema.md`)) console.log(`Já existe: ${pasta}/esquema.md`);
-  else { copyFileSync('modelos/esquema.md', `${pasta}/esquema.md`); console.log(`Criado: ${pasta}/esquema.md`); }
+  else { copyFileSync('documentos/modelo-de-esquema.md', `${pasta}/esquema.md`); console.log(`Criado: ${pasta}/esquema.md`); }
   if (existsSync(planilha)) console.log(`Já existe: ${planilha}`);
   else { writeFileSync(planilha, escreverCsv(COLUNAS, [], ',')); console.log(`Criada: ${planilha}`); }
   process.exit(0);
