@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Fazendas da rede RAD comparadas à convencional</title>
+  <desc id="d">Barras: leite por vaca por ano, 5.700 litros na rede RAD contra 6.300 na convencional comparada; concentrado por vaca, cerca de 450 kg contra 800 kg.</desc>
+  <rect width="600" height="360" fill="#F7F9F5"/>
+  <text x="20" y="35" font-size="21" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="20" dy="0">Leite, L por vaca por ano</tspan></text>
+  <rect x="160" y="50" width="289.5238095238095" height="30" fill="#3B6B2A"/><text x="459.5238095238095" y="73" font-size="20" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="459.5238095238095" dy="0">5.700</tspan></text>
+  <rect x="160" y="90" width="320" height="30" fill="#4E5A4A"/><text x="490" y="113" font-size="20" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="490" dy="0">6.300</tspan></text>
+  <text x="150" y="73" font-size="18" fill="#1B2318" font-weight="400" text-anchor="end"><tspan x="150" dy="0">RAD</tspan></text><text x="150" y="113" font-size="18" fill="#1B2318" font-weight="400" text-anchor="end"><tspan x="150" dy="0">Conv.</tspan></text>
+  <text x="20" y="175" font-size="21" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="20" dy="0">Concentrado, kg por vaca</tspan></text>
+  <rect x="160" y="190" width="180" height="30" fill="#3B6B2A"/><text x="350" y="213" font-size="20" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="350" dy="0">450</tspan></text>
+  <rect x="160" y="230" width="320" height="30" fill="#4E5A4A"/><text x="490" y="253" font-size="20" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="490" dy="0">800</tspan></text>
+  <text x="150" y="213" font-size="18" fill="#1B2318" font-weight="400" text-anchor="end"><tspan x="150" dy="0">RAD</tspan></text><text x="150" y="253" font-size="18" fill="#1B2318" font-weight="400" text-anchor="end"><tspan x="150" dy="0">Conv.</tspan></text>
+  <text x="300" y="346" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="300" dy="0">Dados: Bonaudo et al., 2014. Poucas fazendas, sem controle estatístico</tspan></text>
+</svg>

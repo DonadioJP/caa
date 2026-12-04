@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Etapas da transição na produção animal</title>
+  <desc id="d">Escada de três degraus: eficiência, substituição de insumos e, no topo, redesenho, em que a meta passa a ser criar valor na propriedade ou na comunidade.</desc>
+  <rect width="560" height="420" fill="#F7F9F5"/>
+  <rect x="20" y="280" width="170" height="95" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="105" y="315" font-size="22" fill="#7A3F22" font-weight="700" text-anchor="middle"><tspan x="105" dy="0">Eficiência</tspan></text><text x="105" y="342" font-size="17" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="105" dy="0">ganhos de</tspan><tspan x="105" dy="20.4">eficiência</tspan></text>
+  <rect x="195" y="185" width="170" height="190" rx="8" fill="#E4F0F8" stroke="#1F6596" stroke-width="2"/><text x="280" y="220" font-size="22" fill="#1F6596" font-weight="700" text-anchor="middle"><tspan x="280" dy="0">Substituição</tspan></text><text x="280" y="247" font-size="17" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">substituição</tspan><tspan x="280" dy="20.4">de insumos</tspan></text>
+  <rect x="370" y="90" width="170" height="285" rx="8" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/><text x="455" y="125" font-size="22" fill="#3B6B2A" font-weight="700" text-anchor="middle"><tspan x="455" dy="0">Redesenho</tspan></text><text x="455" y="152" font-size="17" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="455" dy="0">criar valor na</tspan><tspan x="455" dy="20.4">propriedade e na</tspan><tspan x="455" dy="20.4">comunidade</tspan></text>
+  <text x="280" y="406" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Esquema a partir de Dumont et al., 2025</tspan></text>
+</svg>

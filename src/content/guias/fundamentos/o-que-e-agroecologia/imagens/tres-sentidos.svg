@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Agroecologia como ciência, prática e movimento</title>
+  <desc id="d">Três círculos que se sobrepõem: ciência, prática e movimento social; a agroecologia está na interseção dos três.</desc>
+  <rect width="560" height="470" fill="#F7F9F5"/>
+  <circle cx="200" cy="170" r="125" fill="#E4F0F8" stroke="#1F6596" stroke-width="3" fill-opacity=".85"/>
+  <circle cx="360" cy="170" r="125" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="3" fill-opacity=".75"/>
+  <circle cx="280" cy="300" r="125" fill="#F5E9E0" stroke="#7A3F22" stroke-width="3" fill-opacity=".7"/>
+  <text x="150" y="130" font-size="28" fill="#1F6596" font-weight="700" text-anchor="middle"><tspan x="150" dy="0">Ciência</tspan></text>
+  <text x="410" y="130" font-size="28" fill="#3B6B2A" font-weight="700" text-anchor="middle"><tspan x="410" dy="0">Prática</tspan></text>
+  <text x="280" y="375" font-size="28" fill="#7A3F22" font-weight="700" text-anchor="middle"><tspan x="280" dy="0">Movimento</tspan></text>
+  <text x="280" y="225" font-size="24" fill="#1B2318" font-weight="700" text-anchor="middle"><tspan x="280" dy="0">agroecologia</tspan></text>
+  <text x="280" y="456" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Esquema a partir de Wezel et al., 2009</tspan></text>
+</svg>

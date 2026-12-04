@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Marcos da agroecologia</title>
+  <desc id="d">Linha do tempo: 1928, data dada por várias revisões; 1950, primeiro livro com o termo no título; anos 1970, contramovimento na América Latina; 1978, primeiro mestrado, no México; 1989, proposta como novo paradigma; 1991, primeiro doutorado e primeira revista; 1993, formação da Via Campesina; 2000, entra no programa do MST.</desc>
+  <rect width="560" height="520" fill="#F7F9F5"/>
+  <line x1="150" y1="35" x2="150" y2="460" stroke="#DCE3D5" stroke-width="4"/>
+  <circle cx="150" cy="45" r="9" fill="#1F6596"/>
+  <text x="132" y="53" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1928</tspan></text><text x="172" y="53" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">data dada por várias revisões</tspan></text>
+  <circle cx="150" cy="101" r="9" fill="#1F6596"/>
+  <text x="132" y="109" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1950</tspan></text><text x="172" y="109" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">primeiro livro com o termo no título</tspan></text>
+  <circle cx="150" cy="157" r="9" fill="#7A3F22"/>
+  <text x="132" y="165" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">anos 1970</tspan></text><text x="172" y="165" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">contramovimento na América Latina</tspan></text>
+  <circle cx="150" cy="213" r="9" fill="#1F6596"/>
+  <text x="132" y="221" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1978</tspan></text><text x="172" y="221" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">primeiro mestrado, no México</tspan></text>
+  <circle cx="150" cy="269" r="9" fill="#1F6596"/>
+  <text x="132" y="277" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1989</tspan></text><text x="172" y="277" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">proposta como novo paradigma</tspan></text>
+  <circle cx="150" cy="325" r="9" fill="#1F6596"/>
+  <text x="132" y="333" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1991</tspan></text><text x="172" y="333" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">primeiro doutorado e primeira revista</tspan></text>
+  <circle cx="150" cy="381" r="9" fill="#1F6596"/>
+  <text x="132" y="389" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">1993</tspan></text><text x="172" y="389" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">formação da Via Campesina</tspan></text>
+  <circle cx="150" cy="437" r="9" fill="#7A3F22"/>
+  <text x="132" y="445" font-size="22" fill="#1B2318" font-weight="700" text-anchor="end"><tspan x="132" dy="0">2000</tspan></text><text x="172" y="445" font-size="20" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="172" dy="0">entra no programa do MST</tspan></text>
+  <text x="280" y="488" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Galt et al., 2024; Tittonell, 2023; Suárez-Torres et al., 2017;</tspan><tspan x="280" dy="20.4">Altieri, 1989; Hernandez, 2020</tspan></text>
+</svg>

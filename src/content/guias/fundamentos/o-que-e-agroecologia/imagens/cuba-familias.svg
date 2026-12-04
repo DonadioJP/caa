@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Famílias no movimento Campesino a Campesino em Cuba</title>
+  <desc id="d">Barras: pouco mais de 200 famílias em 1999 e 110 mil famílias dez anos depois. Números do próprio movimento.</desc>
+  <rect width="560" height="420" fill="#F7F9F5"/>
+  <text x="20" y="40" font-size="24" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="20" dy="0">Famílias no movimento, em Cuba</tspan></text>
+  <line x1="60" y1="330" x2="520" y2="330" stroke="#4E5A4A" stroke-width="2"/>
+  <rect x="110" y="327" width="120" height="3" fill="#3B6B2A"/>
+  <rect x="330" y="80" width="120" height="250" fill="#3B6B2A"/>
+  <text x="170" y="285" font-size="22" fill="#1B2318" font-weight="700" text-anchor="middle"><tspan x="170" dy="0">pouco mais</tspan><tspan x="170" dy="26.4">de 200</tspan></text>
+  <text x="390" y="70" font-size="26" fill="#1B2318" font-weight="700" text-anchor="middle"><tspan x="390" dy="0">110 mil</tspan></text>
+  <text x="170" y="360" font-size="22" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="170" dy="0">1999</tspan></text><text x="390" y="360" font-size="22" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="390" dy="0">2009</tspan></text>
+  <text x="280" y="406" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Dados: Rosset et al., 2011 (números do próprio movimento)</tspan></text>
+</svg>

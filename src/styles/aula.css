@@ -47,3 +47,12 @@
 
 @media print { .voltar { display: none; } }
 .voltar { position: fixed; top: 12px; left: 12px; z-index: 30; font: 700 15px 'Alegreya Sans', system-ui, sans-serif; color: #1F6596; background: #FFFFFFE6; padding: 6px 12px; border-radius: 8px; text-decoration: none; }
+
+/* Figuras. No aula.md, a imagem antes da lista fica ao lado do texto (como no PowerPoint);
+   a imagem depois da lista, ou sozinha, ocupa a largura abaixo do título. */
+.reveal .slides section > p:has(> img) { margin: .2em 0; text-align: center; }
+.reveal .slides section img { margin: 0; max-width: 100%; max-height: 400px; }
+.reveal .slides section > p:has(> img):has(+ ul, + ol) { float: right; width: 57%; margin: 0 0 0 3%; }
+.reveal .slides section > p:has(> img):has(+ ul, + ol) img { max-height: 470px; }
+.reveal .slides section > p:has(> img) + ul, .reveal .slides section > p:has(> img) + ol { overflow: hidden; font-size: .85em; }
+.reveal .slides section > small { display: block; clear: both; }

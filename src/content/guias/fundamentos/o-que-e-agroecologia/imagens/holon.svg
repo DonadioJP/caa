@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">A propriedade como hólon</title>
+  <desc id="d">Círculos encaixados: o animal e o agricultor dentro da propriedade, e a propriedade dentro da economia agrícola. Cada um é um todo e também uma parte.</desc>
+  <rect width="560" height="500" fill="#F7F9F5"/>
+  <circle cx="280" cy="220" r="200" fill="#E4F0F8" stroke="#1F6596" stroke-width="3"/>
+  <text x="280" y="60" font-size="22" fill="#1F6596" font-weight="700" text-anchor="middle"><tspan x="280" dy="0">Economia agrícola</tspan></text>
+  <circle cx="280" cy="240" r="140" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="3"/>
+  <text x="280" y="140" font-size="22" fill="#3B6B2A" font-weight="700" text-anchor="middle"><tspan x="280" dy="0">Propriedade</tspan></text>
+  <circle cx="220" cy="265" r="58" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/><text x="220" y="272" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="220" dy="0">Animal</tspan></text>
+  <circle cx="345" cy="265" r="58" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/><text x="345" y="272" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="345" dy="0">Agricultor</tspan></text>
+  <text x="280" y="452" font-size="19" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Cada um é um todo e uma parte</tspan></text>
+  <text x="280" y="486" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Esquema a partir de Bland e Bell, 2007 (proposta conceitual)</tspan></text>
+</svg>

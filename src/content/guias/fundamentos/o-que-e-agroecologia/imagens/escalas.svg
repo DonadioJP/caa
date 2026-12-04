@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">As escalas de estudo da agroecologia</title>
+  <desc id="d">Retângulos encaixados: a parcela dentro da propriedade, dentro da região, dentro do sistema alimentar. A informação é gerada sobretudo na parcela e na propriedade; as decisões são tomadas na região.</desc>
+  <rect width="560" height="470" fill="#F7F9F5"/>
+  <rect x="15" y="15" width="530" height="400" rx="8" fill="#E4F0F8" stroke="#1F6596" stroke-width="2"/><text x="35" y="50" font-size="24" fill="#1F6596" font-weight="700" text-anchor="start"><tspan x="35" dy="0">Sistema alimentar</tspan></text>
+  <rect x="45" y="70" width="470" height="325" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="65" y="105" font-size="22" fill="#7A3F22" font-weight="700" text-anchor="start"><tspan x="65" dy="0">Região: onde se decide</tspan></text>
+  <rect x="75" y="125" width="410" height="250" rx="8" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/><text x="95" y="160" font-size="22" fill="#3B6B2A" font-weight="700" text-anchor="start"><tspan x="95" dy="0">Propriedade</tspan></text>
+  <rect x="105" y="180" width="200" height="120" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/><text x="205" y="235" font-size="22" fill="#1B2318" font-weight="700" text-anchor="middle"><tspan x="205" dy="0">Parcela</tspan></text>
+  <text x="325" y="220" font-size="19" fill="#4E5A4A" font-weight="400" text-anchor="start"><tspan x="325" dy="0">A maior parte</tspan><tspan x="325" dy="22.8">da informação</tspan><tspan x="325" dy="22.8">nasce aqui</tspan></text>
+  <text x="280" y="456" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Esquema a partir de Dalgaard et al., 2003, e Gallardo-López et al., 2018</tspan></text>
+</svg>

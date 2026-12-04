@@ -35,12 +35,15 @@ function lerSlides() {
   const paraPng = (src, largura) => new Promise((ok) => {
     const img = new Image();
     img.onload = () => {
-      const escala = Math.max(1, largura / (img.naturalWidth || largura));
+      // Esquemas (SVG) são ampliados e vão em PNG; fotos ficam no tamanho original, em JPEG,
+      // para o PowerPoint não passar de dezenas de MB.
+      const vetor = /\.svg|image\/svg/.test(src);
+      const escala = vetor ? Math.max(1, largura / (img.naturalWidth || largura)) : 1;
       const c = document.createElement('canvas');
       c.width = Math.round((img.naturalWidth || largura) * escala);
       c.height = Math.round((img.naturalHeight || largura * 0.6) * escala);
       c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-      ok({ dados: c.toDataURL('image/png'), w: c.width, h: c.height });
+      ok({ dados: vetor ? c.toDataURL('image/png') : c.toDataURL('image/jpeg', 0.85), w: c.width, h: c.height });
     };
     img.onerror = () => ok(null);
     img.src = src;
