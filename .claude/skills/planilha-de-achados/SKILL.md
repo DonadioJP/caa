@@ -28,7 +28,7 @@ CSV em UTF-8 com BOM, separado por vírgula, com aspas nos campos que tiverem v�
 
 ## Regras de extração
 
-- Só os artigos da pasta do guia no Zotero. **5 a 8 achados por artigo, no máximo**, e só os que respondem a uma pergunta do esquema. Artigo que não responde a nenhuma: diga isso, sem achado.
+- Só os artigos da pasta do guia no Zotero. **2 a 6 achados por artigo**, já que o guia tem cerca de 40 artigos,, e só os que respondem a uma pergunta do esquema. Artigo que não responde a nenhuma: diga isso, sem achado.
 - O achado diz o mesmo que a citação: nem mais forte, nem mais amplo. "Associado a" não vira "causa". Número igual ao da fonte.
 - Leia métodos, resultados e discussão; não tire número do resumo. O que o artigo só cita de outro é achado de revisão: diga em `limites`.
 - Prática só de fonte que estudou ou recomenda aquela prática.

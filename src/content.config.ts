@@ -111,28 +111,18 @@ const guias = defineCollection({
 /*
  * Você escreve só o miolo da aula em Markdown (slides separados por ---).
  * Estes slides são gerados automaticamente a partir dos dados:
- *   1. Título + descrição          ← do guia
- *   3. O que você vai aprender     ← `destaques`
- *   6. Pontos-chave                ← `pontosChave` ou, se vazio, `emUmMinuto` do guia
- *   7. Teste seu conhecimento      ← `quiz` (aparece também na página do guia)
- *   8. Agradecimentos + o portal   ← fixo
+ *   1. Capa                        ← do guia
+ *   3. O que você vai ver          ← `destaques` (opcional)
+ *   5. Pontos-chave                ← `pontosChave` ou, se vazio, `emUmMinuto` do guia
+ *   6. Contato                     ← fixo, de src/data/contato.ts
+ * Até 50 slides no total: o build para se passar.
  */
 const aulas = defineCollection({
   loader: glob({ pattern: '**/aula.md', base: BASE_GUIAS, generateId: idDaPasta }),
   schema: z.object({
-    destaques: z.array(z.string()).min(2).max(6),
+    destaques: z.array(z.string()).max(6).optional(),
     pontosChave: z.array(z.string()).optional(),
     duracaoMin: z.number().optional(),
-    quiz: z.object({
-      multipla: z.object({
-        pergunta: z.string(),
-        opcoes: z.array(z.string()).min(2).max(5),
-        /** índice da opção correta, começando em 0 */
-        correta: z.number().int().min(0),
-        explicacao: z.string().optional(),
-      }),
-      praticas: z.array(z.string()).length(2),
-    }),
   }),
 });
 

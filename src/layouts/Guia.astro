@@ -2,9 +2,9 @@
 /**
  * TEMPLATE DO GUIA
  * Ordem na página:
- *   migalhas → título, descrição, selos, tags → [Iniciar aula] → Em 1 minuto
+ *   migalhas → título, descrição, selos, tags → [Ver slides] → Em 1 minuto
  *   → vídeo (se publicado) → texto do guia (Ciência, Práticas, Exemplo real)
- *   → calculadora → teste de conhecimento → referências → datas
+ *   → calculadora → referências → datas
  *   → Caderno de Campo (caderno.md, se existir: sempre o último bloco)
  */
 import { getEntry, render } from 'astro:content';
@@ -12,7 +12,6 @@ import Base from './Base.astro';
 import EmUmMinuto from '../components/guia/EmUmMinuto.astro';
 import Completude from '../components/guia/Completude.astro';
 import Evidencia from '../components/guia/Evidencia.astro';
-import Quiz from '../components/guia/Quiz.astro';
 import Video from '../components/guia/Video.astro';
 import Calculadora from '../components/guia/Calculadora.astro';
 import Caderno from '../components/guia/Caderno.astro';
@@ -51,7 +50,7 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
     <Completude c={c} />
     <ul class="tags">{d.tags.map((t) => <li><a href={url(`tags/${slugTag(t)}/`)}>#{t}</a></li>)}</ul>
     <div class="acoes">
-      {aula && <a class="botao" href={urlDaAula(guia.id)}>▶ Iniciar aula</a>}
+      {aula && <a class="botao" href={urlDaAula(guia.id)}>▶ Ver slides</a>}
       {aula?.data.duracaoMin && <span class="duracao">{aula.data.duracaoMin} min</span>}
       <a class="botao secundario" href={urlDoResumo}>Resumo em PDF</a>
     </div>
@@ -66,7 +65,6 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
   </article>
 
   {calc && <Calculadora ferramenta={calc} />}
-  {aula && <Quiz quiz={aula.data.quiz} />}
 
   {remarkPluginFrontmatter.referencias?.length > 0 && (
     <Referencias guia={guia.id} referencias={remarkPluginFrontmatter.referencias} achados={d.achados} />

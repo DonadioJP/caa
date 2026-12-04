@@ -1,6 +1,6 @@
 # Criação Animal Agroecológica (CAA)
 
-Portal educativo, aberto e em português do Brasil sobre produção animal em bases agroecológicas, para produtores, estudantes, pesquisadores e extensionistas. Começa pela bovinocultura de leite a pasto e foi feito para crescer para outras espécies. Autor: João Pedro Donadio (JP), engenheiro agrônomo e pesquisador.
+Portal educativo, aberto e em português do Brasil sobre produção animal em bases agroecológicas, para produtores, estudantes, pesquisadores e extensionistas. Começa pela bovinocultura de leite a pasto e foi feito para crescer para outras espécies. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). O plano completo está em `PROJETO.md`. Autor: João Pedro Donadio (JP), engenheiro agrônomo e pesquisador.
 
 ## Como trabalhar com o JP
 
@@ -45,7 +45,7 @@ Astro (site estático) + MDX, Reveal.js (aulas), rehype-citation (citações a p
 
 Cada guia tem o seu esquema, escrito pelo JP a partir de `modelos/esquema.md`. Obrigatórios em todos: Em 1 minuto, selo de evidência e Referências. O restante abaixo é a base, e o esquema do guia pode mudá-la.
 
-Ordem: cabeçalho (título, tags) → botões "Iniciar aula" e "Resumo em PDF" → **A ciência por trás** → **Práticas no campo** → **Exemplo real** → **Calculadora** → **Referências** → **Caderno de Campo** (opcional, em `caderno.md`; o layout o põe sempre no fim da página).
+Ordem: cabeçalho (título, tags) → botões "Ver slides" e "Resumo em PDF" → **A ciência por trás** → **Práticas no campo** → **Exemplo real** → **Calculadora** → **Referências** → **Caderno de Campo** (opcional, em `caderno.md`; o layout o põe sempre no fim da página).
 
 - *A ciência por trás*, com subestrutura sugerida: Contexto e importância; Mecanismos; Resumo das evidências; Controvérsias, lacunas e limitações; Direções futuras.
 - *Práticas no campo*: protocolos numerados, métodos e equipamentos, checklists, árvores de decisão (`<ArvoreDeDecisao arvore={{ pergunta, sim, nao }}>`, folhas com `acao`; funciona sem JavaScript), dicas, links para guias relacionados.
@@ -54,9 +54,9 @@ Ordem: cabeçalho (título, tags) → botões "Iniciar aula" e "Resumo em PDF" �
 - Cada guia tem "Em 1 minuto" (2 a 5 frases para o produtor) e um selo de evidência (`forte`, `moderada`, `limitada`, `posicionamento`).
 - Um guia pode ser publicado só com texto e referências e ganhar aula, calculadora e vídeo depois.
 
-**Aula** (Reveal.js): título → por que é importante → o que você vai aprender → temas → protocolos → pontos-chave → teste (1 múltipla escolha + 2 questões práticas) → agradecimentos. Título, destaques, pontos-chave, teste e agradecimentos são gerados do frontmatter de `aula.md`; o autor escreve só o miolo.
+**Slides** (`aula.md`, Reveal.js): até 50, sempre no mesmo modelo, sem teste de conhecimento. Capa, pontos-chave e o último slide de contato (`src/data/contato.ts`, igual em todos) são gerados; o autor escreve o miolo, uma parte por seção do guia. Sem marca d'água nem assinatura pessoal; livres para usar (CC BY-SA). Em breve, também para baixar em PDF e PowerPoint.
 
-**Vídeo**: não é a gravação dos slides. O roteiro (`roteiro.md`) diz, por bloco, o que se fala e o que aparece na tela (campo, demonstração, entrevista).
+**Vídeo**: cerca de 15 minutos, o JP falando para a câmera, com capas de artigos e livros, trechos e esquemas na tela de vez em quando. O roteiro (`roteiro.md`, skill roteiro-de-video) é em tópicos por bloco: a ideia, os pontos, as fontes, o que mostrar e a duração. Não é texto para ler.
 
 **Resumo em PDF**: A4, uma página, tema claro, gerado no build para todo guia publicado: título, mensagem científica principal (`resumo.mensagem`, ou a `descricao`), pontos práticos (o "Em 1 minuto"), diagrama opcional (`resumo.diagrama`, `resumo.legenda`), link e QR code do guia. Página-fonte em `src/pages/resumos/[...slug].astro`; `scripts/gerar-resumos.mjs` faz o PDF com Playwright e para o build se passar de uma página. Texto de no mínimo 9 pt; o tamanho do arquivo não tem limite.
 
@@ -75,7 +75,7 @@ Ordem: cabeçalho (título, tags) → botões "Iniciar aula" e "Resumo em PDF" �
 Conceito: **o corte da paisagem** (céu, pasto, solo). Tokens em `src/styles/global.css`, com temas Dia (claro) e Anoitecer (escuro).
 
 - `--pasto` (verde) = marca e prática: botão principal, Em 1 minuto, Protocolo.
-- `--ceu` (azul) = aprender: links, foco do teclado, aula, vídeo, teste, calculadora.
+- `--ceu` (azul) = aprender: links, foco do teclado, slides, vídeo, calculadora.
 - `--terra` (marrom, terra roxa) = o campo: Dica, Checklist, Caderno de Campo, selo de evidência.
 - `--sol` (âmbar) = só avisos.
 - `--ilu-*` = só ilustração (símbolo, paisagem, mapa). Nunca texto.
@@ -110,11 +110,12 @@ O JP decide a ciência e a edição; o Claude extrai, monta e confere.
 3. **JP**: marca cada achado na coluna `usar` (sim, talvez, não), decide conflitos e o selo.
 4. `/montar <guia>`: o Claude escreve o `guia.mdx` (rascunho) só com os achados "sim"; o script confere e o agente **conferente** lê uma vez. Erro de conteúdo é corrigido uma vez; observação de redação vai para o JP.
 5. **JP**: edita o texto e escreve a linha "Aprovado pelo JP" em `pesquisa/<caminho>/aprovacao.md`.
-6. `/publicar <guia>`. Aula (agente **aulas**) e vídeo (`/editar-video`) só quando o JP pedir.
+6. `/publicar <guia>`.
+7. `/slides <guia>` (agente **aulas**, até 50 slides) e `/roteiro <guia>` (roteiro do vídeo em tópicos). Depois da gravação, `/editar-video`.
 
 - Todo conteúdo factual vem de um achado marcado "sim". Nada de conhecimento próprio. Não buscar artigos sem o JP pedir.
 - Só o JP escreve `aprovacao.md`: nunca crie nem edite esse arquivo. Um hook bloqueia o commit de guia publicado sem ele. Isentos: `.claude/hooks/isentos.txt`.
-- Tamanho: até cerca de 1.600 palavras, flexível; ressalvas não contam e nunca são cortadas para caber.
+- Tamanho: referência longa, sem limite de palavras, com cerca de 40 referências. Várias fontes podem sustentar a mesma afirmação; o guia não precisa dizer tudo o que cada artigo diz.
 - `pesquisa/` e `videos/` são privados. A planilha pública (`achados.csv` na pasta do guia, gerada com `node scripts/achados.mjs publicar <caminho>`) não leva as citações exatas nem as observações do JP, e aparece para baixar abaixo das Referências.
 - Zotero: uma pasta por guia em `CAA > seção > guia`. O `biblioteca.bib` já inclui os itens das subpastas; deixe desmarcado "Export all child collections", que só cria um arquivo vazio por pasta. PDFs e notas são lidos com `scripts/zotero.mjs`, com o Zotero aberto. Taxonomia nova: rode `node scripts/gerar-colecoes-zotero.mjs` e cole o resultado no Zotero.
 - O guia de colostro foi feito com o processo antigo e está parado como rascunho; dossiê e verificações estão em `processo-antigo/`, na pasta dele em `pesquisa/`. As marcas `{/* C001 */}` são desse dossiê.

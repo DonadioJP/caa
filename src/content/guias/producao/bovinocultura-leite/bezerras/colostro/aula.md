@@ -1,5 +1,5 @@
 ---
-# Slides 1 (título), 3 (destaques), 6 (pontos-chave), 7 (teste) e 8 (agradecimentos)
+# Capa, destaques, pontos-chave e contato
 # são gerados a partir destes dados. O miolo está abaixo.
 destaques:
   - Por que a bezerra depende do colostro e o que a evidência sustenta
@@ -13,19 +13,6 @@ pontosChave:
   - Com a bezerra na vaca, confira se mamou e intervenha quando preciso (prática não testada).
   - "Proteína do sangue, de 24 horas depois do primeiro colostro até 10 dias de idade: sem corte comprovado no Brasil."
 duracaoMin: 24
-quiz:
-  multipla:
-    pergunta: Segundo o guia, o que significa um colostro com Brix de 22% ou mais?
-    opcoes:
-      - Sugere colostro bom, mas o teste não foi validado em mestiças tropicais
-      - Garante que a bezerra receberá anticorpos suficientes, em qualquer raça
-      - Foi validado em colostro de mestiças Holandês × Zebu
-      - Dispensa conferir se a bezerra mamou
-    correta: 0
-    explicacao: Em meta-análise, na maioria com Holandês, Brix de 22% ou mais deu 94,3% de probabilidade de colostro bom. O guia diz que o Brix não foi validado em mestiças tropicais.
-  praticas:
-    - Uma bezerra nasce no piquete, com a mãe, em dia de chuva forte. O que o guia manda conferir e fazer, e o que ele diz sobre o quanto essa orientação foi testada?
-    - O colostro de uma vaca deu Brix de 20%. O que o guia manda considerar, o que ele ainda não indica e por que esse valor deve ser lido com cautela?
 ---
 
 ## O que está em jogo: a bezerra nasce quase sem anticorpos e depende do colostro

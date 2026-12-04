@@ -2,7 +2,7 @@
 
 > Projeto aberto. Conteúdo sob **CC BY-SA 4.0**, código sob **GPL-3.0-or-later**, fontes sob **SIL OFL**. Detalhes em [LICENCAS.md](LICENCAS.md); para participar, veja [CONTRIBUINDO.md](CONTRIBUINDO.md).
 
-Portal educativo sobre produção animal em bases agroecológicas.
+Portal educativo sobre produção animal em bases agroecológicas. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). Veja [PROJETO.md](PROJETO.md).
 Feito com [Astro](https://astro.build): o conteúdo é escrito em Markdown/MDX, e o site é gerado como páginas estáticas, leves e rápidas no celular.
 
 ## Rodar no computador
@@ -41,7 +41,7 @@ caa/
     │   ├── guias/             ← um guia = uma pasta (veja abaixo)
     │   ├── caderno/           ← entradas avulsas do Caderno de Campo
     │   └── builds/            ← Open Machines
-    ├── components/guia/       ← Protocolo, Checklist, Dica, Caderno, Quiz…
+    ├── components/guia/       ← Protocolo, Checklist, Dica, Caderno…
     ├── layouts/               ← Base (todas as páginas) e Guia (template do guia)
     ├── lib/                   ← funções auxiliares
     ├── pages/                 ← rotas do site
@@ -55,7 +55,7 @@ O caminho da pasta é o endereço do guia **e** define a seção. Não é precis
 ```
 src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
 ├── guia.mdx       → a página do guia                      (obrigatório)
-├── aula.md        → os slides da aula                     (opcional)
+├── aula.md        → os slides (até 50)                    (opcional)
 ├── roteiro.md     → roteiro do vídeo, não é publicado     (opcional)
 ├── caderno.md     → Caderno de Campo, no fim da página    (opcional)
 ├── achados.csv    → planilha pública de achados, para baixar (opcional, gerada)
@@ -65,7 +65,7 @@ src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
 Endereços gerados:
 
 - Guia: `/producao/bovinocultura-leite/bezerras/colostro/`
-- Aula: `/aulas/producao/bovinocultura-leite/bezerras/colostro/`
+- Slides: `/aulas/producao/bovinocultura-leite/bezerras/colostro/`
 
 ### guia.mdx
 
@@ -143,7 +143,7 @@ Se faltar o achado de uma referência citada, a tabela mostra "—" e o `npm run
 
 ### Resumo em PDF
 
-Todo guia publicado ganha um PDF A4 de uma página, gerado no `npm run build`, no tema claro: título, mensagem científica principal, pontos práticos (o "Em 1 minuto"), um diagrama opcional, o link do guia e um QR code para ele. O botão "Resumo em PDF" fica ao lado de "Iniciar aula".
+Todo guia publicado ganha um PDF A4 de uma página, gerado no `npm run build`, no tema claro: título, mensagem científica principal, pontos práticos (o "Em 1 minuto"), um diagrama opcional, o link do guia e um QR code para ele. O botão "Resumo em PDF" fica ao lado de "Ver slides".
 
 ```yaml
 resumo:
@@ -161,15 +161,17 @@ Texto em primeira pessoa e em tom narrativo: uma história de campo, um bastidor
 
 ### aula.md — slides
 
+Até 50 slides, sempre no mesmo modelo, sem teste de conhecimento. O build para se passar de 50.
+
 Você escreve só o miolo. Separe os slides com uma linha `---` entre linhas em branco. O **primeiro** slide que você escreve é o "Por que é importante?". Notas do apresentador começam com `Note:`.
 
-Os slides de título, "O que você vai aprender", pontos-chave, teste de conhecimento e agradecimentos são gerados a partir do frontmatter, e o mesmo teste aparece também na página do guia.
+A capa, "O que você vai ver" (opcional), os pontos-chave e o último slide de contato são gerados. O contato é o mesmo em todas as apresentações e fica em `src/data/contato.ts`.
 
 Na apresentação: **F** = tela cheia, **S** = notas do apresentador, **Esc** = visão geral.
 
 ### roteiro.md — vídeo
 
-O vídeo **não** é a gravação dos slides. Ele conta o tema com outra linguagem: campo, demonstração, entrevista ou você explicando para a câmera. O roteiro tem, para cada bloco, o que você **fala** e o que aparece **na tela**, e lista as imagens a captar (`imagensNecessarias`).
+Cerca de 15 minutos, você falando para a câmera, com capas de artigos e livros, trechos e esquemas na tela de vez em quando. O roteiro é em tópicos por bloco (a ideia, os pontos, as fontes, o que mostrar e a duração), não texto para ler. Lista as imagens a mostrar em `imagensNecessarias`.
 
 Quando o vídeo estiver no PeerTube, atualize o guia:
 
@@ -188,7 +190,7 @@ O conceito é **o corte da paisagem**: céu, pasto e solo. Cada camada tem uma f
 | Camada | Token | Função |
 |---|---|---|
 | Pasto (verde) | `--pasto` | a marca e a prática: botão, "Em 1 minuto", Protocolo |
-| Céu (azul) | `--ceu` | aprender: links, aula, vídeo, teste, calculadora |
+| Céu (azul) | `--ceu` | aprender: links, slides, vídeo, calculadora |
 | Terra (marrom) | `--terra` | o campo: Dica, Checklist, Caderno, selo de evidência |
 | Sol (âmbar) | `--sol` | só avisos |
 
@@ -227,19 +229,19 @@ Mouse: passar por cima mostra o resumo. Toque: o primeiro toque mostra o resumo,
 
 ## Completude dos guias
 
-Cada guia mostra o que já tem: **Texto · Aula · Calculadora · Vídeo**. Um guia pode ser publicado só com texto e referências e ganhar o resto depois.
+Cada guia mostra o que já tem: **Texto · Slides · Calculadora · Vídeo**. Um guia pode ser publicado só com texto e referências e ganhar o resto depois.
 
 O **painel de produção** em `/painel/` compara os guias planejados (em `taxonomia.ts`) com o que já existe. Para que um guia planejado seja reconhecido, o nome da pasta deve ser igual ao slug planejado.
 
 ## Novo guia, passo a passo
 
-Com o Claude Code: artigos no Zotero e esquema do guia, depois `/achados <guia>`, escolha dos achados na planilha, `/montar <guia>`, edição e aprovação do JP, `/publicar <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
+Com o Claude Code: artigos no Zotero e esquema do guia, depois `/achados <guia>`, escolha dos achados na planilha, `/montar <guia>`, edição e aprovação do JP, `/publicar <guia>`, depois `/slides <guia>` e `/roteiro <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
 
 1. Crie a pasta na seção certa, com o nome do slug planejado.
 2. Copie `guia.mdx` de um guia existente e preencha.
 3. Adicione as referências no Zotero (vão para `biblioteca.bib` sozinhas).
 4. Rode `npm run dev` e confira.
-5. Quando der: `aula.md`, depois `roteiro.md`, depois o vídeo.
+5. Quando der: `aula.md` (slides), `roteiro.md` e o vídeo.
 
 ## Programas e Zotero
 
@@ -252,7 +254,10 @@ Todos de código aberto; confira a licença antes de instalar outro.
 
 ## Pendências
 
-- [ ] Primeiro guia pelo processo novo (esquema e planilha)
+- [x] Primeiro guia pelo processo novo (O que é agroecologia?, rascunho)
+- [ ] Refazer "O que é agroecologia?" como referência longa (cerca de 40 artigos)
+- [ ] Slides para baixar em PDF e PowerPoint
+- [ ] Perfil do Bluesky em `src/data/contato.ts`
 - [ ] Guia de colostro: rascunho parado, feito pelo processo antigo
 - [ ] Primeira calculadora (colostro)
 - [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)

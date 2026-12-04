@@ -23,7 +23,7 @@ Três regras de prioridade: o **esquema do JP** (`pesquisa/<caminho>/esquema.md`
 
 ## Tamanho
 
-Até cerca de 1.600 palavras, flexível. Ressalvas, conflitos e contexto dos estudos não contam e não são cortados para caber. Se passar muito, corte um assunto inteiro e avise o JP. Parágrafos de até 4 frases.
+Referência longa, sem limite de palavras: cada seção do esquema tratada com profundidade, com ressalvas, conflitos e contexto dos estudos. Cerca de 40 referências por guia; várias fontes podem sustentar a mesma afirmação, e o guia não precisa dizer tudo o que cada artigo diz. Parágrafos de até 4 frases.
 
 ## Componentes (no MDX, sem importar)
 

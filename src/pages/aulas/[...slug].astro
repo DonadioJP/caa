@@ -1,14 +1,13 @@
 ---
 /**
- * AULA (Reveal.js)
+ * SLIDES DO GUIA (Reveal.js), até 50 no total
  * Estrutura fixa:
- *   1. Título + descrição            (gerado do guia)
+ *   1. Capa: título + descrição      (gerada do guia)
  *   2. Por que é importante?         (você escreve, em aula.md)
- *   3. O que você vai aprender       (gerado de `destaques`)
- *   4–5. Temas e protocolos          (você escreve, em aula.md)
- *   6. Pontos-chave                  (gerado)
- *   7. Teste de conhecimento         (gerado do `quiz`, resposta no fragmento seguinte)
- *   8. Agradecimentos + o portal     (fixo)
+ *   3. O que você vai ver            (gerado de `destaques`, se houver)
+ *   4. As seções do guia             (você escreve, em aula.md)
+ *   5. Pontos-chave                  (gerado)
+ *   6. Contato, igual em todas       (fixo, de src/data/contato.ts)
  * Atalhos: S = notas do apresentador · F = tela cheia · Esc = visão geral
  */
 import { getCollection, getEntry } from 'astro:content';
@@ -20,6 +19,9 @@ import 'reveal.js/theme/white.css';
 import '../../styles/aula.css';
 import { secaoDoGuia, urlDoGuia, url } from '../../lib/conteudo';
 import Simbolo from '../../components/marca/Simbolo.astro';
+import { contato } from '../../data/contato';
+
+const MAX_SLIDES = 50;
 
 export async function getStaticPaths() {
   const aulas = await getCollection('aulas');
@@ -49,7 +51,9 @@ const corpo = (aula.body ?? '').replace(/\(\.\/imagens\/([^)\s]+)\)/g, (m, nome)
 // O primeiro slide do aula.md é o "Por que é importante?" e entra antes dos destaques
 const [abertura, ...resto] = corpo.split(/\r?\n---\r?\n/);
 const miolo = resto.join('\n\n---\n\n');
-const letras = 'ABCDE';
+// Conta os slides: capa, abertura, destaques, miolo, pontos-chave e contato
+const total = 1 + 1 + (a.destaques?.length ? 1 : 0) + (miolo.trim() ? resto.length : 0) + 1 + 1;
+if (total > MAX_SLIDES) throw new Error(`${aula.id}: ${total} slides, o limite é ${MAX_SLIDES}`);
 // Paisagem como fundo de tela inteira na capa e no encerramento
 const fundoPaisagem = {
   'data-background-image': url('marca/paisagem.svg'),
@@ -64,7 +68,7 @@ const fundoPaisagem = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Aula: {g.titulo} · Criação Animal Agroecológica</title>
+    <title>Slides: {g.titulo} · Criação Animal Agroecológica</title>
     <meta name="robots" content="noindex" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
   </head>
@@ -85,51 +89,36 @@ const fundoPaisagem = {
           <textarea data-template set:text={abertura}></textarea>
         </section>
 
-        <!-- 3. O que você vai aprender -->
-        <section>
-          <p class="rotulo">Nesta aula</p>
-          <h2>O que você vai aprender</h2>
-          <ul>{a.destaques.map((d) => <li class="fragment">{d}</li>)}</ul>
-        </section>
+        <!-- 3. O que você vai ver -->
+        {a.destaques?.length && (
+          <section>
+            <p class="rotulo">Nesta apresentação</p>
+            <h2>O que você vai ver</h2>
+            <ul>{a.destaques.map((d) => <li>{d}</li>)}</ul>
+          </section>
+        )}
 
-        <!-- 4–5. Temas e protocolos (restante do aula.md) -->
+        <!-- 4. As seções do guia (restante do aula.md) -->
         {miolo.trim() && (
           <section data-markdown data-separator="^\r?\n---\r?\n$" data-separator-notes="^Note:">
             <textarea data-template set:text={miolo}></textarea>
           </section>
         )}
 
-        <!-- 6. Pontos-chave -->
+        <!-- 5. Pontos-chave -->
         <section>
           <p class="rotulo">Para levar</p>
           <h2>Pontos-chave</h2>
-          <ul>{pontos.map((p) => <li class="fragment">{p}</li>)}</ul>
+          <ul>{pontos.map((p) => <li>{p}</li>)}</ul>
         </section>
 
-        <!-- 7. Teste de conhecimento -->
-        <section>
-          <p class="rotulo ceu">Teste seu conhecimento</p>
-          <h2>{a.quiz.multipla.pergunta}</h2>
-          <ol type="A" class="opcoes">
-            {a.quiz.multipla.opcoes.map((o, i) => (
-              <li class:list={[{ 'fragment highlight-green': i === a.quiz.multipla.correta }]} data-fragment-index="1">{o}</li>
-            ))}
-          </ol>
-          {a.quiz.multipla.explicacao && <p class="fragment" data-fragment-index="1"><small>{letras[a.quiz.multipla.correta]}. {a.quiz.multipla.explicacao}</small></p>}
-        </section>
-        <section>
-          <p class="rotulo terra">Na prática</p>
-          <h2>Para discutir</h2>
-          <ol>{a.quiz.praticas.map((p) => <li>{p}</li>)}</ol>
-        </section>
-
-        <!-- 8. Agradecimentos -->
+        <!-- 6. Contato: o mesmo em todas as apresentações -->
         <section class="fim" {...fundoPaisagem}>
-          <div class="marca-capa"><Simbolo tamanho="1.8em" id="fim" /></div>
-          <h2>Obrigado!</h2>
-          <p>Guia completo, referências e calculadora:</p>
-          <p><strong>Criação Animal Agroecológica</strong></p>
-          <p><small>Ciência, prática e ética para uma pecuária integrada à natureza.<br />Conteúdo sob licença CC BY-SA 4.0.</small></p>
+          <h2>Criação Animal Agroecológica</h2>
+          <p>Guia completo, referências e materiais:</p>
+          {contato.site && <p><strong>{contato.site.replace(/^https?:\/\//, '')}</strong></p>}
+          {contato.bluesky && <p>Bluesky: <strong>@{contato.bluesky}</strong></p>}
+          <p><small>Livre para usar e adaptar, com atribuição: CC BY-SA 4.0.</small></p>
         </section>
       </div>
     </div>

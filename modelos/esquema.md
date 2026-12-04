@@ -34,6 +34,6 @@
 
 ## Decisões do JP
 - Selo de evidência: (forte, moderada, limitada ou posicionamento; pode decidir depois dos achados)
-- Tamanho: até cerca de 1.600 palavras, flexível; ressalvas não contam
-- Aula: não
+- Referências: cerca de 40
+- Slides e roteiro do vídeo: depois da aprovação
 - Exemplo real, figuras ou calculadora:
