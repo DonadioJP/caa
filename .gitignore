@@ -4,6 +4,9 @@ dist/
 .DS_Store
 pesquisa/
 videos/
+# Biblioteca privada de fotos do JP: só cópias reduzidas e sem metadados vão para imagens/ dos guias
+fotos/
+.Rhistory
 # Arquivos por subcoleção do Better BibTeX: só o biblioteca.bib é usado
 bibliografia/biblioteca-*.bib
 

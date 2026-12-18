@@ -255,16 +255,46 @@ Todos de código aberto; confira a licença antes de instalar outro.
 
 ## Pendências
 
-- [x] Primeiro guia pelo processo novo (O que é agroecologia?, rascunho)
-- [ ] Refazer "O que é agroecologia?" como referência longa (cerca de 40 artigos)
-- [x] Slides para baixar em PDF e PowerPoint
+### O que é agroecologia? (publicar tudo junto)
+
+- [ ] JP revisa e edita o guia, os slides e o roteiro; mudanças maiores vão para o Claude, feitas sobre a versão editada
+- [ ] Fonte e licença das 12 fotos dos slides; trocar a de gado sob árvores (parece de banco de imagens) e decidir sobre a ilustração do sistema tradicional (parece feita por IA)
+- [ ] No guia, conferir a frase sobre Holandesa e Jersey: está atribuída a Dumont et al. (2013), mas vem de Sijpestijn et al. (2022)
+- [ ] Zotero: ano de Matheus et al. (está 2027) e título de Herrero et al. (2010), pelo DOI
+- [ ] Decidir se quatro temas que estão só nas notas dos slides ganham slide: Madsen, a disputa na FAO, permacultura e escala
+- [ ] Imagens do vídeo: esquemas dos 10 elementos e dos cinco princípios (Claude); capas de Wezel et al. (2009), Loconto e Fouilleux (2019) e Dumont et al. (2013) (JP)
+- [ ] Gravar a narração no Audacity (WAV, mono, 48 kHz) em `videos/brutos/o-que-e-agroecologia.wav`
+- [ ] `/editar-video o-que-e-agroecologia`; o JP ajusta o projeto no FilmCraft e exporta
+- [ ] Enviar ao PeerTube (vídeo, legenda, licença CC BY-SA) e pôr o endereço no guia
+- [ ] `git push` (publica o site) e conferir a página, a planilha e o QR code
+
+### Vídeo de apresentação do canal (fundamentos/como-usar)
+
+- [ ] Conferir o que está marcado "a confirmar": nome do programa de doutorado, frase de Paulo Freire, concentração da terra (IBGE), insegurança alimentar (Rede PENSSAN ou IBGE), datas e quatro liberdades do software livre
+- [ ] Imagens: quatro esquemas e as capturas de tela do portal (Claude); fotos de lavoura de soja ou porto de grãos, de pesquisa em ciência animal e de máquina de projeto aberto, e as capas dos livros (JP)
+- [ ] Gravar a narração, editar e publicar
+- [ ] Depois: escrever o guia "Como usar este portal"
+
+### Ferramentas e canal
+
+- [ ] Teste do vídeo: gravar 1 minuto em `videos/brutos/teste.wav` e rodar a edição completa
+- [ ] Escolher a instância do PeerTube para o CAATube
+
+### Próximos guias
+
+- [ ] Escolher o próximo guia e pôr os artigos na pasta dele no Zotero (etapa 1 da produção)
 - [ ] Guia de colostro: rascunho parado, feito pelo processo antigo
 - [ ] Primeira calculadora (colostro)
+
+### Feito
+
+- [x] Primeiro guia pelo processo novo: O que é agroecologia?, referência longa com 215 achados, publicado no repositório
+- [x] Slides com esquemas, gráficos e fotos; para baixar em PDF e PowerPoint
+- [x] Vídeos com narração em áudio, montados no FilmCraft (servidor MCP, sem janela); Audacity com FFmpeg
 - [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)
 - [x] Caderno de Campo no fim da página do guia (`caderno.md`)
 - [x] Tabela de referências com achado principal (`achados`)
 - [x] Componente Exemplo real (vídeo, entrevista, estudo de caso)
 - [x] Componente de árvore de decisão
 - [x] Resumo em PDF de uma página para cada guia
-- [ ] Escolher a instância do PeerTube para o CAATube
 - [x] Exportação automática do Zotero para `bibliografia/biblioteca.bib`

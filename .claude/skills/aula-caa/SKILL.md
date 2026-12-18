@@ -30,7 +30,7 @@ Você escreve o miolo, em Markdown, com slides separados por uma linha `---` ent
 Os slides nunca são só texto. Em toda aula:
 
 - **Esquemas e gráficos, feitos por você**: um por seção, no mínimo, e em todo slide com número que caiba num gráfico. Esquema de conceito (ciclos, camadas, comparações, linhas do tempo, escadas) e gráfico redesenhado com os números do guia. SVG nas cores e fontes do portal (`--pasto`, `--ceu`, `--terra`, `--ilu-*`; Alegreya Sans), texto de no mínimo 17 px no viewBox, com a fonte no rodapé ("Dados: Autor et al., Ano" ou "Esquema a partir de Autor et al., Ano"). Salve em `imagens/`.
-- **Fotos, ideias suas, arquivos do JP**: proponha fotos (o que mostrar, em que slide) numa lista em `pesquisa/<caminho>/fotos-para-slides.md`. O JP consegue as fotos; só entram fotos dele ou com licença aberta, com fonte e licença.
+- **Fotos, ideias suas, arquivos do JP**: procure primeiro na biblioteca do JP (`fotos/catalogo.csv`) e use as que servem, copiadas como manda o CLAUDE.md (1600 px, sem metadados, legenda do catálogo). O que faltar, proponha (o que mostrar, em que slide) numa lista em `pesquisa/<caminho>/fotos-para-slides.md`. Só entram fotos do JP ou com licença aberta, com fonte e licença.
 - **Posição**: no `aula.md`, a imagem antes da lista fica ao lado do texto (até 3 itens curtos); a imagem depois da lista, ou sozinha, ocupa a largura abaixo do título. O PowerPoint segue o mesmo arranjo.
 - Texto alternativo (`![...]`) que descreve a figura e os números.
 - Nunca copie figura de artigo sem licença aberta: redesenhe.

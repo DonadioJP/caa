@@ -40,6 +40,7 @@ Astro (site estático) + MDX, Reveal.js (aulas), rehype-citation (citações a p
 - **Lista de guias**: `guias.csv` (um por linha: descrição, situação, endereço). `npm run guias` atualiza a situação e mantém as descrições e as colunas do JP. Rode depois de mudar a situação de um guia ou a taxonomia.
 - **Painel de produção** em `/painel/`: compara o planejado com o publicado.
 - Rascunhos (`rascunho: true`) aparecem só no `npm run dev`.
+- **Fotos do JP**: biblioteca privada em `fotos/` (fora do git), com `fotos/catalogo.csv` (autor, licença, pessoas, autorização). Procure ali antes de pedir fotos ao JP. Para usar uma foto, copie para `imagens/` do guia com no máximo 1600 px e sem metadados (`ffmpeg -i <original> -vf "scale='min(1600,iw)':-2" -map_metadata -1 -q:v 3 <cópia>.jpg`), com a legenda do catálogo, e anote em `usada_em`. Só fotos com autor e licença anotados; pessoas reconhecíveis só com autorização.
 
 ## Modelo de guia (definido pelo JP)
 

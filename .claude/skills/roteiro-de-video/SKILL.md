@@ -35,7 +35,7 @@ De 6 a 10 blocos, na ordem das perguntas do tema (o que é, quem define, de onde
 ```
 
 - **Na tela** é uma lista numerada, na ordem da fala, com uma imagem para cada ponto ou para cada 20 a 30 s. Cada item diz o tipo (foto, esquema, gráfico, capa, trecho, cartela) e o arquivo, se já existe.
-- O que ainda não existe vai para `imagensNecessarias` com "a fazer" (esquema ou gráfico, feito pelo Claude) ou "foto a conseguir" (o JP consegue).
+- Procure fotos primeiro na biblioteca do JP (`fotos/catalogo.csv`). O que ainda não existe vai para `imagensNecessarias` com "a fazer" (esquema ou gráfico, feito pelo Claude) ou "foto a conseguir" (o JP consegue).
 - Cartela = título do bloco ou frase-chave em texto grande, no fundo claro do portal. Serve de respiro entre imagens; não use mais de uma por bloco.
 
 - Primeiro bloco: um gancho sobre o tema e as perguntas que o vídeo responde (1 min).
