@@ -56,7 +56,7 @@ Ordem: cabeçalho (título, tags) → botões "Ver slides" e "Resumo em PDF" →
 
 **Slides** (`aula.md`, Reveal.js): até 50, sempre no mesmo modelo, sem teste de conhecimento. Capa, pontos-chave e o último slide de contato (`src/data/contato.ts`, igual em todos) são gerados; o autor escreve o miolo, uma parte por seção do guia. Sempre com esquemas e gráficos feitos pelo Claude (um por seção, no mínimo) e fotos propostas ao JP, que as consegue; nenhum slide com uma frase só. Sem marca d'água nem assinatura pessoal; livres para usar (CC BY-SA). O build gera também o PDF e o PowerPoint editável para baixar (`scripts/gerar-slides.mjs`, com PptxGenJS).
 
-**Vídeo**: sobre o tema, e não sobre o guia (nunca o menciona), com exemplos práticos; cerca de 15 minutos, o JP falando para a câmera, com capas de artigos e livros, trechos e esquemas na tela de vez em quando. O roteiro (`roteiro.md`, skill roteiro-de-video) é em tópicos por bloco: a ideia, os pontos, as fontes, o que mostrar e a duração. Não é texto para ler.
+**Vídeo**: sobre o tema, e não sobre o guia (nunca o menciona), com exemplos práticos; cerca de 15 minutos. O JP não aparece: grava só a narração em áudio, sobre esquemas, gráficos, fotos, capas e cartelas que mudam a cada 20 a 30 s. O roteiro (`roteiro.md`, skill roteiro-de-video) é em tópicos por bloco: a ideia, os pontos, as fontes, o que mostrar e a duração. Não é texto para ler. A edição (skill edicao-de-video) é montada no FilmCraft (código aberto), num projeto que o JP abre e muda.
 
 **Resumo em PDF**: A4, uma página, tema claro, gerado no build para todo guia publicado: título, mensagem científica principal (`resumo.mensagem`, ou a `descricao`), pontos práticos (o "Em 1 minuto"), diagrama opcional (`resumo.diagrama`, `resumo.legenda`), link e QR code do guia. Página-fonte em `src/pages/resumos/[...slug].astro`; `scripts/gerar-resumos.mjs` faz o PDF com Playwright e para o build se passar de uma página. Texto de no mínimo 9 pt; o tamanho do arquivo não tem limite.
 
@@ -113,7 +113,7 @@ O JP escolhe os artigos, ajusta o esquema e aprova o texto; o Claude propõe o e
 6. `/publicar <guia>`.
 7. `/slides <guia>` (agente **aulas**, até 50 slides, PDF e PowerPoint).
 8. `/roteiro <guia>` (roteiro do vídeo em tópicos).
-9. **JP** grava; `/editar-video <guia>`.
+9. **JP** grava a narração em áudio; `/editar-video <guia>` monta o vídeo no FilmCraft, e o JP ajusta o projeto.
 
 - Todo conteúdo factual vem de um achado da planilha, tirado de um artigo do guia, com página e citação. Nada de conhecimento próprio. Não buscar artigos sem o JP pedir.
 - Só o JP escreve `aprovacao.md`: nunca crie nem edite esse arquivo. Um hook bloqueia o commit de guia publicado sem ele. Isentos: `.claude/hooks/isentos.txt`.

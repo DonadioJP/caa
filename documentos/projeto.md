@@ -9,7 +9,7 @@ Portal aberto, em português do Brasil, sobre criação animal em bases agroecol
 | Produto | Para quê | Tamanho | Quem faz |
 |---|---|---|---|
 | **Guia** (página do site) | Referência completa e detalhada sobre o tema | Longo, sem limite de palavras; cerca de 40 referências | Claude monta, JP edita e aprova |
-| **Vídeo** | Explicação do tema, sem mencionar o guia, com o JP falando | Cerca de 15 minutos | Claude faz o roteiro em tópicos; JP grava |
+| **Vídeo** | Explicação do tema, sem mencionar o guia, com a narração do JP sobre figuras | Cerca de 15 minutos | Claude faz o roteiro em tópicos; JP grava |
 | **Slides** | As seções do guia, de forma leve, para estudar ou apresentar | Até 50 slides | Claude monta, JP revisa |
 | **Resumo em PDF** | Uma página com o essencial de tudo | 1 página A4 | Gerado no build |
 
@@ -45,8 +45,9 @@ O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
 
 ## O vídeo
 
-- Cerca de 15 minutos. O JP fala para a câmera na maior parte do tempo.
-- Na tela, de vez em quando: capas de livros e artigos, trechos, esquemas e figuras do guia.
+- Cerca de 15 minutos. O JP não aparece: grava só a narração em áudio.
+- Na tela, sempre, mudando a cada 20 a 30 s: esquemas e figuras do guia, fotos, capas de livros e artigos, trechos e cartelas.
+- Montado no FilmCraft (código aberto), num projeto que o JP abre e muda antes de exportar.
 - Roteiro em tópicos, por bloco: a ideia principal, os pontos a dizer, as fontes, o que mostrar na tela e a duração aproximada.
 - Publicado no PeerTube (CAATube) e incorporado na página do guia.
 

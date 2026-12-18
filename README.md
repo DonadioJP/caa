@@ -172,7 +172,7 @@ Na apresentação: **F** = tela cheia, **S** = notas do apresentador, **Esc** = 
 
 ### roteiro.md — vídeo
 
-Cerca de 15 minutos, você falando para a câmera, com capas de artigos e livros, trechos e esquemas na tela de vez em quando. O roteiro é em tópicos por bloco (a ideia, os pontos, as fontes, o que mostrar e a duração), não texto para ler. Lista as imagens a mostrar em `imagensNecessarias`.
+Cerca de 15 minutos, com a sua narração em áudio (você não aparece) sobre esquemas, fotos, capas de artigos e livros, trechos e cartelas, que mudam a cada 20 a 30 s. O Claude monta o vídeo no FilmCraft (`/editar-video`), e você abre o projeto e muda o que quiser. O roteiro é em tópicos por bloco (a ideia, os pontos, as fontes, o que mostrar e a duração), não texto para ler. Lista as imagens a mostrar em `imagensNecessarias`.
 
 Quando o vídeo estiver no PeerTube, atualize o guia:
 
@@ -249,7 +249,7 @@ Com o Claude Code: artigos no Zotero, `/esquema <guia>` (o Claude propõe, o JP 
 Todos de código aberto; confira a licença antes de instalar outro.
 
 - **PDFs:** `poppler` (`pdftotext`, `pdftoppm`).
-- **Vídeo:** `ffmpeg`, `auto-editor` e `whisper.cpp`. No Windows: `uv tool install auto-editor`; o `whisper-bin-x64.zip` de uma versão do whisper.cpp que traga binários (hoje a v1.9.2) e o modelo `ggml-large-v3-turbo.bin` ficam em `%LOCALAPPDATA%\Programs\whisper.cpp\`, com um atalho `whisper-cli` em `~/.local/bin`. Confira o SHA-256 de cada download.
+- **Vídeo:** `ffmpeg`, `auto-editor`, `whisper.cpp` e o FilmCraft (editor de vídeo, MIT/Apache-2.0, instalador `.msi` em getartcraft.com/apps/filmcraft). O Claude monta o projeto pelo servidor MCP `filmcraft` (`claude mcp add filmcraft -- "C:\Program Files\ArtCraft\FilmCraft\filmcraft-cli.exe" mcp`), sem abrir a janela, e você abre o `.fcproj` depois. No Windows: `uv tool install auto-editor`; o `whisper-bin-x64.zip` de uma versão do whisper.cpp que traga binários (hoje a v1.9.2) e o modelo `ggml-large-v3-turbo.bin` ficam em `%LOCALAPPDATA%\Programs\whisper.cpp\`, com um atalho `whisper-cli` em `~/.local/bin`. Confira o SHA-256 de cada download.
 - **Zotero:** em Configurações → Avançado, permita outros aplicativos. As pastas dos guias são criadas com `node scripts/gerar-colecoes-zotero.mjs`.
 - O hook de aprovação vale só para os commits feitos pelo Claude Code.
 
