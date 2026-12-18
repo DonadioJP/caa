@@ -3,23 +3,11 @@ formato: explicativo
 duracaoAlvo: "15 min"
 status: rascunho
 imagensNecessarias:
-  - "Foto: bovinos sob árvores (foto-gado-sob-arvores.jpg)"
-  - "Foto: feira de troca de sementes (foto-troca-de-sementes.jpg)"
-  - "Foto: integrantes do MST diante da unidade de bioinsumos (foto-mst-bioinsumos.jpg)"
-  - "Foto: confinamento visto de cima (foto-confinamento.jpg)"
-  - "Foto: voçoroca (foto-vocoroca.jpg)"
-  - "Foto: vacas no piquete (foto-vacas-piquete.jpg)"
-  - "Foto: raça local a pasto (foto-curraleiro.jpg)"
-  - "Foto: vaca e bezerro (foto-vaca-e-bezerro.jpg)"
-  - "Esquema: ciência, prática e movimento (imagens/tres-sentidos.svg)"
-  - "Esquema: duas lógicas, em linha e em ciclo (imagens/duas-logicas.svg)"
-  - "Esquema: etapas da transição (imagens/etapas-transicao.svg)"
-  - "Esquema: animal integrado ou separado (imagens/animal-integrado.svg)"
-  - "Gráfico: ganhos da Revolução Verde (imagens/revolucao-verde.svg)"
-  - "Gráfico: rede RAD contra convencional (imagens/rad-leite.svg)"
-  - "Gráfico: COOPAVA em números (imagens/coopava.svg)"
-  - "Linha do tempo (imagens/linha-do-tempo.svg)"
-  - "Capas: Wezel et al. (2009), Altieri (1989), Loconto e Fouilleux (2019), Gliessman (2006), Dumont et al. (2013), Hernandez (2020)"
+  - "Já existem em imagens/: 12 fotos (foto-*.jpg) e os esquemas e gráficos dos slides (*.svg)"
+  - "A fazer: esquema dos 10 elementos, com os nomes conforme Tittonell (2023)"
+  - "A fazer: esquema dos cinco princípios para a criação animal (Dumont et al., 2013)"
+  - "Capas a conseguir: Wezel et al. (2009), Loconto e Fouilleux (2019), Dumont et al. (2013)"
+  - "Cartelas (texto sobre fundo claro do portal): feitas na montagem, no FilmCraft"
 ---
 
 ## 1. Abertura: uma palavra que está em todo lugar (1 min)
@@ -30,7 +18,10 @@ imagensNecessarias:
 - três perguntas do vídeo: o que é, quem define, qual é a ideia por trás; e, no fim, como isso aparece na criação de animais
 - avisar desde já: parte do que se diz sobre agroecologia é ciência medida, parte é posição; o vídeo vai separar as duas
 
-**Na tela:** JP falando; foto de bovinos sob árvores.
+**Na tela:**
+1. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg)
+2. foto: agricultores (foto-agricultores.jpg), enquanto fala dos muitos usos da palavra
+3. cartela: "O que é? Quem define? Qual é a ideia por trás?"
 
 ## 2. O que é: ciência, prática e movimento (2 min)
 
@@ -41,7 +32,11 @@ imagensNecessarias:
 - as três faces dependem umas das outras, mas geram tensão: cientistas temem perder a neutralidade, ativistas temem uma ciência sem preocupação social (David e Bell, 2018)
 - há quem defenda que é justamente a união das três que protege a agroecologia de ser cooptada pelo agronegócio (Price et al., 2022)
 
-**Na tela:** esquema dos três círculos; capa de Wezel et al. (2009).
+**Na tela:**
+1. esquema: das escalas, da parcela ao sistema alimentar (escalas.svg)
+2. capa de Wezel et al. (2009)
+3. esquema: ciência, prática e movimento (tres-sentidos.svg), enquanto fala da tensão entre as três faces
+4. cartela: "Ciência, prática e movimento, juntos"
 
 ## 3. Quem define a agroecologia? (2 min)
 
@@ -54,7 +49,12 @@ imagensNecessarias:
 - os movimentos também definem: a Via Campesina, formada em 1993, e o MST, que pôs a agroecologia no seu programa em 2000 (Galt et al., 2024; Hernandez, 2020)
 - conselho para quem ouve a palavra: pergunte sempre em que sentido ela está sendo usada
 
-**Na tela:** capa de Loconto e Fouilleux (2019); foto do MST na unidade de bioinsumos.
+**Na tela:**
+1. cartela: "23 definições, nenhuma aprovada internacionalmente"
+2. capa de Loconto e Fouilleux (2019), enquanto fala da FAO
+3. esquema a fazer: os 10 elementos
+4. foto: MST diante da unidade de bioinsumos (foto-mst-bioinsumos.jpg), enquanto fala da Via Campesina e do MST
+5. foto: agricultores (foto-agricultores.jpg), no conselho final
 
 ## 4. De onde veio a ideia (1,5 min)
 
@@ -66,7 +66,12 @@ imagensNecessarias:
 - em 1989, foi proposta como novo paradigma de pesquisa e desenvolvimento, que não se limita à técnica (Altieri, 1989)
 - e muito do que hoje se chama agroecologia é prática antiga sistematizada, como os sistemas integrados da China, com mais de mil anos (Ye et al., 2002)
 
-**Na tela:** gráfico dos ganhos da Revolução Verde; foto da voçoroca; foto da troca de sementes; linha do tempo.
+**Na tela:**
+1. gráfico: ganhos da Revolução Verde (revolucao-verde.svg)
+2. foto: voçoroca (foto-vocoroca.jpg), enquanto fala dos custos
+3. foto: troca de sementes (foto-troca-de-sementes.jpg), enquanto fala da América Latina
+4. linha do tempo (linha-do-tempo.svg), no ano de 1989
+5. ilustração: sistema tradicional integrado (foto-sistema-tradicional.jpg), só se o JP aprovar a imagem
 
 ## 5. A ideia por trás (2 min)
 
@@ -78,7 +83,12 @@ imagensNecessarias:
 - o caminho costuma ir de ganhos de eficiência à substituição de insumos e, por fim, ao redesenho, em que a meta deixa de ser só produzir mais por animal ou por área (Dumont et al., 2025)
 - posição, dita como posição: a agroecologia põe as pessoas, o ambiente e a autonomia à frente do lucro e do volume
 
-**Na tela:** esquema das duas lógicas; esquema das etapas da transição.
+**Na tela:**
+1. esquema: duas lógicas, em linha e em ciclo (duas-logicas.svg)
+2. foto: manejo do pasto (foto-manejo-campo.jpg), enquanto fala dos ciclos dentro da propriedade
+3. cartela: "Trocar o adubo químico pelo orgânico comprado não é transição"
+4. esquema: etapas da transição (etapas-transicao.svg)
+5. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg), na posição dita como posição
 
 ## 6. E os animais? (1,5 min)
 
@@ -90,7 +100,11 @@ imagensNecessarias:
 - a proposta é religar: o pasto alimenta o animal, o esterco volta ao solo
 - cinco princípios para a criação animal: saúde pelo manejo, menos insumos, menos poluição, mais diversidade e conservação da biodiversidade (Dumont et al., 2013)
 
-**Na tela:** foto do confinamento; esquema do animal integrado ou separado; capa de Dumont et al. (2013).
+**Na tela:**
+1. capa de Dumont et al. (2013)
+2. foto: confinamento (foto-confinamento.jpg), com o texto "1961-2001: mais de 60% do milho e da cevada do mundo virou ração"
+3. esquema: animal integrado ou separado (animal-integrado.svg)
+4. esquema a fazer: os cinco princípios
 
 ## 7. Como fazer na criação animal: exemplos (3 min)
 
@@ -103,7 +117,15 @@ imagensNecessarias:
 - **Bem-estar**: na França, bezerros criados com a mãe tiveram menos estresse, mas o manejo esbarra em instalações e mercado (Dumont et al., 2025)
 - fechar o bloco: o que mais trava esses sistemas está fora da porteira, na política e na infraestrutura; redes de cooperação ajudam (Dumont et al., 2025)
 
-**Na tela:** gráfico da rede RAD; foto das vacas no piquete; gráfico da COOPAVA; foto da raça local; foto da vaca com o bezerro.
+**Na tela:**
+1. gráfico: rede RAD contra convencional (rad-leite.svg)
+2. gráfico: COOPAVA em números (coopava.svg)
+3. foto: vacas no piquete (foto-vacas-piquete.jpg), enquanto fala do trato
+4. foto: vaca no assentamento (foto-vaca-assentamento.jpg)
+5. foto: raça local a pasto (foto-curraleiro.jpg)
+6. cartela: "Integrar não é sempre usar menos", com "de 1 para mais de 2 cabeças por hectare, com mais herbicida e adubo"
+7. foto: vaca e bezerro (foto-vaca-e-bezerro.jpg)
+8. esquema: o que trava está fora da porteira (porteira.svg)
 
 ## 8. As críticas que precisam ser ouvidas (1 min)
 
@@ -114,7 +136,10 @@ imagensNecessarias:
 - trabalho: as práticas pedem tempo de aprendizado e organização, e muitos agricultores ficam presos a dívidas e contratos
 - pequeno, tradicional e agroecológico não são sinônimos (Lenné, 2023)
 
-**Na tela:** JP falando.
+**Na tela:**
+1. cartela: as quatro críticas em lista (produtividade, clima, trabalho, pequeno não é sinônimo de agroecológico)
+2. foto: manejo do pasto (foto-manejo-campo.jpg), enquanto fala do trabalho
+3. ilustração: sistema tradicional integrado (foto-sistema-tradicional.jpg), no último ponto, só se o JP aprovar a imagem
 
 ## 9. Fechamento (1 min)
 
@@ -125,4 +150,8 @@ imagensNecessarias:
 - na criação animal: não é ter ou não ter animais, é integrá-los à terra
 - deixar a pergunta para o espectador: na sua propriedade, o animal está ligado ao pasto e ao solo, ou separado deles?
 
-**Na tela:** JP falando; foto de bovinos sob árvores.
+**Na tela:**
+1. esquema: ciência, prática e movimento (tres-sentidos.svg)
+2. esquema: animal integrado ou separado (animal-integrado.svg)
+3. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg)
+4. cartela: "Na sua propriedade, o animal está ligado ao pasto e ao solo, ou separado deles?"
