@@ -3,7 +3,7 @@ formato: explicativo
 duracaoAlvo: "12 min"
 status: rascunho
 imagensNecessarias:
-  - "Já existem em fundamentos/o-que-e-agroecologia/imagens/: as fotos foto-*.jpg e o esquema animal-integrado.svg"
+  - "Já existem: as fotos em fotos/o-que-e-agroecologia/ (biblioteca privada) e o esquema fundamentos/o-que-e-agroecologia/imagens/animal-integrado.svg"
   - "Capturas de tela a fazer (Claude, no npm run dev): mapa da propriedade da página inicial; página de um guia (Em 1 minuto, selo de evidência, referências); resumo em PDF; planilha de achados; o portal na largura de celular"
   - "A fazer (Claude): esquema 'as escolhas de toda pesquisa' (que pergunta, quem paga, o que medir, para quem serve)"
   - "A fazer (Claude): esquema do ciclo de nutrientes rompido entre campo e cidade (fratura metabólica)"
@@ -29,7 +29,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 **Na tela:**
 1. captura: mapa da propriedade da página inicial
 2. cartela: "O 'celeiro do mundo' convive com a fome. Por quê?"
-3. foto: vacas no piquete (fundamentos/o-que-e-agroecologia/imagens/foto-vacas-piquete.jpg), enquanto fala do canal
+3. foto: vacas no piquete (fotos/o-que-e-agroecologia/foto-vacas-piquete.jpg), enquanto fala do canal
 
 ## 2. De que lado eu estou: nenhuma ciência é neutra (1,5 min)
 
@@ -45,7 +45,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 **Na tela:**
 1. cartela: "Nenhuma ciência é neutra"
 2. esquema a fazer: as escolhas de toda pesquisa
-3. foto: agricultores (fundamentos/o-que-e-agroecologia/imagens/foto-agricultores.jpg), no "meu lado"
+3. foto: agricultores (fotos/o-que-e-agroecologia/foto-agricultores.jpg), no "meu lado"
 4. captura: o selo de evidência com as quatro categorias (forte, moderada, limitada, posicionamento)
 5. capa de Pedagogia da Autonomia, se a frase de Freire for confirmada
 
@@ -82,7 +82,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 2. foto a conseguir: lavoura de soja ou porto de grãos, enquanto fala do crédito e da terra concentrada
 3. cartela: o número da insegurança alimentar, depois de confirmado
 4. capa de Geografia da Fome (1946)
-5. foto: MST diante da unidade de bioinsumos (fundamentos/o-que-e-agroecologia/imagens/foto-mst-bioinsumos.jpg), na posição sobre reforma agrária e industrialização
+5. foto: MST diante da unidade de bioinsumos (fotos/o-que-e-agroecologia/foto-mst-bioinsumos.jpg), na posição sobre reforma agrária e industrialização
 
 ## 5. Aprender com o sistema convencional (1 min)
 
@@ -97,7 +97,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 
 **Na tela:**
 1. foto a conseguir: pesquisa em ciência animal, de preferência do próprio JP
-2. foto: manejo do pasto (fundamentos/o-que-e-agroecologia/imagens/foto-manejo-campo.jpg), no exemplo do pastoreio racional
+2. foto: manejo do pasto (fotos/o-que-e-agroecologia/foto-manejo-campo.jpg), no exemplo do pastoreio racional
 3. cartela: "O problema não é o conhecimento, mas a quem ele serve"
 
 ## 6. Para ser coerente, entender o sistema inteiro (2 min)
@@ -118,10 +118,10 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 
 **Na tela:**
 1. esquema a fazer: o sistema em camadas, revelado camada por camada enquanto fala de clima, solo, planta e pasto
-2. foto: raça local a pasto (fundamentos/o-que-e-agroecologia/imagens/foto-curraleiro.jpg), no animal
-3. foto: manejo do pasto (fundamentos/o-que-e-agroecologia/imagens/foto-manejo-campo.jpg), nas decisões de manejo
-4. foto: agricultores (fundamentos/o-que-e-agroecologia/imagens/foto-agricultores.jpg), na percepção de quem produz
-5. foto: MST diante da unidade de bioinsumos (fundamentos/o-que-e-agroecologia/imagens/foto-mst-bioinsumos.jpg), nos movimentos e no governo
+2. foto: raça local a pasto (fotos/o-que-e-agroecologia/foto-curraleiro.jpg), no animal
+3. foto: manejo do pasto (fotos/o-que-e-agroecologia/foto-manejo-campo.jpg), nas decisões de manejo
+4. foto: agricultores (fotos/o-que-e-agroecologia/foto-agricultores.jpg), na percepção de quem produz
+5. foto: MST diante da unidade de bioinsumos (fotos/o-que-e-agroecologia/foto-mst-bioinsumos.jpg), nos movimentos e no governo
 6. capa de Extensão ou comunicação?, nos educadores e pesquisadores
 
 ## 7. Como funciona o portal e o canal (1 min)
@@ -158,9 +158,9 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 **Na tela:**
 1. cartela: "Conhecimento não é mercadoria"
 2. símbolos do GNU e das licenças Creative Commons, se a licença permitir, enquanto fala do software livre e do copyleft
-3. foto: troca de sementes (fundamentos/o-que-e-agroecologia/imagens/foto-troca-de-sementes.jpg)
+3. foto: troca de sementes (fotos/o-que-e-agroecologia/foto-troca-de-sementes.jpg)
 4. foto a conseguir: máquina agrícola de projeto aberto
-5. foto: bovinos sob árvores (fundamentos/o-que-e-agroecologia/imagens/foto-gado-sob-arvores.jpg), na posição de fundo
+5. foto: bovinos sob árvores (fotos/o-que-e-agroecologia/foto-gado-sob-arvores.jpg), na posição de fundo
 
 ## 9. Aberto à crítica, e o convite (1,5 min)
 
@@ -174,6 +174,6 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 - pergunta para o espectador levar: na sua propriedade, ou no seu trabalho, para quem a produção está trabalhando hoje?
 
 **Na tela:**
-1. foto: agricultores (fundamentos/o-que-e-agroecologia/imagens/foto-agricultores.jpg), enquanto fala da crítica e do convite
+1. foto: agricultores (fotos/o-que-e-agroecologia/foto-agricultores.jpg), enquanto fala da crítica e do convite
 2. captura: mapa da propriedade da página inicial, na síntese
 3. cartela: "Para quem a sua produção está trabalhando hoje?"

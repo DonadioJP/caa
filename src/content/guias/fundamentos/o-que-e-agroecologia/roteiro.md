@@ -3,7 +3,7 @@ formato: explicativo
 duracaoAlvo: "15 min"
 status: rascunho
 imagensNecessarias:
-  - "Já existem em imagens/: 12 fotos (foto-*.jpg) e os esquemas e gráficos (*.svg)"
+  - "Já existem: 12 fotos em fotos/o-que-e-agroecologia/ (biblioteca privada, fonte e licença a confirmar) e os esquemas em imagens/ (*.svg)"
   - "A fazer: esquema dos 10 elementos, com os nomes conforme Tittonell (2023)"
   - "A fazer: esquema dos cinco princípios para a criação animal (Dumont et al., 2013)"
   - "Capas a conseguir: Wezel et al. (2009), Loconto e Fouilleux (2019), Dumont et al. (2013)"
@@ -19,8 +19,8 @@ imagensNecessarias:
 - avisar desde já: parte do que se diz sobre agroecologia é ciência medida, parte é posição; o vídeo vai separar as duas
 
 **Na tela:**
-1. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg)
-2. foto: agricultores (foto-agricultores.jpg), enquanto fala dos muitos usos da palavra
+1. foto: bovinos sob árvores (fotos/o-que-e-agroecologia/foto-gado-sob-arvores.jpg)
+2. foto: agricultores (fotos/o-que-e-agroecologia/foto-agricultores.jpg), enquanto fala dos muitos usos da palavra
 3. cartela: "O que é? Quem define? Qual é a ideia por trás?"
 
 ## 2. O que é: ciência, prática e movimento (2 min)
@@ -53,8 +53,8 @@ imagensNecessarias:
 1. cartela: "23 definições, nenhuma aprovada internacionalmente"
 2. capa de Loconto e Fouilleux (2019), enquanto fala da FAO
 3. esquema a fazer: os 10 elementos
-4. foto: MST diante da unidade de bioinsumos (foto-mst-bioinsumos.jpg), enquanto fala da Via Campesina e do MST
-5. foto: agricultores (foto-agricultores.jpg), no conselho final
+4. foto: MST diante da unidade de bioinsumos (fotos/o-que-e-agroecologia/foto-mst-bioinsumos.jpg), enquanto fala da Via Campesina e do MST
+5. foto: agricultores (fotos/o-que-e-agroecologia/foto-agricultores.jpg), no conselho final
 
 ## 4. De onde veio a ideia (1,5 min)
 
@@ -68,10 +68,10 @@ imagensNecessarias:
 
 **Na tela:**
 1. gráfico: ganhos da Revolução Verde (revolucao-verde.svg)
-2. foto: voçoroca (foto-vocoroca.jpg), enquanto fala dos custos
-3. foto: troca de sementes (foto-troca-de-sementes.jpg), enquanto fala da América Latina
+2. foto: voçoroca (fotos/o-que-e-agroecologia/foto-vocoroca.jpg), enquanto fala dos custos
+3. foto: troca de sementes (fotos/o-que-e-agroecologia/foto-troca-de-sementes.jpg), enquanto fala da América Latina
 4. linha do tempo (linha-do-tempo.svg), no ano de 1989
-5. ilustração: sistema tradicional integrado (foto-sistema-tradicional.jpg), só se o JP aprovar a imagem
+5. ilustração: sistema tradicional integrado (fotos/o-que-e-agroecologia/foto-sistema-tradicional.jpg), só se o JP aprovar a imagem
 
 ## 5. A ideia por trás (2 min)
 
@@ -85,10 +85,10 @@ imagensNecessarias:
 
 **Na tela:**
 1. esquema: duas lógicas, em linha e em ciclo (duas-logicas.svg)
-2. foto: manejo do pasto (foto-manejo-campo.jpg), enquanto fala dos ciclos dentro da propriedade
+2. foto: manejo do pasto (fotos/o-que-e-agroecologia/foto-manejo-campo.jpg), enquanto fala dos ciclos dentro da propriedade
 3. cartela: "Trocar o adubo químico pelo adubo orgânico externo não é transição"
 4. esquema: etapas da transição (etapas-transicao.svg)
-5. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg), na posição dita como posição
+5. foto: bovinos sob árvores (fotos/o-que-e-agroecologia/foto-gado-sob-arvores.jpg), na posição dita como posição
 
 ## 6. E os animais? (1,5 min)
 
@@ -102,7 +102,7 @@ imagensNecessarias:
 
 **Na tela:**
 1. capa de Dumont et al. (2013)
-2. foto: confinamento (foto-confinamento.jpg), com o texto "1961-2001: mais de 60% do milho e da cevada do mundo virou ração"
+2. foto: confinamento (fotos/o-que-e-agroecologia/foto-confinamento.jpg), com o texto "1961-2001: mais de 60% do milho e da cevada do mundo virou ração"
 3. esquema: animal integrado ou separado (animal-integrado.svg)
 4. esquema a fazer: os cinco princípios
 
@@ -120,11 +120,11 @@ imagensNecessarias:
 **Na tela:**
 1. gráfico: rede RAD contra convencional (rad-leite.svg)
 2. gráfico: COOPAVA em números (coopava.svg)
-3. foto: vacas no piquete (foto-vacas-piquete.jpg), enquanto fala do trato
-4. foto: vaca no assentamento (foto-vaca-assentamento.jpg)
-5. foto: raça local a pasto (foto-curraleiro.jpg)
+3. foto: vacas no piquete (fotos/o-que-e-agroecologia/foto-vacas-piquete.jpg), enquanto fala do trato
+4. foto: vaca no assentamento (fotos/o-que-e-agroecologia/foto-vaca-assentamento.jpg)
+5. foto: raça local a pasto (fotos/o-que-e-agroecologia/foto-curraleiro.jpg)
 6. cartela: "Integrar não é sempre usar menos", com "de 1 para mais de 2 cabeças por hectare, com mais herbicida e adubo"
-7. foto: vaca e bezerro (foto-vaca-e-bezerro.jpg)
+7. foto: vaca e bezerro (fotos/o-que-e-agroecologia/foto-vaca-e-bezerro.jpg)
 8. esquema: o que trava está fora da porteira (porteira.svg)
 
 ## 8. As críticas que precisam ser ouvidas (1 min)
@@ -138,8 +138,8 @@ imagensNecessarias:
 
 **Na tela:**
 1. cartela: as quatro críticas em lista (produtividade, clima, trabalho, pequeno não é sinônimo de agroecológico)
-2. foto: manejo do pasto (foto-manejo-campo.jpg), enquanto fala do trabalho
-3. ilustração: sistema tradicional integrado (foto-sistema-tradicional.jpg), no último ponto, só se o JP aprovar a imagem
+2. foto: manejo do pasto (fotos/o-que-e-agroecologia/foto-manejo-campo.jpg), enquanto fala do trabalho
+3. ilustração: sistema tradicional integrado (fotos/o-que-e-agroecologia/foto-sistema-tradicional.jpg), no último ponto, só se o JP aprovar a imagem
 
 ## 9. Fechamento (1 min)
 
@@ -153,5 +153,5 @@ imagensNecessarias:
 **Na tela:**
 1. esquema: ciência, prática e movimento (tres-sentidos.svg)
 2. esquema: animal integrado ou separado (animal-integrado.svg)
-3. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg)
+3. foto: bovinos sob árvores (fotos/o-que-e-agroecologia/foto-gado-sob-arvores.jpg)
 4. cartela: "Na sua propriedade, o animal está ligado ao pasto e ao solo, ou separado deles?"

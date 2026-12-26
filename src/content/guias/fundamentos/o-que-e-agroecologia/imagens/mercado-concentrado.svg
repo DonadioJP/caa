@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
-  <title id="t">Concentração do mercado de agrotóxicos e sementes</title>
-  <desc id="d">Barras: quatro corporações controlam cerca de 70% do mercado mundial de agrotóxicos e 60% do de sementes.</desc>
-  <rect width="560" height="330" fill="#F7F9F5"/>
-  <text x="20" y="40" font-size="21" fill="#1B2318" font-weight="700" text-anchor="start"><tspan x="20" dy="0">Parte do mercado mundial nas mãos de 4 corporações</tspan></text>
-  <text x="20" y="105" font-size="21" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="20" dy="0">Agrotóxicos</tspan></text><rect x="150" y="80" width="237.99999999999997" height="36" fill="#7A3F22"/><rect x="388" y="80" width="102" height="36" fill="#DCE3D5"/><text x="378" y="106" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="end"><tspan x="378" dy="0">cerca de 70%</tspan></text>
-  <text x="20" y="185" font-size="21" fill="#1B2318" font-weight="400" text-anchor="start"><tspan x="20" dy="0">Sementes</tspan></text><rect x="150" y="160" width="204" height="36" fill="#7A3F22"/><rect x="354" y="160" width="136" height="36" fill="#DCE3D5"/><text x="344" y="186" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="end"><tspan x="344" dy="0">cerca de 60%</tspan></text>
-  <text x="280" y="316" font-size="17" fill="#4E5A4A" font-weight="400" text-anchor="middle"><tspan x="280" dy="0">Dados: Matheus et al., 2027</tspan></text>
-</svg>
