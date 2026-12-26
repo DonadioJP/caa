@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
   <title id="t">Duas lógicas de produção</title>
-  <desc id="d">Em cima, a lógica convencional: insumos de fora entram na propriedade e o produto sai, em linha. Embaixo, a lógica agroecológica: pasto, animal, esterco e solo formam um ciclo dentro da propriedade.</desc>
+  <desc id="d">Em cima, a lógica convencional: insumos externos entram na propriedade e o produto sai, em linha. Embaixo, a lógica agroecológica: pasto, animal, esterco e solo formam um ciclo dentro da propriedade.</desc>
   <rect width="600" height="470" fill="#F7F9F5"/>
   <text x="20" y="40" font-size="24" fill="#7A3F22" font-weight="700" text-anchor="start"><tspan x="20" dy="0">Convencional: em linha</tspan></text>
-  <rect x="20" y="60" width="150" height="70" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="95" y="92" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="95" dy="0">Insumos</tspan><tspan x="95" dy="24">de fora</tspan></text>
+  <rect x="20" y="60" width="150" height="70" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="95" y="92" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="95" dy="0">Insumos</tspan><tspan x="95" dy="24">externos</tspan></text>
   <line x1="172" y1="95" x2="222" y2="95" stroke="#4E5A4A" stroke-width="3"/><path d="M222,95 L211.19463477176788,100.21958640933477 L211.19463477176788,89.78041359066523 Z" fill="#4E5A4A"/>
   <rect x="225" y="60" width="150" height="70" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/><text x="300" y="92" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="300" dy="0">Cultura</tspan><tspan x="300" dy="24">ou animal</tspan></text>
   <line x1="377" y1="95" x2="427" y2="95" stroke="#4E5A4A" stroke-width="3"/><path d="M427,95 L416.1946347717679,100.21958640933477 L416.1946347717679,89.78041359066523 Z" fill="#4E5A4A"/>

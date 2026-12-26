@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 590" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Duas formas de dividir a terra</title>
+  <desc id="d">À esquerda, poupar terra: a lavoura ocupa um bloco e a mata, outro. À direita, compartilhar terra: lavoura, pasto e mata se misturam na mesma área.</desc>
+  <defs><marker id="s4E5A4A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E5A4A"/></marker><marker id="s3B6B2A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3B6B2A"/></marker></defs>
+  <rect width="600" height="590" fill="#F7F9F5"/>
+  <text x="24" y="42" font-family="Alegreya, Georgia, serif" font-size="27" font-weight="700" fill="#1B2318" text-anchor="start">Duas formas de dividir a terra</text>
+  <text x="24" y="88" font-size="23" font-weight="700" fill="#4E5A4A" text-anchor="start">Poupar terra</text>
+  <text x="24" y="116" font-size="19" font-weight="400" fill="#4E5A4A" text-anchor="start">intensificação sustentável</text>
+  <rect x="24" y="142" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 154H58M31 162.5H58M31 171H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="142" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 154H101M74 162.5H101M74 171H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="142" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 154H144M117 162.5H144M117 171H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="142" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 149L185 171H162Z M171.5 171h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="142" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 149L228 171H205Z M214.5 171h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="142" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 149L271 171H248Z M257.5 171h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="24" y="185" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 197H58M31 205.5H58M31 214H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="185" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 197H101M74 205.5H101M74 214H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="185" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 197H144M117 205.5H144M117 214H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="185" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 192L185 214H162Z M171.5 214h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="185" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 192L228 214H205Z M214.5 214h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="185" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 192L271 214H248Z M257.5 214h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="24" y="228" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 240H58M31 248.5H58M31 257H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="228" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 240H101M74 248.5H101M74 257H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="228" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 240H144M117 248.5H144M117 257H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="228" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 235L185 257H162Z M171.5 257h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="228" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 235L228 257H205Z M214.5 257h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="228" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 235L271 257H248Z M257.5 257h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="24" y="271" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 283H58M31 291.5H58M31 300H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="271" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 283H101M74 291.5H101M74 300H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="271" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 283H144M117 291.5H144M117 300H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="271" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 278L185 300H162Z M171.5 300h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="271" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 278L228 300H205Z M214.5 300h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="271" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 278L271 300H248Z M257.5 300h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="24" y="314" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 326H58M31 334.5H58M31 343H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="314" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 326H101M74 334.5H101M74 343H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="314" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 326H144M117 334.5H144M117 343H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="314" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 321L185 343H162Z M171.5 343h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="314" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 321L228 343H205Z M214.5 343h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="314" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 321L271 343H248Z M257.5 343h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="24" y="357" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M31 369H58M31 377.5H58M31 386H58" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="67" y="357" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M74 369H101M74 377.5H101M74 386H101" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="110" y="357" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M117 369H144M117 377.5H144M117 386H144" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="153" y="357" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M173.5 364L185 386H162Z M171.5 386h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="196" y="357" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M216.5 364L228 386H205Z M214.5 386h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="239" y="357" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M259.5 364L271 386H248Z M257.5 386h4v6h-4Z" fill="#E8F1E0"/>
+  <text x="318" y="88" font-size="23" font-weight="700" fill="#3B6B2A" text-anchor="start">Compartilhar terra</text>
+  <text x="318" y="116" font-size="19" font-weight="400" fill="#4E5A4A" text-anchor="start">mais perto da agroecologia</text>
+  <rect x="318" y="142" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M338.5 149L350 171H327Z M336.5 171h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="361" y="142" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="404" y="142" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="447" y="142" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M454 154H481M454 162.5H481M454 171H481" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="490" y="142" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M510.5 149L522 171H499Z M508.5 171h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="533" y="142" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="318" y="185" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M325 197H352M325 205.5H352M325 214H352" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="361" y="185" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M381.5 192L393 214H370Z M379.5 214h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="404" y="185" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="447" y="185" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="490" y="185" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M510.5 192L522 214H499Z M508.5 214h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="533" y="185" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M540 197H567M540 205.5H567M540 214H567" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="318" y="228" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="361" y="228" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M368 240H395M368 248.5H395M368 257H395" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="404" y="228" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M424.5 235L436 257H413Z M422.5 257h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="447" y="228" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="490" y="228" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="533" y="228" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M553.5 235L565 257H542Z M551.5 257h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="318" y="271" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="361" y="271" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="404" y="271" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M411 283H438M411 291.5H438M411 300H438" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="447" y="271" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M467.5 278L479 300H456Z M465.5 300h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="490" y="271" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M497 283H524M497 291.5H524M497 300H524" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="533" y="271" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="318" y="314" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M338.5 321L350 343H327Z M336.5 343h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="361" y="314" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="404" y="314" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="447" y="314" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="490" y="314" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M497 326H524M497 334.5H524M497 343H524" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="533" y="314" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M553.5 321L565 343H542Z M551.5 343h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="318" y="357" width="41" height="41" rx="3" fill="#E0B95A"/>
+  <path d="M325 369H352M325 377.5H352M325 386H352" stroke="#7A5A12" stroke-width="2.5"/>
+  <rect x="361" y="357" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M381.5 364L393 386H370Z M379.5 386h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="404" y="357" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="447" y="357" width="41" height="41" rx="3" fill="#2F6427"/>
+  <path d="M467.5 364L479 386H456Z M465.5 386h4v6h-4Z" fill="#E8F1E0"/>
+  <rect x="490" y="357" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <rect x="533" y="357" width="41" height="41" rx="3" fill="#79AE4E"/>
+  <text x="24" y="432" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">Produz mais numa área</text>
+  <text x="24" y="457" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">e reserva outra só para</text>
+  <text x="24" y="482" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">a conservação.</text>
+  <text x="318" y="432" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">Produção e natureza</text>
+  <text x="318" y="457" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">ficam juntas, na</text>
+  <text x="318" y="482" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">mesma área.</text>
+  <rect x="24" y="512" width="22" height="22" rx="4" fill="#E0B95A"/>
+  <text x="56" y="530" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">lavoura</text>
+  <rect x="150" y="512" width="22" height="22" rx="4" fill="#79AE4E"/>
+  <text x="182" y="530" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">pasto</text>
+  <rect x="258" y="512" width="22" height="22" rx="4" fill="#2F6427"/>
+  <text x="290" y="530" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">mata</text>
+  <text x="24" y="570" font-size="18" font-weight="400" fill="#4E5A4A" text-anchor="start">Desenho ilustrativo, sem escala. A partir de Sijpestijn et al. (2022).</text>
+</svg>

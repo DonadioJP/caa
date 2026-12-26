@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 642" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">COOPAVA: antes e depois da transição</title>
+  <desc id="d">Antes: sistema extensivo, gritos e cães para juntar as vacas, uma hora ou mais para trazer o rebanho. Depois: pastoreio racional com cerca de 260 piquetes, sem bater, gritar ou usar cães, e vacas que vêm sozinhas à ordenha. Pelos relatos, 25% mais leite nos primeiros meses e o dobro do lucro por hectare dos vizinhos.</desc>
+  <defs><marker id="s4E5A4A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E5A4A"/></marker><marker id="s3B6B2A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3B6B2A"/></marker></defs>
+  <rect width="600" height="642" fill="#F7F9F5"/>
+  <text x="24" y="42" font-family="Alegreya, Georgia, serif" font-size="27" font-weight="700" fill="#1B2318" text-anchor="start">COOPAVA: antes e depois da transição</text>
+  <text x="38" y="88" font-size="22" font-weight="700" fill="#4E5A4A" text-anchor="start">Antes</text>
+  <text x="330" y="88" font-size="22" font-weight="700" fill="#3B6B2A" text-anchor="start">Depois</text>
+  <rect x="24" y="102" width="244" height="108" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <rect x="316" y="102" width="260" height="108" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <path d="M276 156H306" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <text x="40" y="134" font-size="20" font-weight="700" fill="#4E5A4A" text-anchor="start">Pasto</text>
+  <text x="332" y="134" font-size="20" font-weight="700" fill="#3B6B2A" text-anchor="start">Pasto</text>
+  <text x="40" y="162" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">sistema extensivo</text>
+  <text x="332" y="162" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">pastoreio racional,</text>
+  <text x="332" y="187" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">cerca de 260 piquetes</text>
+  <rect x="24" y="224" width="244" height="108" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <rect x="316" y="224" width="260" height="108" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <path d="M276 278H306" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <text x="40" y="256" font-size="20" font-weight="700" fill="#4E5A4A" text-anchor="start">Trato</text>
+  <text x="332" y="256" font-size="20" font-weight="700" fill="#3B6B2A" text-anchor="start">Trato</text>
+  <text x="40" y="284" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">gritos e cães para</text>
+  <text x="40" y="309" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">juntar as vacas</text>
+  <text x="332" y="284" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">sem bater, sem gritar</text>
+  <text x="332" y="309" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">e sem cães</text>
+  <rect x="24" y="346" width="244" height="108" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <rect x="316" y="346" width="260" height="108" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <path d="M276 400H306" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <text x="40" y="378" font-size="20" font-weight="700" fill="#4E5A4A" text-anchor="start">Ordenha</text>
+  <text x="332" y="378" font-size="20" font-weight="700" fill="#3B6B2A" text-anchor="start">Ordenha</text>
+  <text x="40" y="406" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">uma hora ou mais</text>
+  <text x="40" y="431" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">para trazer o rebanho</text>
+  <text x="332" y="406" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">as vacas vêm sozinhas</text>
+  <text x="332" y="431" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">do piquete mais longe</text>
+  <rect x="24" y="474" width="552" height="96" rx="8" fill="#E4F0F8" stroke="#E4F0F8" stroke-width="2"/>
+  <text x="44" y="526" font-family="Alegreya, Georgia, serif" font-size="30" font-weight="700" fill="#1F6596" text-anchor="start">+25%</text>
+  <text x="138" y="516" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">de leite nos</text>
+  <text x="138" y="541" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">primeiros meses</text>
+  <text x="318" y="526" font-family="Alegreya, Georgia, serif" font-size="30" font-weight="700" fill="#1F6596" text-anchor="start">Dobro</text>
+  <text x="420" y="516" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">do lucro por ha</text>
+  <text x="420" y="541" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">dos vizinhos</text>
+  <text x="24" y="600" font-size="18" font-weight="400" fill="#4E5A4A" text-anchor="start">Relatos de entrevista, sem medição controlada.</text>
+  <text x="24" y="624" font-size="18" font-weight="400" fill="#4E5A4A" text-anchor="start">Esquema a partir de Hernandez (2020).</text>
+</svg>

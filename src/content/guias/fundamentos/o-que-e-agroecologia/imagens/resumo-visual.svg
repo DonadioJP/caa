@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">O que é agroecologia, em um esquema</title>
+  <desc id="d">No alto, os três sentidos: ciência, prática e movimento. No meio, a passagem da lógica convencional, em linha, para a agroecológica, em ciclo de pasto, animal, esterco e solo. Embaixo, as três etapas da transição: eficiência, substituição e redesenho.</desc>
+  <defs><marker id="s4E5A4A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E5A4A"/></marker><marker id="s3B6B2A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3B6B2A"/></marker></defs>
+  <rect width="900" height="790" fill="#FFFFFF"/>
+  <text x="0" y="24" font-family="Alegreya, Georgia, serif" font-size="25" font-weight="700" fill="#1B2318" text-anchor="start">Três sentidos que dependem uns dos outros</text>
+  <rect x="1" y="42" width="286" height="112" rx="8" fill="#E4F0F8" stroke="#E4F0F8" stroke-width="2"/>
+  <text x="20" y="76" font-size="24" font-weight="700" fill="#1F6596" text-anchor="start">Ciência</text>
+  <text x="20" y="105" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">estuda plantas, animais,</text>
+  <text x="20" y="132" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">pessoas e ambiente juntos</text>
+  <rect x="307" y="42" width="286" height="112" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <text x="326" y="76" font-size="24" font-weight="700" fill="#3B6B2A" text-anchor="start">Prática</text>
+  <text x="326" y="105" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">maneja a produção com</text>
+  <text x="326" y="132" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">princípios ecológicos</text>
+  <rect x="613" y="42" width="286" height="112" rx="8" fill="#F5E9E0" stroke="#F5E9E0" stroke-width="2"/>
+  <text x="632" y="76" font-size="24" font-weight="700" fill="#7A3F22" text-anchor="start">Movimento</text>
+  <text x="632" y="105" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">defende a autonomia</text>
+  <text x="632" y="132" font-size="21" font-weight="400" fill="#1B2318" text-anchor="start">e a soberania alimentar</text>
+  <text x="0" y="200" font-family="Alegreya, Georgia, serif" font-size="25" font-weight="700" fill="#1B2318" text-anchor="start">Da linha ao ciclo</text>
+  <rect x="1" y="218" width="276" height="336" rx="8" fill="#F7F9F5" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="20" y="250" font-size="22" font-weight="700" fill="#4E5A4A" text-anchor="start">Convencional</text>
+  <rect x="29" y="270" width="220" height="58" rx="8" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="139" y="306" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Insumos externos</text>
+  <rect x="29" y="366" width="220" height="58" rx="8" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="139" y="402" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Lavoura ou animal</text>
+  <rect x="29" y="462" width="220" height="58" rx="8" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="139" y="498" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Produto</text>
+  <path d="M139 334V358" fill="none" stroke="#4E5A4A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s4E5A4A)"/>
+  <path d="M139 430V454" fill="none" stroke="#4E5A4A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s4E5A4A)"/>
+  <path d="M288 386H326" fill="none" stroke="#4E5A4A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s4E5A4A)"/>
+  <rect x="339" y="218" width="559" height="336" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <text x="360" y="250" font-size="22" font-weight="700" fill="#3B6B2A" text-anchor="start">Agroecológica</text>
+  <rect x="541.0" y="251.0" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="618" y="287.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Pasto</text>
+  <rect x="726.0" y="363.0" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <rect x="541.0" y="475.0" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="618" y="511.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Esterco</text>
+  <rect x="356.0" y="363.0" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="433" y="399.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Solo</text>
+  <g fill="#24331D" transform="translate(734.0 379) scale(1.9)"><path d="M8 .6 Q15 -.4 20.5 -.2 Q23.6 0 24.4 2.4 L24.8 7.4 Q24.8 8.6 23.4 8.6 Q15 9.3 8.6 8.4 Q7.2 8.2 6.6 7.4 L4.6 10.2 L2.6 12.8 Q1.6 13.6 .6 12.9 Q0 12.4 .4 11.6 L2.4 7.4 Q3.6 5.2 5.4 3.4 Q6.6 1.4 8 .6Z"/><path d="M4.4 5.2 L7.4 4 L5.8 6.8Z"/><path d="M15.6 8.6 Q17.4 11 19.2 8.6Z"/><rect x="7.6" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="10.4" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="19.8" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="22.6" y="7.6" width="1.45" height="6.4" rx=".5"/><ellipse cx="25.6" cy="9.2" rx=".7" ry="1.1"/></g>
+  <text x="870.0" y="399.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="end">Animal</text>
+  <path d="M703.0 280 Q803 280 803 355.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M803 429.0 Q803 504 703.0 504" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M533.0 504 Q433 504 433 429.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M433 355.0 Q433 280 533.0 280" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <text x="618" y="386" font-size="21" font-weight="400" fill="#4E5A4A" text-anchor="middle">insumos externos</text>
+  <text x="618" y="413" font-size="21" font-weight="400" fill="#4E5A4A" text-anchor="middle">ao mínimo</text>
+  <text x="0" y="600" font-family="Alegreya, Georgia, serif" font-size="25" font-weight="700" fill="#1B2318" text-anchor="start">O caminho da transição na criação animal</text>
+  <rect x="1" y="668" width="286" height="120" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <circle cx="30" cy="697" r="15" fill="#4E5A4A"/>
+  <text x="30" y="704" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="55" y="705" font-size="23" font-weight="700" fill="#1B2318" text-anchor="start">Eficiência</text>
+  <text x="20" y="740" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">usar melhor os insumos</text>
+  <rect x="307" y="644" width="286" height="144" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <circle cx="336" cy="673" r="15" fill="#4E5A4A"/>
+  <text x="336" y="680" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="361" y="681" font-size="23" font-weight="700" fill="#1B2318" text-anchor="start">Substituição</text>
+  <text x="326" y="716" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">trocar o insumo químico</text>
+  <text x="326" y="742" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">pelo orgânico mantém a</text>
+  <text x="326" y="768" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">dependência do mercado</text>
+  <rect x="613" y="620" width="286" height="168" rx="8" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/>
+  <circle cx="642" cy="649" r="15" fill="#3B6B2A"/>
+  <text x="642" y="656" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="667" y="657" font-size="23" font-weight="700" fill="#3B6B2A" text-anchor="start">Redesenho</text>
+  <text x="632" y="692" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">reintegrar os animais à terra</text>
+  <text x="632" y="718" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">e criar valor na propriedade</text>
+  <text x="632" y="744" font-size="20" font-weight="400" fill="#1B2318" text-anchor="start">ou na comunidade</text>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
   <title id="t">O animal integrado à terra ou separado dela</title>
-  <desc id="d">À esquerda, o animal integrado: pasto alimenta o animal, o esterco volta ao solo e o solo sustenta o pasto. À direita, o animal separado: a ração vem de fora e os dejetos se acumulam.</desc>
+  <desc id="d">À esquerda, o animal integrado: pasto alimenta o animal, o esterco volta ao solo e o solo sustenta o pasto. À direita, o animal separado: o animal come ração e os dejetos se acumulam.</desc>
   <rect width="600" height="470" fill="#F7F9F5"/>
   <text x="150" y="38" font-size="26" fill="#3B6B2A" font-weight="700" text-anchor="middle"><tspan x="150" dy="0">Integrado</tspan></text>
   <text x="450" y="38" font-size="26" fill="#7A3F22" font-weight="700" text-anchor="middle"><tspan x="450" dy="0">Separado</tspan></text>
@@ -11,7 +11,7 @@
   <line x1="150" y1="117" x2="150" y2="172" stroke="#4E5A4A" stroke-width="3"/><path d="M150,172 L144.78041359066523,161.19463477176788 L155.21958640933477,161.19463477176788 Z" fill="#4E5A4A"/><line x1="150" y1="227" x2="150" y2="282" stroke="#4E5A4A" stroke-width="3"/><path d="M150,282 L144.78041359066523,271.1946347717679 L155.21958640933477,271.1946347717679 Z" fill="#4E5A4A"/>
   <path d="M85,310 C20,310 20,90 82,90" fill="none" stroke="#3B6B2A" stroke-width="3"/><line x1="70" y1="90" x2="83" y2="90" stroke="#3B6B2A" stroke-width="3"/><path d="M83,90 L72.19463477176788,95.21958640933477 L72.19463477176788,84.78041359066523 Z" fill="#3B6B2A"/>
   <text x="35" y="210" font-size="19" fill="#3B6B2A" font-weight="400" text-anchor="middle"><tspan x="35" dy="0">solo</tspan></text>
-  <rect x="385" y="65" width="130" height="50" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="450" y="89" font-size="19" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="450" dy="0">Ração</tspan><tspan x="450" dy="19">de fora</tspan></text>
+  <rect x="385" y="65" width="130" height="50" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="450" y="97" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="450" dy="0">Ração</tspan></text>
   <rect x="385" y="175" width="130" height="50" rx="8" fill="#FFFFFF" stroke="#7A3F22" stroke-width="2"/><text x="450" y="207" font-size="20" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="450" dy="0">Animal</tspan></text>
   <rect x="385" y="285" width="130" height="50" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/><text x="450" y="309" font-size="19" fill="#1B2318" font-weight="400" text-anchor="middle"><tspan x="450" dy="0">Dejetos</tspan><tspan x="450" dy="19">acumulam</tspan></text>
   <line x1="450" y1="117" x2="450" y2="172" stroke="#4E5A4A" stroke-width="3"/><path d="M450,172 L444.78041359066526,161.19463477176788 L455.21958640933474,161.19463477176788 Z" fill="#4E5A4A"/><line x1="450" y1="227" x2="450" y2="282" stroke="#4E5A4A" stroke-width="3"/><path d="M450,282 L444.78041359066526,271.1946347717679 L455.21958640933474,271.1946347717679 Z" fill="#4E5A4A"/>

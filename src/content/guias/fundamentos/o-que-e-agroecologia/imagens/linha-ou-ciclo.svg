@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 684" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Em linha ou em ciclo</title>
+  <desc id="d">Em cima, a lógica convencional, em linha: insumos externos, lavoura ou animal, produto. Embaixo, a lógica agroecológica, em ciclo: o pasto alimenta o animal, o esterco volta ao solo e o solo sustenta o pasto, com insumos externos ao mínimo.</desc>
+  <defs><marker id="s4E5A4A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E5A4A"/></marker><marker id="s3B6B2A" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3B6B2A"/></marker></defs>
+  <rect width="600" height="684" fill="#F7F9F5"/>
+  <text x="24" y="42" font-family="Alegreya, Georgia, serif" font-size="28" font-weight="700" fill="#1B2318" text-anchor="start">Em linha ou em ciclo</text>
+  <rect x="24" y="64" width="552" height="186" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="44" y="98" font-size="22" font-weight="700" fill="#4E5A4A" text-anchor="start">Convencional: em linha</text>
+  <text x="44" y="126" font-size="20" font-weight="400" fill="#4E5A4A" text-anchor="start">transforma o ecossistema para a cultura</text>
+  <rect x="44" y="150" width="128" height="76" rx="8" fill="#F7F9F5" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="108" y="183" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Insumos</text>
+  <text x="108" y="208" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">externos</text>
+  <rect x="236" y="150" width="128" height="76" rx="8" fill="#F7F9F5" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="300" y="183" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Lavoura</text>
+  <text x="300" y="208" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">ou animal</text>
+  <rect x="428" y="150" width="128" height="76" rx="8" fill="#F7F9F5" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="492" y="195" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Produto</text>
+  <path d="M180 188H228" fill="none" stroke="#4E5A4A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s4E5A4A)"/>
+  <path d="M372 188H420" fill="none" stroke="#4E5A4A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s4E5A4A)"/>
+  <rect x="24" y="268" width="552" height="344" rx="8" fill="#E8F1E0" stroke="#E8F1E0" stroke-width="2"/>
+  <text x="44" y="302" font-size="22" font-weight="700" fill="#3B6B2A" text-anchor="start">Agroecológica: em ciclo</text>
+  <text x="44" y="330" font-size="20" font-weight="400" fill="#4E5A4A" text-anchor="start">adapta a cultura, vegetal ou animal, ao ecossistema</text>
+  <rect x="225.0" y="351.0" width="150" height="54" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="300" y="385.35" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Pasto</text>
+  <rect x="405.0" y="447.0" width="150" height="54" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <rect x="225.0" y="543.0" width="150" height="54" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="300" y="577.35" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Esterco</text>
+  <rect x="45.0" y="447.0" width="150" height="54" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="120" y="481.35" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Solo</text>
+  <text x="480" y="481.35" font-size="21" font-weight="700" fill="#1B2318" text-anchor="middle">Animal</text>
+  <path d="M383.0 378 Q480 378 480 439.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M480 509.0 Q480 570 383.0 570" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M217.0 570 Q120 570 120 509.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <path d="M120 439.0 Q120 378 217.0 378" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
+  <text x="300" y="468" font-size="20" font-weight="400" fill="#4E5A4A" text-anchor="middle">insumos externos</text>
+  <text x="300" y="493" font-size="20" font-weight="400" fill="#4E5A4A" text-anchor="middle">ao mínimo</text>
+  <text x="24" y="642" font-size="18" font-weight="400" fill="#4E5A4A" text-anchor="start">Esquema a partir de Machado Filho et al. (2023),</text>
+  <text x="24" y="666" font-size="18" font-weight="400" fill="#4E5A4A" text-anchor="start">Bonaudo et al. (2014) e Rosset et al. (2011).</text>
+</svg>

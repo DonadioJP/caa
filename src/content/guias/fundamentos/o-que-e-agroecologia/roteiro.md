@@ -3,7 +3,7 @@ formato: explicativo
 duracaoAlvo: "15 min"
 status: rascunho
 imagensNecessarias:
-  - "Já existem em imagens/: 12 fotos (foto-*.jpg) e os esquemas e gráficos dos slides (*.svg)"
+  - "Já existem em imagens/: 12 fotos (foto-*.jpg) e os esquemas e gráficos (*.svg)"
   - "A fazer: esquema dos 10 elementos, com os nomes conforme Tittonell (2023)"
   - "A fazer: esquema dos cinco princípios para a criação animal (Dumont et al., 2013)"
   - "Capas a conseguir: Wezel et al. (2009), Loconto e Fouilleux (2019), Dumont et al. (2013)"
@@ -75,18 +75,18 @@ imagensNecessarias:
 
 ## 5. A ideia por trás (2 min)
 
-**Ideia:** em vez de transformar o ambiente para caber o sistema, adaptar o sistema ao ambiente, e depender menos de fora.
+**Ideia:** em vez de transformar o ambiente para caber o sistema, adaptar o sistema ao ambiente, e depender menos de insumos externos.
 
 - o modelo convencional transforma o ecossistema para atender às espécies cultivadas; a agroecologia adapta culturas e animais ao ecossistema (Machado Filho et al., 2023)
 - o desenho troca a dependência de insumos pelo manejo dos ciclos: nutrientes que circulam dentro da propriedade
-- trocar um adubo químico por um orgânico comprado não é transição: mantém a dependência do mercado (Rosset et al., 2011)
+- trocar um adubo químico por um adubo orgânico externo não é transição: mantém a dependência do mercado (Rosset et al., 2011)
 - o caminho costuma ir de ganhos de eficiência à substituição de insumos e, por fim, ao redesenho, em que a meta deixa de ser só produzir mais por animal ou por área (Dumont et al., 2025)
 - posição, dita como posição: a agroecologia põe as pessoas, o ambiente e a autonomia à frente do lucro e do volume
 
 **Na tela:**
 1. esquema: duas lógicas, em linha e em ciclo (duas-logicas.svg)
 2. foto: manejo do pasto (foto-manejo-campo.jpg), enquanto fala dos ciclos dentro da propriedade
-3. cartela: "Trocar o adubo químico pelo orgânico comprado não é transição"
+3. cartela: "Trocar o adubo químico pelo adubo orgânico externo não é transição"
 4. esquema: etapas da transição (etapas-transicao.svg)
 5. foto: bovinos sob árvores (foto-gado-sob-arvores.jpg), na posição dita como posição
 
@@ -146,7 +146,7 @@ imagensNecessarias:
 **Ideia:** agroecologia é ciência, prática e movimento, e a pergunta para quem cria animais é se eles estão ligados à terra.
 
 - retomar: uma palavra com três sentidos, definida em disputa, nascida como resposta a um modelo com ganhos e custos
-- a ideia central: adaptar o sistema ao lugar e depender menos de fora
+- a ideia central: adaptar o sistema ao lugar e depender menos de insumos externos
 - na criação animal: não é ter ou não ter animais, é integrá-los à terra
 - deixar a pergunta para o espectador: na sua propriedade, o animal está ligado ao pasto e ao solo, ou separado deles?
 
