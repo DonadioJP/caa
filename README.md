@@ -78,7 +78,7 @@ Campos principais do frontmatter (a lista completa está em `src/content.config.
 | `emUmMinuto` | 2 a 5 pontos essenciais, para o produtor |
 | `evidencia` | `forte`, `moderada`, `limitada` ou `posicionamento` |
 | `achados` | Achado principal de cada referência citada (chave do `.bib` → frase curta) |
-| `resumo` | Para o PDF de uma página: `mensagem`, `diagrama` e `legenda` (todos opcionais) |
+| `resumo` | Para o PDF de uma página: `mensagem`, `diagrama`, `legenda`, `corte` e `nota` (todos opcionais) |
 | `nivel` | `introdutorio`, `intermediario` ou `avancado` |
 | `tags` | Viram páginas `/tags/<tag>/` |
 | `video` | Status, formato e URL do PeerTube (independente da aula) |
@@ -152,6 +152,20 @@ resumo:
   diagrama: ./imagens/figura.svg                                  # opcional; SVG fica mais leve
   legenda: "O que a figura mostra."
 ```
+**O corte da paisagem.** Com `resumo.corte`, o PDF troca os pontos práticos e o diagrama por um desenho da propriedade em três camadas (céu, pasto e solo, com árvores, galpão, produtor e vacas no horizonte), com os itens do guia em cada camada:
+
+```yaml
+resumo:
+  corte:
+    menos: { rotulo: "Menos insumos externos", texto: "concentrado · adubo nitrogenado · remédios" }   # opcional
+    mais: { rotulo: "Mais funções da propriedade", texto: "pasto · leguminosas · reciclagem · prevenção" } # opcional
+    ceu: { titulo: "princípios sociais", itens: ["Conhecimento construído em conjunto", "..."] }   # 1 a 5 itens
+    pasto: { titulo: "princípios ecológicos", itens: ["Saúde que vem do sistema", "..."] }
+    solo: { titulo: "ciclos", itens: ["Reciclagem de nutrientes", "..."] }
+    legenda: "Uma frase sob o desenho."   # opcional
+  nota: "O que se sabe, numa frase."      # opcional; aparece sob o corte, em "O que se sabe"
+```
+
 
 Como funciona: a página `/resumos/<guia>/` tem o tamanho exato de um A4; depois do `astro build`, `scripts/gerar-resumos.mjs` a abre no Chromium (Playwright) e salva `/resumos/<guia>.pdf`. O build **para com erro** se um resumo passar de uma página. O tamanho do arquivo não tem limite, e o texto tem no mínimo 9 pt. No `npm run dev` não há PDF: o botão abre a página do resumo, que mostra como o PDF vai ficar.
 

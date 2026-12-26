@@ -65,12 +65,31 @@ const guias = defineCollection({
      *   resumo:
      *     mensagem: "A mensagem científica principal, em 1 a 3 frases."  (sem ela, usa a descricao)
      *     diagrama: ./imagens/figura.svg   (figura central; SVG fica mais leve)
+     *     corte:                     (o corte da paisagem: troca os pontos práticos e o diagrama)
+     *       menos: { rotulo: "Menos insumos externos", texto: "concentrado · adubo" }   (opcional)
+     *       mais: { rotulo: "Mais funções da propriedade", texto: "pasto · leguminosas" } (opcional)
+     *       ceu: { titulo: "princípios sociais", itens: ["...", "..."] }
+     *       pasto: { titulo: "princípios ecológicos", itens: ["..."] }
+     *       solo: { titulo: "ciclos", itens: ["..."] }
+     *       legenda: "Uma frase sob o desenho."   (opcional)
+     *     nota: "O que se sabe, numa frase."      (opcional; aparece sob o corte)
      *     legenda: "O que a figura mostra."
      */
     resumo: z
       .object({
         mensagem: z.string().max(400).optional(),
         diagrama: image().optional(),
+        corte: z
+          .object({
+            menos: z.object({ rotulo: z.string(), texto: z.string() }).optional(),
+            mais: z.object({ rotulo: z.string(), texto: z.string() }).optional(),
+            ceu: z.object({ titulo: z.string(), itens: z.array(z.string()).min(1).max(5) }),
+            pasto: z.object({ titulo: z.string(), itens: z.array(z.string()).min(1).max(5) }),
+            solo: z.object({ titulo: z.string(), itens: z.array(z.string()).min(1).max(5) }),
+            legenda: z.string().optional(),
+          })
+          .optional(),
+        nota: z.string().max(240).optional(),
         legenda: z.string().optional(),
       })
       .default({}),
