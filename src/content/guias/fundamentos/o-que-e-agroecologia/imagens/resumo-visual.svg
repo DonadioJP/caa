@@ -37,8 +37,7 @@
   <text x="618" y="511.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Esterco</text>
   <rect x="356.0" y="363.0" width="154" height="58" rx="8" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="2"/>
   <text x="433" y="399.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Solo</text>
-  <g fill="#24331D" transform="translate(734.0 379) scale(1.9)"><path d="M8 .6 Q15 -.4 20.5 -.2 Q23.6 0 24.4 2.4 L24.8 7.4 Q24.8 8.6 23.4 8.6 Q15 9.3 8.6 8.4 Q7.2 8.2 6.6 7.4 L4.6 10.2 L2.6 12.8 Q1.6 13.6 .6 12.9 Q0 12.4 .4 11.6 L2.4 7.4 Q3.6 5.2 5.4 3.4 Q6.6 1.4 8 .6Z"/><path d="M4.4 5.2 L7.4 4 L5.8 6.8Z"/><path d="M15.6 8.6 Q17.4 11 19.2 8.6Z"/><rect x="7.6" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="10.4" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="19.8" y="7.6" width="1.45" height="6.4" rx=".5"/><rect x="22.6" y="7.6" width="1.45" height="6.4" rx=".5"/><ellipse cx="25.6" cy="9.2" rx=".7" ry="1.1"/></g>
-  <text x="870.0" y="399.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="end">Animal</text>
+  <text x="803" y="399.7" font-size="22" font-weight="700" fill="#1B2318" text-anchor="middle">Animal</text>
   <path d="M703.0 280 Q803 280 803 355.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
   <path d="M803 429.0 Q803 504 703.0 504" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
   <path d="M533.0 504 Q433 504 433 429.0" fill="none" stroke="#3B6B2A" stroke-width="3.5" stroke-linecap="round" marker-end="url(#s3B6B2A)"/>
