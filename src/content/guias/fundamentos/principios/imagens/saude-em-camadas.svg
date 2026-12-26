@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 505" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">A saúde manejada em camadas</title>
+  <desc id="d">Escada de cinco degraus, de baixo para cima: 1, animais adaptados ao sistema, com espécie e raça escolhidas e especialização moderada; 2, prevenção pela alimentação, pela higiene e pelo pastejo rotacionado; 3, bem-estar, com as necessidades ecológicas e sociais dos animais; 4, tratamento curativo, e não sistemático, de doenças e parasitas; 5, produtos naturais no lugar dos sintéticos, quando necessário. Os degraus 1 a 3 são a saúde que vem do sistema; os degraus 4 e 5, o tratamento, só quando necessário.</desc>
+  <rect width="800" height="505" fill="#F7F9F5"/>
+  <text x="30" y="44" font-family="Alegreya, Georgia, serif" font-size="26" font-weight="700" fill="#1B2318">A saúde manejada em camadas</text>
+  <text x="30" y="72" font-size="18" fill="#4E5A4A">Da base, o primeiro passo, ao topo, o último recurso, nos sistemas a pasto</text>
+
+  <!-- 5 -->
+  <rect x="30" y="95" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <circle cx="62" cy="126" r="15" fill="#4E5A4A"/>
+  <text x="62" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="92" y="122" font-size="19" font-weight="700" fill="#1B2318">Produtos naturais</text>
+  <text x="92" y="145" font-size="17" fill="#4E5A4A">no lugar dos sintéticos, quando necessário</text>
+
+  <!-- 4 -->
+  <rect x="30" y="161" width="500" height="62" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <circle cx="62" cy="192" r="15" fill="#4E5A4A"/>
+  <text x="62" y="198" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="92" y="188" font-size="19" font-weight="700" fill="#1B2318">Tratamento curativo, e não sistemático</text>
+  <text x="92" y="211" font-size="17" fill="#4E5A4A">de doenças e parasitas</text>
+
+  <!-- 3 -->
+  <rect x="30" y="227" width="580" height="62" rx="8" fill="#E8F1E0"/>
+  <circle cx="62" cy="258" r="15" fill="#3B6B2A"/>
+  <text x="62" y="264" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="92" y="254" font-size="19" font-weight="700" fill="#1B2318">Bem-estar</text>
+  <text x="92" y="277" font-size="17" fill="#4E5A4A">necessidades ecológicas e sociais dos animais</text>
+
+  <!-- 2 -->
+  <rect x="30" y="293" width="660" height="62" rx="8" fill="#E8F1E0"/>
+  <circle cx="62" cy="324" r="15" fill="#3B6B2A"/>
+  <text x="62" y="330" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="92" y="320" font-size="19" font-weight="700" fill="#1B2318">Prevenção</text>
+  <text x="92" y="343" font-size="17" fill="#4E5A4A">alimentação, higiene e pastejo rotacionado</text>
+
+  <!-- 1 -->
+  <rect x="30" y="359" width="740" height="62" rx="8" fill="#E8F1E0"/>
+  <circle cx="62" cy="390" r="15" fill="#3B6B2A"/>
+  <text x="62" y="396" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="92" y="386" font-size="19" font-weight="700" fill="#1B2318">Animais adaptados ao sistema</text>
+  <text x="92" y="409" font-size="17" fill="#4E5A4A">espécie e raça escolhidas, especialização moderada</text>
+
+  <!-- Legenda -->
+  <rect x="30" y="443" width="22" height="22" rx="4" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="62" y="460" font-size="17" fill="#1B2318">1 a 3: saúde que vem do sistema</text>
+  <rect x="380" y="443" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="412" y="460" font-size="17" fill="#1B2318">4 e 5: tratamento, só quando necessário</text>
+
+  <text x="30" y="493" font-size="17" fill="#4E5A4A">Esquema a partir de Peeters e Wezel (2017).</text>
+</svg>

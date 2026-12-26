@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 570" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Os quadros de princípios para a criação animal</title>
+  <desc id="d">Linha do tempo. Em 2013, cinco princípios ecológicos para a criação animal (Dumont et al.). Em 2014, seis princípios para sistemas integrados lavoura-pecuária (Bonaudo et al.). Em 2017, sete grupos para sistemas a pasto, três do ecossistema e quatro de pessoas (Peeters e Wezel). Em 2019, os 13 princípios do HLPE e os 10 elementos da FAO, quadros gerais hoje aplicados também à criação animal. Os pontos verdes são princípios sobre rebanho, pasto e ecossistema; os azuis, sobre pessoas.</desc>
+  <rect width="800" height="570" fill="#F7F9F5"/>
+  <text x="30" y="44" font-family="Alegreya, Georgia, serif" font-size="26" font-weight="700" fill="#1B2318">Os quadros de princípios para a criação animal</text>
+  <text x="30" y="72" font-size="18" fill="#4E5A4A">Cada ponto é um princípio ou um grupo de princípios.</text>
+
+  <line x1="92" y1="135" x2="92" y2="423" stroke="#4E5A4A" stroke-width="2"/>
+
+  <!-- 2013 -->
+  <text x="74" y="144" text-anchor="end" font-family="Alegreya, Georgia, serif" font-size="24" font-weight="700" fill="#1B2318">2013</text>
+  <circle cx="92" cy="135" r="8" fill="#FFFFFF" stroke="#1B2318" stroke-width="3"/>
+  <rect x="115" y="95" width="655" height="80" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="140" y="150" font-family="Alegreya, Georgia, serif" font-size="40" font-weight="700" fill="#1B2318">5</text>
+  <text x="200" y="131" font-size="19" font-weight="700" fill="#1B2318">princípios ecológicos</text>
+  <text x="200" y="155" font-size="17" fill="#4E5A4A">para a criação animal (Dumont et al.)</text>
+  <g fill="#3B6B2A"><circle cx="613" cy="135" r="8"/><circle cx="635" cy="135" r="8"/><circle cx="657" cy="135" r="8"/><circle cx="679" cy="135" r="8"/><circle cx="701" cy="135" r="8"/></g>
+
+  <!-- 2014 -->
+  <text x="74" y="240" text-anchor="end" font-family="Alegreya, Georgia, serif" font-size="24" font-weight="700" fill="#1B2318">2014</text>
+  <circle cx="92" cy="231" r="8" fill="#FFFFFF" stroke="#1B2318" stroke-width="3"/>
+  <rect x="115" y="191" width="655" height="80" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="140" y="246" font-family="Alegreya, Georgia, serif" font-size="40" font-weight="700" fill="#1B2318">6</text>
+  <text x="200" y="227" font-size="19" font-weight="700" fill="#1B2318">princípios para lavoura-pecuária</text>
+  <text x="200" y="251" font-size="17" fill="#4E5A4A">sistemas integrados (Bonaudo et al.)</text>
+  <g fill="#3B6B2A"><circle cx="613" cy="231" r="8"/><circle cx="635" cy="231" r="8"/><circle cx="657" cy="231" r="8"/><circle cx="679" cy="231" r="8"/><circle cx="701" cy="231" r="8"/><circle cx="723" cy="231" r="8"/></g>
+
+  <!-- 2017 -->
+  <text x="74" y="336" text-anchor="end" font-family="Alegreya, Georgia, serif" font-size="24" font-weight="700" fill="#1B2318">2017</text>
+  <circle cx="92" cy="327" r="8" fill="#FFFFFF" stroke="#1B2318" stroke-width="3"/>
+  <rect x="115" y="287" width="655" height="80" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="140" y="342" font-family="Alegreya, Georgia, serif" font-size="40" font-weight="700" fill="#1B2318">7</text>
+  <text x="200" y="323" font-size="19" font-weight="700" fill="#1B2318">grupos para sistemas a pasto</text>
+  <text x="200" y="347" font-size="17" fill="#4E5A4A">3 do ecossistema, 4 de pessoas (Peeters e Wezel)</text>
+  <g fill="#3B6B2A"><circle cx="613" cy="327" r="8"/><circle cx="635" cy="327" r="8"/><circle cx="657" cy="327" r="8"/></g>
+  <g fill="#1F6596"><circle cx="681" cy="327" r="8"/><circle cx="703" cy="327" r="8"/><circle cx="725" cy="327" r="8"/><circle cx="747" cy="327" r="8"/></g>
+
+  <!-- 2019 -->
+  <text x="74" y="432" text-anchor="end" font-family="Alegreya, Georgia, serif" font-size="24" font-weight="700" fill="#1B2318">2019</text>
+  <circle cx="92" cy="423" r="8" fill="#FFFFFF" stroke="#1B2318" stroke-width="3"/>
+  <rect x="115" y="383" width="655" height="80" rx="8" fill="#FFFFFF" stroke="#DCE3D5" stroke-width="2"/>
+  <text x="132" y="438" font-family="Alegreya, Georgia, serif" font-size="40" font-weight="700" fill="#1B2318">13</text>
+  <text x="200" y="419" font-size="19" font-weight="700" fill="#1B2318">princípios do HLPE e 10 elementos da FAO</text>
+  <text x="200" y="443" font-size="17" fill="#4E5A4A">quadros gerais, hoje aplicados também à criação animal</text>
+
+  <!-- Legenda -->
+  <circle cx="38" cy="494" r="8" fill="#3B6B2A"/>
+  <text x="54" y="500" font-size="17" fill="#1B2318">rebanho, pasto e ecossistema</text>
+  <circle cx="318" cy="494" r="8" fill="#1F6596"/>
+  <text x="334" y="500" font-size="17" fill="#1B2318">pessoas: produtor, renda, alimento, relações sociais</text>
+
+  <text x="30" y="536" font-size="17" fill="#4E5A4A">Esquema a partir de Dumont et al. (2013), Bonaudo et al. (2014), Peeters e Wezel (2017),</text>
+  <text x="30" y="558" font-size="17" fill="#4E5A4A">Dumont et al. (2025) e Bicksler et al. (2023).</text>
+</svg>

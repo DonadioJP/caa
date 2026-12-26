@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 455" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">O que mudou na OasYs, de 2013 a 2023</title>
+  <desc id="d">Gráfico de barras e números da fazenda experimental OasYs, na França. O concentrado caiu de 1.038 para 311 kg por vaca por ano, e o nitrogênio de insumos externos, de 4.012 para 2.330 kg por ano. A fazenda teve 23% a mais de sucesso na primeira inseminação, 9,7 vacas a menos com mastite por ano e 10% menos leite por vaca que a fazenda típica francesa, com muito menos concentrado. Uma só fazenda, sem grupo controle.</desc>
+  <rect width="800" height="455" fill="#F7F9F5"/>
+  <text x="30" y="44" font-family="Alegreya, Georgia, serif" font-size="26" font-weight="700" fill="#1B2318">O que mudou na OasYs, de 2013 a 2023</text>
+
+  <!-- Concentrado -->
+  <text x="30" y="88" font-size="19" font-weight="700" fill="#1B2318">Concentrado</text>
+  <text x="30" y="111" font-size="19" font-weight="700" fill="#1B2318">por vaca por ano</text>
+  <text x="30" y="143" font-size="17" fill="#4E5A4A">2013</text>
+  <path d="M82 122 h226 a4 4 0 0 1 4 4 v22 a4 4 0 0 1 -4 4 h-226 z" fill="#7D8878"/>
+  <text x="320" y="143" font-size="18" fill="#4E5A4A">1.038 kg</text>
+  <text x="30" y="181" font-size="17" fill="#4E5A4A">2023</text>
+  <path d="M82 160 h65 a4 4 0 0 1 4 4 v22 a4 4 0 0 1 -4 4 h-65 z" fill="#3B6B2A"/>
+  <text x="159" y="181" font-size="18" font-weight="700" fill="#1B2318">311 kg</text>
+
+  <!-- Nitrogênio -->
+  <text x="420" y="88" font-size="19" font-weight="700" fill="#1B2318">Nitrogênio de insumos</text>
+  <text x="420" y="111" font-size="19" font-weight="700" fill="#1B2318">externos por ano</text>
+  <text x="420" y="143" font-size="17" fill="#4E5A4A">2013</text>
+  <path d="M472 122 h226 a4 4 0 0 1 4 4 v22 a4 4 0 0 1 -4 4 h-226 z" fill="#7D8878"/>
+  <text x="710" y="143" font-size="18" fill="#4E5A4A">4.012 kg</text>
+  <text x="420" y="181" font-size="17" fill="#4E5A4A">2023</text>
+  <path d="M472 160 h130 a4 4 0 0 1 4 4 v22 a4 4 0 0 1 -4 4 h-130 z" fill="#3B6B2A"/>
+  <text x="614" y="181" font-size="18" font-weight="700" fill="#1B2318">2.330 kg</text>
+
+  <!-- Números -->
+  <rect x="30" y="215" width="236" height="160" rx="8" fill="#E4F0F8"/>
+  <text x="48" y="260" font-family="Alegreya, Georgia, serif" font-size="36" font-weight="700" fill="#1F6596">+23%</text>
+  <text x="48" y="290" font-size="18" fill="#1B2318">de sucesso na</text>
+  <text x="48" y="312" font-size="18" fill="#1B2318">primeira inseminação</text>
+
+  <rect x="282" y="215" width="236" height="160" rx="8" fill="#E4F0F8"/>
+  <text x="300" y="260" font-family="Alegreya, Georgia, serif" font-size="36" font-weight="700" fill="#1F6596">9,7</text>
+  <text x="300" y="290" font-size="18" fill="#1B2318">vacas a menos com</text>
+  <text x="300" y="312" font-size="18" fill="#1B2318">mastite por ano</text>
+
+  <rect x="534" y="215" width="236" height="160" rx="8" fill="#E4F0F8"/>
+  <text x="552" y="260" font-family="Alegreya, Georgia, serif" font-size="36" font-weight="700" fill="#1F6596">−10%</text>
+  <text x="552" y="290" font-size="18" fill="#1B2318">de leite por vaca</text>
+  <text x="552" y="312" font-size="18" fill="#1B2318">que a fazenda típica</text>
+  <text x="552" y="334" font-size="18" fill="#1B2318">francesa, com muito</text>
+  <text x="552" y="356" font-size="18" fill="#1B2318">menos concentrado</text>
+
+  <text x="30" y="410" font-size="17" fill="#4E5A4A">Uma só fazenda, comparada com ela mesma ao longo do tempo, sem grupo controle.</text>
+  <text x="30" y="434" font-size="17" fill="#4E5A4A">Dados: Curtil Dit Galin, Martin, et al. (2026).</text>
+</svg>
