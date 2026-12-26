@@ -8,7 +8,7 @@ Guia: **$ARGUMENTS**
 1. Ache o caminho completo em `src/data/taxonomia.ts`.
 2. Pare se `pesquisa/<caminho>/aprovacao.md` não tiver a linha "Aprovado pelo JP". Só ele a escreve.
 3. Rode `node scripts/achados.mjs conferir <caminho>`: o JP pode ter editado o texto. Mostre erros ou números novos antes de seguir.
-4. Pare se a pasta do guia ainda tiver conteúdo de exemplo (`aula.md`, `caderno.md`, `video`, figuras) e pergunte ao JP.
+4. Pare se a pasta do guia ainda tiver conteúdo de exemplo (`caderno.md`, `video`, figuras) e pergunte ao JP.
 5. Rode `node scripts/achados.mjs publicar <caminho>` (planilha pública).
 6. No `guia.mdx`, tire `rascunho: true` e confira a data de `publicado` (hoje).
 7. Rode `npm run guias`, `npm run check` e `npm run build`. Confira que o PDF do resumo saiu.

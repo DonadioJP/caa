@@ -2,14 +2,13 @@
 /**
  * PAINEL DE PRODUÇÃO (/painel/)
  * Mostra, para cada seção, os guias planejados e o que já existe de cada um:
- * texto, aula, roteiro, vídeo e calculadora. Não aparece no menu nem no Google.
+ * texto, roteiro, vídeo e calculadora. Não aparece no menu nem no Google.
  */
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { nosDaTaxonomia, url } from '../lib/conteudo';
 
 const guias = await getCollection('guias'); // inclui rascunhos
-const aulas = new Set((await getCollection('aulas')).map((a) => a.id));
 const roteiros = new Map((await getCollection('roteiros')).map((r) => [r.id, r.data.status]));
 const porId = new Map(guias.map((g) => [g.id, g]));
 const ferramentas = new Map((await getCollection('ferramentas')).map((f) => [f.id, f.data.status]));
@@ -30,7 +29,6 @@ const secoes = nosDaTaxonomia()
       return {
         titulo, id,
         texto: g ? (g.data.rascunho ? 'rascunho' : 'publicado') : null,
-        aula: aulas.has(id),
         roteiro: roteiros.get(id) ?? null,
         video: g?.data.video?.status ?? null,
         calc: Boolean(g?.data.calculadora),
@@ -58,13 +56,12 @@ const marca = (v: unknown) => (v ? '●' : '·');
       </summary>
       <div class="rolagem">
         {s.linhas.length > 0 && <table>
-          <thead><tr><th>Guia</th><th>Texto</th><th>Aula</th><th>Roteiro</th><th>Vídeo</th><th>Calc.</th></tr></thead>
+          <thead><tr><th>Guia</th><th>Texto</th><th>Roteiro</th><th>Vídeo</th><th>Calc.</th></tr></thead>
           <tbody>
             {s.linhas.map((l) => (
               <tr class:list={{ vazio: !l.texto }}>
                 <td>{l.texto === 'publicado' ? <a href={url(`${l.id}/`)}>{l.titulo}</a> : l.titulo}</td>
                 <td>{l.texto ?? '—'}</td>
-                <td>{marca(l.aula)}</td>
                 <td>{l.roteiro ?? '—'}</td>
                 <td>{l.video ?? '—'}</td>
                 <td>{marca(l.calc)}</td>

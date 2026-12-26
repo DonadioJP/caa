@@ -33,7 +33,7 @@ if (comAdd) linhas(sh('git ls-files --others --exclude-standard')).forEach((f) =
 
 const guias = new Set();
 for (const f of arquivos) {
-  const m = f.match(/^src\/content\/guias\/(.+)\/(guia\.mdx|aula\.md|caderno\.md|achados\.csv)$/);
+  const m = f.match(/^src\/content\/guias\/(.+)\/(guia\.mdx|caderno\.md|achados\.csv)$/);
   if (m) guias.add(m[1]);
 }
 

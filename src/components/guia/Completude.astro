@@ -1,7 +1,8 @@
 ---
+/** O que o guia inclui: o texto, com o tempo de leitura, e o vídeo. */
 import type { Completude } from '../../lib/conteudo';
 const { c } = Astro.props as { c: Completude };
-const itens = [['Texto', c.texto], ['Aula', c.aula], ['Calculadora', c.calculadora], ['Vídeo', c.video]] as const;
+const itens = [[`Texto, ${c.leitura} min de leitura`, true], ['Vídeo', c.video]] as const;
 ---
 <ul class="completude" aria-label="O que este guia inclui">
   {itens.map(([nome, tem]) => (

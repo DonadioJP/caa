@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/gerar-resumos.mjs && node scripts/gerar-slides.mjs && pagefind --site dist",
+    "build": "astro build && node scripts/gerar-resumos.mjs && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
     "guias": "node scripts/lista-guias.mjs"

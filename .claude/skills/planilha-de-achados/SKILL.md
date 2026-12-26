@@ -5,7 +5,7 @@ description: Formato da planilha de achados de um guia do portal CAA (pesquisa/<
 
 # Planilha de achados
 
-A planilha liga cada fato do guia a um artigo e a uma página. É a base interna do Claude para escrever o guia: o JP não precisa marcá-la. Se um fato não está num achado marcado "sim", ele não entra no guia, no PDF nem nos slides.
+A planilha liga cada fato do guia a um artigo e a uma página. É a base interna do Claude para escrever o guia: o JP não precisa marcá-la. Se um fato não está num achado marcado "sim", ele não entra no guia, no PDF nem no vídeo.
 
 CSV em UTF-8 com BOM, separado por vírgula, com aspas nos campos que tiverem vírgula, aspas ou quebra de linha. Crie com `node scripts/achados.mjs novo <caminho>` e confira com `node scripts/achados.mjs conferir <caminho>`.
 

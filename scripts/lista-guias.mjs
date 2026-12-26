@@ -11,7 +11,7 @@ import { taxonomia } from '../src/data/taxonomia.ts';
 import { escreverCsv, lerCsv, lerTexto } from './csv.mjs';
 
 const ARQUIVO = 'guias.csv';
-const COLUNAS = ['Seção', 'Guia', 'Descrição', 'Situação', 'Aula', 'Vídeo', 'Endereço'];
+const COLUNAS = ['Seção', 'Guia', 'Descrição', 'Situação', 'Vídeo', 'Endereço'];
 
 /** Da situação mais adiantada para a menos adiantada. */
 function situacao(id) {
@@ -49,7 +49,7 @@ const percorrer = (nos, caminho, nomes) => {
       linhas.push({
         ...porEndereco.get(id),
         'Seção': secao.join(' > '), Guia: titulo, 'Descrição': porEndereco.get(id)?.['Descrição'] ?? '',
-        'Situação': situacao(id), Aula: existsSync(`src/content/guias/${id}/aula.md`) ? 'sim' : '', 'Vídeo': video(id), 'Endereço': id,
+        'Situação': situacao(id), 'Vídeo': video(id), 'Endereço': id,
       });
     }
     percorrer(no.filhos ?? [], aqui, secao);

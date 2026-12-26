@@ -62,7 +62,7 @@ grava('caa-simbolo-mono.svg', svg('0 0 100 100', simbolo({
 // Favicon: sem raízes (somem em 16–32 px)
 fs.writeFileSync(path.join(raiz, 'public/favicon.svg'), svg('0 0 100 100', simbolo({ raizes: false, id: 'f' })));
 
-// Paisagem larga: fundo das aulas, capas de vídeo, cabeçalhos de PDF
+// Paisagem larga: capas de vídeo, cabeçalhos de PDF
 // O céu desbota para o fundo da página no alto, para a faixa não ter borda dura
 const ceuDegrade = `<defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9F5"/><stop offset=".45" stop-color="#8EC3E6"/></linearGradient></defs>`;
 grava('paisagem.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">${ceuDegrade}${paisagem().replace('<rect width="1200" height="300" fill="#8EC3E6"/>', '<rect width="1200" height="300" fill="url(#ceu)"/>')}</svg>\n`);

@@ -2,7 +2,7 @@
 
 > Projeto aberto. Conteúdo sob **CC BY-SA 4.0**, código sob **GPL-3.0-or-later**, fontes sob **SIL OFL**. Detalhes em [licencas/](licencas/README.md); para participar, veja [documentos/contribuindo.md](documentos/contribuindo.md).
 
-Portal educativo sobre produção animal em bases agroecológicas. Cada guia tem quatro produtos: o guia (referência longa), o vídeo (cerca de 15 min), os slides (até 50) e o resumo em PDF (1 página). Veja [documentos/projeto.md](documentos/projeto.md).
+Portal educativo sobre produção animal em bases agroecológicas. Cada guia tem três produtos: o guia (referência longa), o vídeo (cerca de 15 min) e o resumo em PDF (1 página). Veja [documentos/projeto.md](documentos/projeto.md).
 Feito com [Astro](https://astro.build): o conteúdo é escrito em Markdown/MDX, e o site é gerado como páginas estáticas, leves e rápidas no celular.
 
 ## Rodar no computador
@@ -11,7 +11,7 @@ Feito com [Astro](https://astro.build): o conteúdo é escrito em Markdown/MDX, 
 npm install
 npx playwright install chromium   # uma vez: o navegador que gera os PDFs
 npm run dev        # site local em http://localhost:4321, mostra rascunhos
-npm run build      # gera o site final em dist/ + resumos em PDF + slides em PDF e PowerPoint + índice de busca
+npm run build      # gera o site final em dist/ + resumos em PDF + índice de busca
 npm run preview    # abre o site final (a busca só funciona aqui)
 npm run check      # confere erros de tipo e de esquema
 npm run guias      # atualiza guias.csv, a lista de guias
@@ -46,7 +46,7 @@ caa/
     ├── layouts/               ← Base (todas as páginas) e Guia (template do guia)
     ├── lib/                   ← funções auxiliares
     ├── pages/                 ← rotas do site
-    └── styles/                ← paleta e tema das aulas
+    └── styles/                ← paleta e temas Dia e Anoitecer
 ```
 
 ## Um guia = uma pasta
@@ -56,17 +56,16 @@ O caminho da pasta é o endereço do guia **e** define a seção. Não é precis
 ```
 src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
 ├── guia.mdx       → a página do guia                      (obrigatório)
-├── aula.md        → os slides (até 50)                    (opcional)
 ├── roteiro.md     → roteiro do vídeo, não é publicado     (opcional)
 ├── caderno.md     → Caderno de Campo, no fim da página    (opcional)
 ├── achados.csv    → planilha pública de achados, para baixar (opcional, gerada)
-└── imagens/       → figuras usadas no guia e na aula
+└── imagens/       → figuras usadas no guia e no vídeo
 ```
 
 Endereços gerados:
 
 - Guia: `/producao/bovinocultura-leite/bezerras/colostro/`
-- Slides: `/aulas/producao/bovinocultura-leite/bezerras/colostro/`
+- Resumo em PDF: `/resumos/producao/bovinocultura-leite/bezerras/colostro.pdf`
 
 ### guia.mdx
 
@@ -81,7 +80,7 @@ Campos principais do frontmatter (a lista completa está em `src/content.config.
 | `resumo` | Para o PDF de uma página: `mensagem`, `diagrama`, `legenda`, `corte` e `nota` (todos opcionais) |
 | `nivel` | `introdutorio`, `intermediario` ou `avancado` |
 | `tags` | Viram páginas `/tags/<tag>/` |
-| `video` | Status, formato e URL do PeerTube (independente da aula) |
+| `video` | Status, formato e URL do PeerTube |
 | `calculadora` | id de uma ferramenta em `ferramentas.yaml` |
 | `relacionados`, `builds` | Ligações com outros guias e Open Machines |
 | `rascunho: true` | Aparece só no `npm run dev` |
@@ -144,7 +143,7 @@ Se faltar o achado de uma referência citada, a tabela mostra "—" e o `npm run
 
 ### Resumo em PDF
 
-Todo guia publicado ganha um PDF A4 de uma página, gerado no `npm run build`, no tema claro: título, mensagem científica principal, pontos práticos (o "Em 1 minuto"), um diagrama opcional, o link do guia e um QR code para ele. O botão "Resumo em PDF" fica ao lado de "Ver slides".
+Todo guia publicado ganha um PDF A4 de uma página, gerado no `npm run build`, no tema claro: título, mensagem científica principal, pontos práticos (o "Em 1 minuto"), um diagrama opcional, o link do guia e um QR code para ele. O botão "Resumo em PDF" fica no cabeçalho do guia.
 
 ```yaml
 resumo:
@@ -152,6 +151,7 @@ resumo:
   diagrama: ./imagens/figura.svg                                  # opcional; SVG fica mais leve
   legenda: "O que a figura mostra."
 ```
+
 **O corte da paisagem.** Com `resumo.corte`, o PDF troca os pontos práticos e o diagrama por um desenho da propriedade em três camadas (céu, pasto e solo, com árvores, galpão, produtor e vacas no horizonte), com os itens do guia em cada camada:
 
 ```yaml
@@ -166,23 +166,11 @@ resumo:
   nota: "O que se sabe, numa frase."      # opcional; aparece sob o corte, em "O que se sabe"
 ```
 
-
 Como funciona: a página `/resumos/<guia>/` tem o tamanho exato de um A4; depois do `astro build`, `scripts/gerar-resumos.mjs` a abre no Chromium (Playwright) e salva `/resumos/<guia>.pdf`. O build **para com erro** se um resumo passar de uma página. O tamanho do arquivo não tem limite, e o texto tem no mínimo 9 pt. No `npm run dev` não há PDF: o botão abre a página do resumo, que mostra como o PDF vai ficar.
 
 ### caderno.md — Caderno de Campo
 
 Texto em primeira pessoa e em tom narrativo: uma história de campo, um bastidor, uma conversa com um produtor. Não precisa de frontmatter. Aparece sempre como o último bloco da página, depois das Referências, com o visual de caderno pautado.
-
-
-### aula.md — slides
-
-Até 50 slides, sempre no mesmo modelo, sem teste de conhecimento. O build para se passar de 50.
-
-Você escreve só o miolo. Separe os slides com uma linha `---` entre linhas em branco. O **primeiro** slide que você escreve é o "Por que é importante?". Notas do apresentador começam com `Note:`.
-
-A capa, "O que você vai ver" (opcional), os pontos-chave e o último slide de contato são gerados. No `npm run build`, `scripts/gerar-slides.mjs` salva cada apresentação em `/aulas/<guia>.pdf` e `/aulas/<guia>.pptx` (PowerPoint editável, com as notas do apresentador), e a página do guia ganha os links para baixar. No PowerPoint, as fontes Alegreya e Alegreya Sans só aparecem se estiverem instaladas no computador. O contato é o mesmo em todas as apresentações e fica em `src/data/contato.ts`.
-
-Na apresentação: **F** = tela cheia, **S** = notas do apresentador, **Esc** = visão geral.
 
 ### roteiro.md — vídeo
 
@@ -205,7 +193,7 @@ O conceito é **o corte da paisagem**: céu, pasto e solo. Cada camada tem uma f
 | Camada | Token | Função |
 |---|---|---|
 | Pasto (verde) | `--pasto` | a marca e a prática: botão, "Em 1 minuto", Protocolo |
-| Céu (azul) | `--ceu` | aprender: links, slides, vídeo, calculadora |
+| Céu (azul) | `--ceu` | aprender: links, vídeo, calculadora |
 | Terra (marrom) | `--terra` | o campo: Dica, Checklist, Caderno, selo de evidência |
 | Sol (âmbar) | `--sol` | só avisos |
 
@@ -244,19 +232,19 @@ Mouse: passar por cima mostra o resumo. Toque: o primeiro toque mostra o resumo,
 
 ## Completude dos guias
 
-Cada guia mostra o que já tem: **Texto · Slides · Calculadora · Vídeo**. Um guia pode ser publicado só com texto e referências e ganhar o resto depois.
+Cada guia mostra no cabeçalho o que já tem: **Texto, N min de leitura · Vídeo**. O tempo de leitura é calculado do texto do guia, a 200 palavras por minuto (`minutosDeLeitura` em `src/lib/conteudo.ts`). Um guia pode ser publicado só com texto e referências e ganhar o vídeo depois.
 
 O **painel de produção** em `/painel/` compara os guias planejados (em `taxonomia.ts`) com o que já existe. Para que um guia planejado seja reconhecido, o nome da pasta deve ser igual ao slug planejado.
 
 ## Novo guia, passo a passo
 
-Com o Claude Code: artigos no Zotero, `/esquema <guia>` (o Claude propõe, o JP ajusta), `/montar <guia>`, leitura e aprovação do JP, `/publicar <guia>`, `/slides <guia>` e `/roteiro <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
+Com o Claude Code: artigos no Zotero, `/esquema <guia>` (o Claude propõe, o JP ajusta), `/montar <guia>`, leitura e aprovação do JP, `/publicar <guia>` e `/roteiro <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
 
 1. Crie a pasta na seção certa, com o nome do slug planejado.
 2. Copie `guia.mdx` de um guia existente e preencha.
 3. Adicione as referências no Zotero (vão para `biblioteca.bib` sozinhas).
 4. Rode `npm run dev` e confira.
-5. Quando der: `aula.md` (slides), `roteiro.md` e o vídeo.
+5. Quando der: `roteiro.md` e o vídeo.
 
 ## Programas e Zotero
 
@@ -271,11 +259,10 @@ Todos de código aberto; confira a licença antes de instalar outro.
 
 ### O que é agroecologia? (publicar tudo junto)
 
-- [ ] JP revisa e edita o guia, os slides e o roteiro; mudanças maiores vão para o Claude, feitas sobre a versão editada
-- [ ] Fonte e licença das 12 fotos dos slides; trocar a de gado sob árvores (parece de banco de imagens) e decidir sobre a ilustração do sistema tradicional (parece feita por IA)
+- [ ] JP revisa e edita o guia e o roteiro; mudanças maiores vão para o Claude, feitas sobre a versão editada
+- [ ] Fonte e licença das 12 fotos do vídeo (em `imagens/`); trocar a de gado sob árvores (parece de banco de imagens) e decidir sobre a ilustração do sistema tradicional (parece feita por IA)
 - [ ] No guia, conferir a frase sobre Holandesa e Jersey: está atribuída a Dumont et al. (2013), mas vem de Sijpestijn et al. (2022)
 - [ ] Zotero: ano de Matheus et al. (está 2027) e título de Herrero et al. (2010), pelo DOI
-- [ ] Decidir se quatro temas que estão só nas notas dos slides ganham slide: Madsen, a disputa na FAO, permacultura e escala
 - [ ] Imagens do vídeo: esquemas dos 10 elementos e dos cinco princípios (Claude); capas de Wezel et al. (2009), Loconto e Fouilleux (2019) e Dumont et al. (2013) (JP)
 - [ ] Gravar a narração no Audacity (WAV, mono, 48 kHz) em `videos/brutos/o-que-e-agroecologia.wav`
 - [ ] `/editar-video o-que-e-agroecologia`; o JP ajusta o projeto no FilmCraft e exporta
@@ -303,7 +290,6 @@ Todos de código aberto; confira a licença antes de instalar outro.
 ### Feito
 
 - [x] Primeiro guia pelo processo novo: O que é agroecologia?, referência longa com 215 achados, publicado no repositório
-- [x] Slides com esquemas, gráficos e fotos; para baixar em PDF e PowerPoint
 - [x] Vídeos com narração em áudio, montados no FilmCraft (servidor MCP, sem janela); Audacity com FFmpeg
 - [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)
 - [x] Caderno de Campo no fim da página do guia (`caderno.md`)

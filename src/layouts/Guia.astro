@@ -2,7 +2,8 @@
 /**
  * TEMPLATE DO GUIA
  * Ordem na página:
- *   migalhas → título, descrição, selos, tags → [Ver slides] → Em 1 minuto
+ *   migalhas → título, descrição, selos, o que o guia inclui (com o tempo de
+ *   leitura), tags → [Resumo em PDF] → Em 1 minuto
  *   → vídeo (se publicado) → texto do guia (Ciência, Práticas, Exemplo real)
  *   → calculadora → referências → datas
  *   → Caderno de Campo (caderno.md, se existir: sempre o último bloco)
@@ -17,25 +18,21 @@ import Calculadora from '../components/guia/Calculadora.astro';
 import Caderno from '../components/guia/Caderno.astro';
 import Referencias from '../components/guia/Referencias.astro';
 import { componentesDoGuia } from '../components/guia';
-import { secaoDoGuia, completudeDoGuia, rotulos, urlDaAula, urlDosAchados, achadosDoGuia, slugTag, type Guia, url } from '../lib/conteudo';
+import { secaoDoGuia, completudeDoGuia, rotulos, urlDosAchados, achadosDoGuia, slugTag, type Guia, url } from '../lib/conteudo';
 
 const { guia } = Astro.props as { guia: Guia };
 const d = guia.data;
 const { Content, remarkPluginFrontmatter } = await render(guia);
-const aula = await getEntry('aulas', guia.id);
 const caderno = await getEntry('cadernosDosGuias', guia.id);
 const Notas = caderno ? (await render(caderno)).Content : undefined;
 const calc = d.calculadora ? await getEntry(d.calculadora) : undefined;
-const c = await completudeDoGuia(guia);
+const c = completudeDoGuia(guia);
 const secao = secaoDoGuia(guia.id);
 const migalhas = secao ? [...secao.ancestrais, { nome: secao.nome, caminho: secao.caminho }] : [];
 // O PDF é gerado depois do build (scripts/gerar-resumos.mjs), que falha se algum
 // resumo não sair; então, no site publicado, o PDF sempre existe. No `npm run dev`
 // não há PDF: o botão abre a página que vira o PDF.
 const urlDoResumo = import.meta.env.DEV ? url(`resumos/${guia.id}/`) : url(`resumos/${guia.id}.pdf`);
-// Os slides para baixar também saem depois do build (scripts/gerar-slides.mjs):
-// só aparecem no site final (npm run build e npm run preview).
-const baixarSlides = aula && !import.meta.env.DEV;
 const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
 ---
 <Base titulo={d.titulo} descricao={d.descricao}>
@@ -53,16 +50,8 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
     <Completude c={c} />
     <ul class="tags">{d.tags.map((t) => <li><a href={url(`tags/${slugTag(t)}/`)}>#{t}</a></li>)}</ul>
     <div class="acoes">
-      {aula && <a class="botao" href={urlDaAula(guia.id)}>▶ Ver slides</a>}
-      {aula?.data.duracaoMin && <span class="duracao">{aula.data.duracaoMin} min</span>}
       <a class="botao secundario" href={urlDoResumo}>Resumo em PDF</a>
     </div>
-    {baixarSlides && (
-      <p class="baixar">Baixar os slides, livres para usar e adaptar:
-        <a href={url(`aulas/${guia.id}.pdf`)} download>PDF</a> ·
-        <a href={url(`aulas/${guia.id}.pptx`)} download>PowerPoint</a>
-      </p>
-    )}
   </header>
 
   <EmUmMinuto itens={d.emUmMinuto} />
@@ -100,7 +89,5 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
   .nivel::before { content: '◆ '; color: var(--ilu-colina); }
   header { padding-bottom: .25rem; }
   .acoes { margin: 1rem 0; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
-  .duracao { color: var(--tinta-suave); font-size: .9rem; }
   .datas { color: var(--tinta-suave); font-size: .85rem; margin-top: 2rem; }
-  .baixar { font-size: .9em; color: var(--tinta-suave); margin: .6rem 0 0; }
 </style>

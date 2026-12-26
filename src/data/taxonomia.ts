@@ -9,7 +9,7 @@
  * O slug planejado deve ser igual ao nome da pasta do guia quando ele for criado.
  *
  * `materiais` lista o que acompanha a seção sem ser um guia: ferramentas
- * interativas (Shiny), Open Machines, apresentações avulsas (Reveal.js) e
+ * interativas (Shiny), Open Machines, apresentações avulsas e
  * histórias de dados (Quarto). Aparecem no painel e, quando prontos, na
  * página da seção.
  */

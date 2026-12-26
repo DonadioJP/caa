@@ -7,15 +7,14 @@
  *
  *   src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
  *     ├── guia.mdx      → página do guia          (obrigatório)
- *     ├── aula.md       → slides da aula          (opcional)
  *     ├── roteiro.md    → roteiro do vídeo        (opcional, não publicado)
  *     ├── caderno.md    → Caderno de Campo, no fim da página (opcional)
  *     ├── achados.csv   → planilha pública de achados (opcional, gerada por scripts/achados.mjs)
- *     └── imagens/      → figuras do guia e da aula
+ *     └── imagens/      → figuras do guia e do vídeo
  *
- * As coleções guias, aulas, roteiros e cadernosDosGuias compartilham o mesmo id
- * (o caminho da pasta), então a página do guia encontra a aula, o roteiro
- * e o caderno automaticamente.
+ * As coleções guias, roteiros e cadernosDosGuias compartilham o mesmo id
+ * (o caminho da pasta), então a página do guia encontra o roteiro e o
+ * caderno automaticamente.
  */
 import { defineCollection, reference } from 'astro:content';
 import { glob, file } from 'astro/loaders';
@@ -23,7 +22,7 @@ import { z } from 'astro/zod';
 
 // id = caminho da pasta, sem o nome do arquivo
 const idDaPasta = ({ entry }: { entry: string }) =>
-  entry.replace(/\/(guia|aula|roteiro|caderno|build)\.mdx?$/, '');
+  entry.replace(/\/(guia|roteiro|caderno|build)\.mdx?$/, '');
 
 const BASE_GUIAS = './src/content/guias';
 
@@ -65,6 +64,7 @@ const guias = defineCollection({
      *   resumo:
      *     mensagem: "A mensagem científica principal, em 1 a 3 frases."  (sem ela, usa a descricao)
      *     diagrama: ./imagens/figura.svg   (figura central; SVG fica mais leve)
+     *     legenda: "O que a figura mostra."
      *     corte:                     (o corte da paisagem: troca os pontos práticos e o diagrama)
      *       menos: { rotulo: "Menos insumos externos", texto: "concentrado · adubo" }   (opcional)
      *       mais: { rotulo: "Mais funções da propriedade", texto: "pasto · leguminosas" } (opcional)
@@ -73,12 +73,12 @@ const guias = defineCollection({
      *       solo: { titulo: "ciclos", itens: ["..."] }
      *       legenda: "Uma frase sob o desenho."   (opcional)
      *     nota: "O que se sabe, numa frase."      (opcional; aparece sob o corte)
-     *     legenda: "O que a figura mostra."
      */
     resumo: z
       .object({
         mensagem: z.string().max(400).optional(),
         diagrama: image().optional(),
+        legenda: z.string().optional(),
         corte: z
           .object({
             menos: z.object({ rotulo: z.string(), texto: z.string() }).optional(),
@@ -90,12 +90,11 @@ const guias = defineCollection({
           })
           .optional(),
         nota: z.string().max(240).optional(),
-        legenda: z.string().optional(),
       })
       .default({}),
 
     /**
-     * Vídeo — independente dos slides.
+     * Vídeo.
      * Pode ser uma explicação falada, gravação no campo, demonstração ou entrevista.
      * O roteiro fica em roteiro.md, na mesma pasta.
      */
@@ -121,27 +120,6 @@ const guias = defineCollection({
     revisado: z.coerce.date().optional(),
     /** Rascunhos aparecem no `npm run dev`, mas não no site publicado. */
     rascunho: z.boolean().default(false),
-  }),
-});
-
-/* ------------------------------------------------------------------ */
-/* AULAS (slides Reveal.js)                                            */
-/* ------------------------------------------------------------------ */
-/*
- * Você escreve só o miolo da aula em Markdown (slides separados por ---).
- * Estes slides são gerados automaticamente a partir dos dados:
- *   1. Capa                        ← do guia
- *   3. O que você vai ver          ← `destaques` (opcional)
- *   5. Pontos-chave                ← `pontosChave` ou, se vazio, `emUmMinuto` do guia
- *   6. Contato                     ← fixo, de src/data/contato.ts
- * Até 50 slides no total: o build para se passar.
- */
-const aulas = defineCollection({
-  loader: glob({ pattern: '**/aula.md', base: BASE_GUIAS, generateId: idDaPasta }),
-  schema: z.object({
-    destaques: z.array(z.string()).max(6).optional(),
-    pontosChave: z.array(z.string()).optional(),
-    duracaoMin: z.number().optional(),
   }),
 });
 
@@ -220,4 +198,4 @@ const ferramentas = defineCollection({
   }),
 });
 
-export const collections = { guias, aulas, roteiros, cadernosDosGuias, caderno, builds, ferramentas };
+export const collections = { guias, roteiros, cadernosDosGuias, caderno, builds, ferramentas };

@@ -1,7 +1,7 @@
 /**
  * A paisagem larga (céu, sol, duas vacas, pasto, solo com raízes).
- * Usada na abertura do site (Paisagem.astro), no fundo das aulas
- * (public/marca/paisagem.svg) e em miniaturas de vídeo.
+ * Usada na abertura do site (Paisagem.astro), em public/marca/paisagem.svg
+ * e em miniaturas de vídeo.
  */
 import { CORES } from './simbolo.mjs';
 

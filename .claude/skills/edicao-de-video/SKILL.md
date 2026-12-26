@@ -49,7 +49,7 @@ A transcrição com marcas de tempo é o mapa do áudio: é com ela que você en
 O vídeo não tem rosto: **sempre há algo na tela, e a imagem muda a cada 20 a 30 s**.
 
 - Siga o **Na tela** de cada bloco do roteiro. Encontre na transcrição a frase em que o JP fala do assunto e ponha a imagem ali, por no mínimo 5 s.
-- Use só imagens aprovadas: as de `imagens/` da pasta do guia (figuras e fotos dos slides) e as listadas em `imagensNecessarias` que o JP já entregou. Foto com "fonte e licença a confirmar" pode entrar no rascunho, mas avise o JP: não vai para o vídeo publicado assim.
+- Use só imagens aprovadas: as de `imagens/` da pasta do guia (figuras e fotos) e as listadas em `imagensNecessarias` que o JP já entregou. Foto com "fonte e licença a confirmar" pode entrar no rascunho, mas avise o JP: não vai para o vídeo publicado assim.
 - Entre uma imagem e outra, ou quando o roteiro não indica nada: a cartela do bloco (o título do bloco sobre fundo claro do portal) ou uma frase-chave da fala em texto grande. Nunca tela preta.
 - Fotos podem ter um zoom lento (de 100% a 110% ao longo do tempo na tela); esquemas e gráficos ficam parados, para dar tempo de ler.
 - Escreva `videos/trabalho/<slug>/figuras.md`: início, fim, imagem (caminho), frase em que entra e tipo (foto, esquema, capa, cartela). Marque com "FALTA" o que o roteiro pede e ainda não existe.
@@ -61,7 +61,7 @@ Feito na conversa principal, pelo servidor MCP `filmcraft` (registrado neste pro
 Como trabalhar com o servidor:
 - `command_list` mostra os comandos e parâmetros da versão instalada; `command_run` executa um (`{"id": "...", "params": {...}}`).
 - Os ids dos itens vêm do resultado de cada comando: `media_import` devolve `items`, `file.newSequence` devolve `sequence`, `timeline.place` devolve `clips`. Guarde-os; não adivinhe.
-- O FilmCraft **não importa SVG**: converta os esquemas e gráficos para PNG com 1920 px de largura (Playwright, como em `scripts/gerar-slides.mjs`) em `videos/trabalho/<slug>/imagens/`.
+- O FilmCraft **não importa SVG**: converta os esquemas e gráficos para PNG com 1920 px de largura (Playwright, como em `scripts/gerar-resumos.mjs`) em `videos/trabalho/<slug>/imagens/`.
 - Fotos entram no tamanho original: ajuste a escala do clipe para preencher o quadro 1920×1080.
 - Confira com `render_frame` (devolve um PNG do quadro) e salve com `file.saveAs`.
 - Sem o servidor MCP na conversa (sessão aberta antes do registro), o mesmo protocolo funciona por `filmcraft-cli.exe mcp` em stdio, com um script Python.

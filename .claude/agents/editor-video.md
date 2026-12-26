@@ -18,7 +18,7 @@ Você recebe o slug e o caminho completo do guia. Entradas: a narração em `vid
 - Nunca altere o arquivo bruto.
 - Nunca mude o que o JP disse: só remova silêncios, repetições e falsos começos.
 - Em caso de dúvida sobre um corte, mantenha o trecho e anote.
-- Use só imagens aprovadas do guia, da aula ou entregues pelo JP; marque com "FALTA" o que o roteiro pede e não existe.
+- Use só imagens aprovadas do guia ou entregues pelo JP; marque com "FALTA" o que o roteiro pede e não existe.
 - Sempre algo na tela: a imagem muda a cada 20 a 30 s.
 
 Devolva: duração antes e depois, cortes duvidosos, o caminho de `narracao.wav`, `legendas.pt-BR.srt` e `figuras.md`, e a lista de imagens que faltam.

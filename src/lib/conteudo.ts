@@ -1,4 +1,4 @@
-import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { taxonomia, type No } from '../data/taxonomia';
 
 export type Guia = CollectionEntry<'guias'>;
@@ -43,24 +43,36 @@ export function secaoDoGuia(id: string) {
 /* ---------- Completude ---------- */
 
 export interface Completude {
-  texto: boolean;
-  aula: boolean;
+  /** Minutos de leitura do texto do guia */
+  leitura: number;
   video: boolean;
-  calculadora: boolean;
-  /** 1 = texto + referências · 2 = + aula ou calculadora · 3 = + vídeo publicado */
-  nivel: 1 | 2 | 3;
 }
 
-export async function completudeDoGuia(guia: Guia): Promise<Completude> {
-  const aula = Boolean(await getEntry('aulas', guia.id));
-  const video = guia.data.video?.status === 'publicado';
-  let calculadora = false;
-  if (guia.data.calculadora) {
-    const f = await getEntry(guia.data.calculadora);
-    calculadora = f?.data.status === 'pronta';
-  }
-  const nivel = video ? 3 : aula || calculadora ? 2 : 1;
-  return { texto: true, aula, video, calculadora, nivel };
+/** Palavras por minuto: leitura atenta de texto técnico, no celular. */
+const PALAVRAS_POR_MINUTO = 200;
+
+/**
+ * Minutos de leitura do texto do guia (o corpo do guia.mdx), arredondados
+ * para cima. Não conta as marcas de achado, as citações [@chave], as
+ * imagens, os endereços dos links nem as tags dos componentes.
+ */
+export function minutosDeLeitura(corpo: string): number {
+  const texto = corpo
+    .replace(/\{\/\*[\s\S]*?\*\/\}/g, ' ') // {/* A07 */}
+    .replace(/^(import|export)\s.*$/gm, ' ')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ') // imagens
+    .replace(/\[(?:[^\]]*@[^\]]*)\]/g, ' ') // citações
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1') // links: fica o texto
+    .replace(/<[^>]*>/g, ' '); // tags de componentes e HTML
+  const palavras = texto.match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+  return Math.max(1, Math.ceil(palavras / PALAVRAS_POR_MINUTO));
+}
+
+export function completudeDoGuia(guia: Guia): Completude {
+  return {
+    leitura: minutosDeLeitura(guia.body ?? ''),
+    video: guia.data.video?.status === 'publicado',
+  };
 }
 
 export const rotulos = {
@@ -82,7 +94,6 @@ export const url = (caminho: string) =>
   import.meta.env.BASE_URL.replace(/\/$/, '') + '/' + caminho.replace(/^\//, '');
 
 export const urlDoGuia = (id: string) => url(`${id}/`);
-export const urlDaAula = (id: string) => url(`aulas/${id}/`);
 
 /** Planilha pública de achados do guia (achados.csv, na pasta do guia), se existir. */
 const planilhas = import.meta.glob<string>('../content/guias/**/achados.csv', { query: '?raw', import: 'default', eager: true });

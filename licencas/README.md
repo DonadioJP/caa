@@ -4,7 +4,7 @@ Criação Animal Agroecológica é um projeto aberto. Tudo aqui pode ser usado, 
 
 | O quê | Onde | Licença |
 |---|---|---|
-| **Conteúdo**: textos dos guias, aulas, roteiros, Caderno de Campo, figuras, marca (símbolo, assinaturas, paisagem, mapa) | `src/content/`, `public/marca/`, `marca/` (desenhos) | [CC BY-SA 4.0](CC-BY-SA-4.0.txt) |
+| **Conteúdo**: textos dos guias, roteiros, Caderno de Campo, figuras, marca (símbolo, assinaturas, paisagem, mapa) | `src/content/`, `public/marca/`, `marca/` (desenhos) | [CC BY-SA 4.0](CC-BY-SA-4.0.txt) |
 | **Código**: site, componentes, scripts, ferramentas Shiny | todo o resto | [GPL-3.0-or-later](GPL-3.0-or-later.txt) |
 | **Fontes** Alegreya e Alegreya Sans (Huerta Tipográfica) | `node_modules/@fontsource*`, servidas pelo site | [SIL OFL 1.1](OFL-1.1-Alegreya.txt) |
 | **Estilo de citação** APA e termos em pt-BR (Citation Style Language) | `bibliografia/*.csl`, `*.xml` | CC BY-SA 3.0 (indicado em cada arquivo) |
@@ -37,7 +37,6 @@ Todo o fluxo, da escrita à publicação, usa software livre:
 | Etapa | Ferramenta | Licença |
 |---|---|---|
 | Site | Astro, MDX, Pagefind (busca) | MIT |
-| Aulas | Reveal.js | MIT |
 | Resumos em PDF | Playwright + Chromium; qrcode-generator (QR code) | Apache-2.0 + BSD-3-Clause; MIT |
 | Citações | Zotero + Better BibTeX; citeproc-js | AGPL-3.0; MIT; CPAL/AGPL |
 | Calculadoras | R, Shiny, Shinylive (roda no navegador, sem servidor) | GPL; GPL-3; MIT |

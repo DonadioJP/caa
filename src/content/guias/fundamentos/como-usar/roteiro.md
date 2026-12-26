@@ -4,7 +4,7 @@ duracaoAlvo: "12 min"
 status: rascunho
 imagensNecessarias:
   - "Já existem em fundamentos/o-que-e-agroecologia/imagens/: as fotos foto-*.jpg e o esquema animal-integrado.svg"
-  - "Capturas de tela a fazer (Claude, no npm run dev): mapa da propriedade da página inicial; página de um guia (Em 1 minuto, selo de evidência, referências); slides; resumo em PDF; planilha de achados; o portal na largura de celular"
+  - "Capturas de tela a fazer (Claude, no npm run dev): mapa da propriedade da página inicial; página de um guia (Em 1 minuto, selo de evidência, referências); resumo em PDF; planilha de achados; o portal na largura de celular"
   - "A fazer (Claude): esquema 'as escolhas de toda pesquisa' (que pergunta, quem paga, o que medir, para quem serve)"
   - "A fazer (Claude): esquema do ciclo de nutrientes rompido entre campo e cidade (fratura metabólica)"
   - "A fazer (Claude): esquema do que o Brasil exporta e do que importa, sem números"
@@ -126,11 +126,10 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 
 ## 7. Como funciona o portal e o canal (1 min)
 
-**Ideia:** cada tema vem em quatro formatos, para cada pessoa usar do jeito que precisar.
+**Ideia:** cada tema vem em três formatos, para cada pessoa usar do jeito que precisar.
 
 - o guia: um texto longo de referência, com as fontes de cada afirmação
 - o vídeo: cerca de 15 minutos sobre o tema, como os próximos deste canal
-- os slides: para dar aula, em PDF e em PowerPoint editável, livres para usar
 - o resumo de uma página: para imprimir e levar para a reunião ou para o curral
 - o selo de evidência e a planilha de achados: qualquer pessoa pode conferir de onde veio cada informação
 - o Caderno de Campo: o que eu vivo na prática, contado em primeira pessoa
@@ -140,7 +139,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 
 **Na tela:**
 1. captura: página do guia O que é agroecologia? (Em 1 minuto e selo)
-2. captura: slides e resumo em PDF
+2. captura: resumo em PDF
 3. captura: tabela de referências e planilha de achados
 4. captura: o portal na largura de celular
 

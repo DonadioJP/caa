@@ -4,16 +4,15 @@ Como o portal funciona e como cada guia é produzido. Decidido pelo JP em dezemb
 
 ## O que é
 
-Portal aberto, em português do Brasil, sobre criação animal em bases agroecológicas. Começa pela bovinocultura de leite a pasto. Cada tema vira um **guia**, com quatro produtos, do mais longo ao mais curto:
+Portal aberto, em português do Brasil, sobre criação animal em bases agroecológicas. Começa pela bovinocultura de leite a pasto. Cada tema vira um **guia**, com três produtos, do mais longo ao mais curto:
 
 | Produto | Para quê | Tamanho | Quem faz |
 |---|---|---|---|
 | **Guia** (página do site) | Referência completa e detalhada sobre o tema | Longo, sem limite de palavras; cerca de 40 referências | Claude monta, JP edita e aprova |
 | **Vídeo** | Explicação do tema, sem mencionar o guia, com a narração do JP sobre figuras | Cerca de 15 minutos | Claude faz o roteiro em tópicos; JP grava |
-| **Slides** | As seções do guia, de forma leve, para estudar ou apresentar | Até 50 slides | Claude monta, JP revisa |
 | **Resumo em PDF** | Uma página com o essencial de tudo | 1 página A4 | Gerado no build |
 
-O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
+O guia é a fonte. Vídeo e PDF só usam o que está no guia aprovado. Os slides saíram do projeto em dezembro de 2026.
 
 ## As etapas de um guia
 
@@ -23,9 +22,8 @@ O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
 4. **Guia (Claude).** `/montar`: lê os artigos, anota os achados com página e citação (planilha interna) e escreve o guia seguindo o esquema aprovado; script, build e uma leitura do conferente.
 5. **Leitura e edição (JP).** Lê, edita ou pede mudanças, até aprovar. Então escreve "Aprovado pelo JP" em `aprovacao.md`.
 6. **Publicação.** `/publicar`: tira o rascunho, gera o PDF e a planilha pública. O push só com o JP.
-7. **Slides (Claude).** `/slides`: até 50 slides a partir do guia aprovado, sempre no mesmo modelo, em PDF e PowerPoint.
-8. **Roteiro do vídeo (Claude).** `/roteiro`: tópicos de cada bloco, não texto para ler.
-9. **Gravação e edição (JP e Claude).** O JP grava; `/editar-video` corta, põe legendas e insere as figuras.
+7. **Roteiro do vídeo (Claude).** `/roteiro`: tópicos de cada bloco, não texto para ler.
+8. **Gravação e edição (JP e Claude).** O JP grava; `/editar-video` corta, põe legendas e insere as figuras.
 
 ## O guia: referência longa
 
@@ -34,14 +32,8 @@ O guia é a fonte. Vídeo, slides e PDF só usam o que está no guia aprovado.
 - Cerca de 40 referências. O guia não precisa dizer tudo o que cada artigo diz: várias fontes sustentam a mesma afirmação.
 - Toda afirmação tem achado marcado "sim" e citação. Nada de conhecimento próprio do Claude.
 - Selo de evidência e Em 1 minuto continuam obrigatórios.
-
-## Os slides
-
-- Até 50 slides, tema claro, sempre o mesmo modelo visual. O build para se passar de 50.
-- Seguem as seções do guia, com pouco texto por slide, figuras e esquemas. Só informação: sem teste de conhecimento.
-- Capa com o título do guia. Último slide sempre igual: o portal, o site, o Bluesky e a licença (`src/data/contato.ts`).
-- Sem marca d'água nem assinatura pessoal nos slides. Livres para usar, com atribuição (CC BY-SA 4.0).
-- Abrem no site e podem ser baixados em PDF e em PowerPoint editável, gerados no build (`scripts/gerar-slides.mjs`).
+- Cerca de três esquemas por guia, feitos pelo Claude; o tipo de cada um é escolhido para o guia.
+- No cabeçalho, o tempo de leitura do texto (200 palavras por minuto).
 
 ## O vídeo
 
@@ -59,7 +51,7 @@ Uma página A4: título, mensagem principal, Em 1 minuto, um diagrama opcional, 
 
 | Pasta | O quê | Público |
 |---|---|---|
-| `src/content/guias/<caminho>/` | `guia.mdx`, `aula.md` (slides), `roteiro.md` (vídeo), `caderno.md`, `imagens/` | sim (exceto o roteiro) |
+| `src/content/guias/<caminho>/` | `guia.mdx`, `roteiro.md` (vídeo), `caderno.md`, `imagens/` | sim (exceto o roteiro) |
 | `pesquisa/<caminho>/` | esquema, achados, PDFs, textos, aprovação | não |
 | `bibliografia/` | `biblioteca.bib` exportado do Zotero, estilo APA | sim |
 | `videos/` | gravações e edição | não |

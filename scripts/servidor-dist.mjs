@@ -1,7 +1,7 @@
 /**
  * Servidor local simples do dist/, para o Playwright abrir as páginas do site
  * final com os mesmos caminhos do site publicado (CAA_BASE).
- * Usado por gerar-resumos.mjs e gerar-slides.mjs.
+ * Usado por gerar-resumos.mjs.
  */
 import { createServer } from 'node:http';
 import { readFile, readdir } from 'node:fs/promises';
