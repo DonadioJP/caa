@@ -1,6 +1,6 @@
 ---
 name: escrita-caa
-description: Voz, estilo e regras de escrita do portal Criação Animal Agroecológica. Use ao escrever ou editar qualquer texto que vai para o site, o resumo em PDF, os slides ou o roteiro de vídeo.
+description: Voz, estilo e regras de escrita do portal Criação Animal Agroecológica. Use ao escrever ou editar qualquer texto que vai para o site, o resumo em PDF ou o roteiro de vídeo.
 ---
 
 # Escrita do portal CAA
@@ -42,7 +42,9 @@ Produtores rurais, estudantes, extensionistas e pesquisadores no Brasil. O leito
 - **Mesma fonte, uma citação por parágrafo**, no fim do trecho que ela sustenta. Nunca repetir a mesma citação em frases seguidas. Várias fontes no mesmo parágrafo: cite onde a fonte muda, ou todas juntas no fim.
 - **Não cite em toda frase.** Contexto geral, ligações entre ideias e conclusões do próprio texto ficam sem citação. A citação vai onde o leitor precisa conferir um dado, um número ou uma posição específica.
 - As marcas `{/* A07 */}` continuam em toda frase factual: são invisíveis no site e servem só à conferência.
-- **Citação de segunda mão é bem-vinda.** Se um artigo do guia cita outro autor com uma frase útil, cite o autor original (Gliessman, 2006), não só o artigo que o citou. A referência original vem copiada da lista de referências do artigo (nunca inventada) e entra no `.bib`; o "Achado principal" dela é a ideia como o artigo a apresenta. Na planilha, o achado fica com a chave do artigo lido e a coluna `cita_original` com a chave do autor original.
+- **Citação de segunda mão é bem-vinda.** Se um artigo do guia cita outro autor com uma frase útil, cite o autor original diretamente (Gliessman, 2006), e não o artigo que o citou. A referência original vem copiada da lista de referências do artigo (nunca inventada) e entra no `.bib`; o "Achado principal" dela é a ideia como o artigo a apresenta. Na planilha, o achado fica com a chave do artigo lido e a coluna `cita_original` com a chave do autor original.
+- **Nunca escreva "citado por"**, nem no texto nem no "Achado principal" do frontmatter. A obra original é citada como se tivesse sido lida; o JP busca o PDF depois ou confere a referência no Zotero.
+- **"A literatura", e não "as fontes"**, quando o texto fala do conjunto de artigos: "A literatura recomenda ...", "A conclusão mais forte da literatura ...".
 
 ## Ficar no tema do guia
 
@@ -65,6 +67,7 @@ Produtores rurais, estudantes, extensionistas e pesquisadores no Brasil. O leito
 - Clichês ("nos dias de hoje", "cada vez mais", "é de suma importância").
 - Linguagem de venda ou recomendação de marcas comerciais.
 - Generalizações sobre produtores ("o produtor não sabe...").
+- Os sinais de texto gerado por IA (importância inflada, "serve como" no lugar de "é", gerúndio de análise no fim da frase, trios automáticos, travessões, ressalvas de fórmula): ver a skill sem-sinais-de-ia, que tem também um verificador.
 
 ## Acessibilidade
 
