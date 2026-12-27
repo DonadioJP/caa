@@ -1,0 +1,11 @@
+id,dado,valor,unidade,fonte,onde,link
+leite_proteina_n,Proteína do leite que corresponde a 1 de nitrogênio,6.38,divisor,Palhares et al. (2024),p. 3,https://doi.org/10.1016/j.scitotenv.2024.172835
+leite_p,Fósforo do leite,0.82,g por kg,"TACO, 4ª edição (2011); mesmo valor em Palhares et al. (2024)","leite de vaca integral, alimento 458",https://nepa.unicamp.br/wp-content/uploads/sites/27/2023/10/taco_4_edicao_ampliada_e_revisada.pdf
+leite_k,Potássio do leite,1.33,g por kg,"TACO, 4ª edição (2011)","leite de vaca integral, alimento 458",https://nepa.unicamp.br/wp-content/uploads/sites/27/2023/10/taco_4_edicao_ampliada_e_revisada.pdf
+animal_n,Nitrogênio do animal vivo,28,g por kg de peso vivo,Gourley et al. (2012),método,https://doi.org/10.1071/AN11337
+animal_p,Fósforo do animal vivo,7.2,g por kg de peso vivo,Gourley et al. (2012),método,https://doi.org/10.1071/AN11337
+animal_k,Potássio do animal vivo,2,g por kg de peso vivo,Gourley et al. (2012),método,https://doi.org/10.1071/AN11337
+racao_n,Nitrogênio na proteína bruta dos alimentos,0.16,fração,Virtanen e Nousiainen (2005),método,https://journal.fi/afs/article/download/5806/5004/13986
+p2o5_p,Fósforo no P2O5 do rótulo do adubo,0.4364,fração,massa atômica,cálculo,
+k2o_k,Potássio no K2O do rótulo do adubo,0.8301,fração,massa atômica,cálculo,
+ua,Unidade animal (UA),450,kg de peso vivo,Tavares et al. (2024),p. 4,https://doi.org/10.1016/j.agee.2024.109170

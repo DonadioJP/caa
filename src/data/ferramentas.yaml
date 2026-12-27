@@ -11,6 +11,13 @@
   tipo: js
   status: em-desenvolvimento
 
+- id: mapa-nutrientes
+  nome: Mapa de Nutrientes
+  descricao: Informe o que entra e o que sai da propriedade num ano e veja o balanço de nitrogênio, fósforo e potássio, os lugares onde o esterco se junta e a comparação entre lotação contínua e piquetes rotacionados. Para leite e corte a pasto.
+  tipo: shinylive
+  src: /ferramentas/mapa-nutrientes/index.html
+  status: pronta
+
 - id: explorador-pastagens
   nome: Explorador de Pastagens
   descricao: Compare espécies forrageiras por clima, solo e uso.

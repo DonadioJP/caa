@@ -9,7 +9,11 @@ const { nome, descricao, tipo, src, status } = ferramenta.data;
   <h2>{nome}</h2>
   <p>{descricao}</p>
   {status !== 'pronta' && <p class="breve">Em desenvolvimento</p>}
-  {status === 'pronta' && tipo === 'shinylive' && <iframe src={src && url(src)} title={nome} loading="lazy"></iframe>}
+  {/* shinylive: o download é grande, por isso o app só abre quando a pessoa pede, numa página inteira */}
+  {status === 'pronta' && tipo === 'shinylive' && src && (
+    <a class="botao" href={url(src)} target="_blank" rel="noopener">Abrir a ferramenta</a>
+    <p class="peso">Abre em outra aba e roda no seu aparelho: os dados não são enviados a ninguém. A primeira abertura baixa cerca de 60 MB e pode demorar. Prefira o wi-fi.</p>
+  )}
   {status === 'pronta' && tipo === 'externo' && <a class="botao" href={src}>Abrir calculadora</a>}
   {/* tipo js: importe o componente da calculadora aqui quando existir */}
 </section>
@@ -18,5 +22,5 @@ const { nome, descricao, tipo, src, status } = ferramenta.data;
   .rotulo { color: var(--ceu); }
   h2 { margin: .25rem 0 .25rem; font-size: var(--t-h3); border: 0; padding: 0; }
   .breve { display: inline-block; margin: 0; font-size: var(--t-pequeno); font-weight: 700; color: var(--tinta-suave); background: var(--fundo); padding: .3rem .7rem; border-radius: 999px; }
-  iframe { width: 100%; min-height: 32rem; border: 1px solid var(--borda); border-radius: var(--raio); }
+  .peso { font-size: var(--t-pequeno); color: var(--tinta-suave); margin: .75rem 0 0; }
 </style>
