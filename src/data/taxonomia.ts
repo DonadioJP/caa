@@ -202,7 +202,7 @@ export const taxonomia: No[] = [
   },
   {
     slug: 'producao',
-    nome: 'Áreas de Produção',
+    nome: 'Criação de Animais',
     descricao: 'Sistemas produtivos específicos, por espécie e categoria animal.',
     filhos: [
       {

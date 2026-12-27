@@ -66,14 +66,44 @@ const tufos = [30, 140, 330, 380, 520, 660, 760, 1080, 1160, 300, 610, 1110]
   })
   .join(' ');
 
-// Raízes finas do capim, por todo o solo (fora da área da árvore)
-const raizesCapim = [40, 120, 200, 290, 360, 600, 680, 760, 880, 960, 1040, 1130]
+// Raízes fasciculadas do capim, por todo o solo (variação fixa, sem sorteio)
+const raizesCapim = Array.from({ length: 27 }, (_, i) => 22 + i * 44.5)
   .map((x, i) => {
-    const c = 14 + (i % 3) * 7;
-    return `M${x} 398 c-2 ${c * .5} -6 ${c * .8} -9 ${c} M${x + 2} 398 c1 ${c * .6} -1 ${c} 1 ${c + 6} M${x + 4} 398 c3 ${c * .4} 7 ${c * .7} 9 ${c - 2}`;
+    const c = 26 + ((i * 7) % 5) * 9; // 26 a 62: algumas chegam ao horizonte de baixo
+    const d = 4 + (i % 3) * 3;
+    return [
+      `M${x} 396 c-2 ${c * .4} -${d + 4} ${c * .75} -${d + 8} ${c}`,
+      `M${x + 2} 396 c1 ${c * .5} -1 ${c * .85} 1 ${c + 8}`,
+      `M${x + 4} 396 c3 ${c * .35} ${d + 3} ${c * .6} ${d + 9} ${c - 4}`,
+      `M${x + 1} ${396 + c * .45} q-6 4 -11 ${6 + d}`,
+      `M${x + 3} ${396 + c * .55} q6 3 10 ${5 + d}`,
+    ].join(' ');
   })
   .join(' ');
 
+// Hifas de fungos (micorrizas) ligando as raízes
+const hifas = [
+  'M30 430 C 70 424, 96 444, 140 436 S 200 422, 236 440 M96 440 c4 10 14 14 22 12 M190 428 c6 -8 16 -10 24 -6',
+  'M300 446 C 340 436, 372 452, 410 442 S 470 430, 512 446 M372 448 c-2 10 6 16 14 18 M454 436 c8 -6 18 -4 22 2',
+  'M640 434 C 690 426, 720 448, 760 440 S 820 426, 864 444 M716 444 c2 10 12 14 20 12',
+  'M930 432 C 980 424, 1000 446, 1046 438 S 1110 426, 1170 442 M1010 440 c0 10 8 16 16 16 M1104 432 c6 -8 16 -8 22 -2',
+];
+
+// Bactérias: grupos de bastonetes e cocos junto às raízes
+const bacterias = [[58, 418], [184, 452], [262, 424], [338, 460], [430, 420], [520, 456], [612, 424], [700, 458], [788, 420], [866, 462], [958, 452], [1062, 420], [1142, 456]]
+  .flatMap(([x, y], i) => [
+    { x, y, r: i % 2 ? 0 : 30 }, { x: x + 6, y: y + 3, r: 70 }, { x: x - 4, y: y + 6, r: 120 }, { x: x + 3, y: y - 5, r: 160 },
+  ]);
+const cocos = [[96, 462], [228, 410], [394, 434], [560, 412], [664, 440], [840, 434], [1000, 414], [1110, 446]]
+  .flatMap(([x, y]) => [[x, y], [x + 4, y + 1], [x + 2, y + 4], [x - 3, y + 3]]);
+
+// Nematoides: vermes finos e ondulados
+const nematoides = [[150, 470], [470, 466], [742, 418], [1020, 470], [1176, 418]]
+  .map(([x, y]) => `M${x} ${y} c3 -4 6 4 9 0 s6 4 9 0 s6 4 8 1`)
+  .join(' ');
+
+// Pequenos artrópodes (colêmbolos e ácaros): corpo e patas
+const artropodes: [number, number][] = [[286, 470], [580, 470], [912, 418], [1086, 488]];
 const postes = [780, 825, 870, 915, 960, 1005, 1050];
 const ordem = pontosDoMapa.map((p) => p.id);
 ---
@@ -172,19 +202,13 @@ const ordem = pontosDoMapa.map((p) => p.id);
         </g>
       </a>
 
-      <!-- VACAS LEITEIRAS -->
-      <a {...link('vacas')}>
+      <!-- CRIAÇÃO DE ANIMAIS: vaca e bezerra -->
+      <a {...link('animais')}>
         <g class="forma c-vaca">
           <g transform="translate(548 262) scale(3.3)" set:html={VACA} />
           <path class="cauda" transform="translate(548 262) scale(3.3)" d="M24.3 1.4 Q26.2 3.6 25.6 8.6" />
-        </g>
-      </a>
-
-      <!-- BEZERRAS -->
-      <a {...link('bezerras')}>
-        <g class="forma c-vaca">
           <g transform="translate(730 278) scale(-2.15 2.15)" set:html={VACA} />
-          <rect class="alvo" x="668" y="250" width="68" height="62" />
+          <rect class="alvo" x="540" y="214" width="196" height="98" />
         </g>
       </a>
 
@@ -198,25 +222,37 @@ const ordem = pontosDoMapa.map((p) => p.id);
         </g>
       </a>
 
-      <!-- SOLO: horizontes A e B, raízes do capim -->
+      <!-- SOLO: horizontes A e B, raízes do capim e a vida do solo -->
       <a {...link('solo')}>
         <g class="forma">
           <path class="c-solo" d="M0 400 C 300 392, 700 396, 1200 388 V520 H0Z" />
           <path class="c-solo-fundo" d="M0 478 C 340 472, 760 478, 1200 468 V520 H0Z" />
-          <path class="raizes-finas" d={raizesCapim} />
           <ellipse class="c-solo-fundo" cx="250" cy="438" rx="6" ry="4" />
           <ellipse class="c-solo-fundo" cx="720" cy="446" rx="8" ry="5" />
           <ellipse class="c-solo-fundo" cx="1010" cy="430" rx="5" ry="3.5" />
+          <ellipse class="c-solo-fundo" cx="440" cy="452" rx="7" ry="4" />
+          <path class="raizes-finas" d={raizesCapim} />
+          {hifas.map((d) => <path class="hifa" d={d} />)}
+          {bacterias.map((b) => <rect class="bacteria" x={b.x - 2.6} y={b.y - 1.1} width="5.2" height="2.2" rx="1.1" transform={`rotate(${b.r} ${b.x} ${b.y})`} />)}
+          {cocos.map(([x, y]) => <circle class="coco" cx={x} cy={y} r="1.4" />)}
+          <path class="nematoide" d={nematoides} />
+          {artropodes.map(([x, y]) => (
+            <g class="artropode">
+              <ellipse cx={x} cy={y} rx="4" ry="2.4" />
+              <path d={`M${x - 2} ${y} l-2 3 M${x} ${y} l0 3.4 M${x + 2} ${y} l2 3 M${x + 3.6} ${y - 1} l3 -2.4`} />
+            </g>
+          ))}
           <path class="minhoca" d="M890 440 c6 -6 12 6 18 0 s12 6 18 0" />
+          <path class="minhoca" d="M120 492 c6 -6 12 6 18 0 s12 6 18 0 s12 6 16 2" />
+          <path class="minhoca" d="M1110 500 c-6 -6 -12 6 -18 0 s-12 6 -18 0" />
         </g>
       </a>
 
-      <!-- FUNDAMENTOS: as raízes da árvore -->
+      <!-- FUNDAMENTOS: no fundo do solo, no meio do desenho -->
       <a {...link('fundamentos')}>
         <g class="forma">
-          <path class="raiz-grossa" d="M470 396 C 468 420, 474 440, 470 490" />
-          <path class="raiz" d="M470 402 C 450 412, 430 418, 406 440 M470 402 C 492 412, 514 422, 536 446 M470 418 C 455 430, 446 450, 440 474 M470 418 C 486 432, 496 450, 502 474 M432 424 C 420 426, 410 432, 400 432 M512 430 C 524 434, 532 440, 544 440" />
-          <rect class="alvo" x="392" y="396" width="160" height="96" />
+          <rect class="placa" x="526" y="478" width="168" height="36" rx="18" />
+          <text class="placa-texto" x="566" y="502">Fundamentos</text>
         </g>
       </a>
 
@@ -229,10 +265,10 @@ const ordem = pontosDoMapa.map((p) => p.id);
             <g class="pino" data-pino={id}>
               <circle class="pino-anel" cx={x} cy={y} r="11" />
               <circle class="pino-miolo" cx={x} cy={y} r="4.5" />
-              <g class="etiqueta">
+              {id !== 'fundamentos' && <g class="etiqueta">
                 <rect x={e.x} y={e.y} width={e.larg} height="30" rx="15" />
                 <text x={e.x + e.larg / 2} y={e.y + 20}>{e.texto}</text>
-              </g>
+              </g>}
             </g>
           );
         })}
@@ -245,7 +281,7 @@ const ordem = pontosDoMapa.map((p) => p.id);
     <div class="legenda" data-legenda aria-live="polite">
       <div data-vazio>
         <p class="rotulo">Mapa da propriedade</p>
-        <p class="dica">Cada parte da paisagem é uma seção do portal. As raízes da árvore levam aos Fundamentos.</p>
+        <p class="dica">Cada parte da paisagem é uma seção do portal. Os Fundamentos ficam no fundo do solo.</p>
       </div>
       <div data-cheio hidden>
         <p class="rotulo" data-campo="contagem"></p>
@@ -374,9 +410,16 @@ const ordem = pontosDoMapa.map((p) => p.id);
   .galho { fill: none; stroke: var(--ilu-tronco); stroke-width: 5; stroke-linecap: round; }
   .cauda { fill: none; stroke: var(--ilu-vaca); stroke-width: .8; stroke-linecap: round; }
   .fio { fill: none; stroke: var(--ilu-tronco); stroke-width: 1.6; }
-  .raizes-finas { fill: none; stroke: var(--ilu-raiz); stroke-width: 1.5; stroke-linecap: round; opacity: .55; }
-  .raiz-grossa { fill: none; stroke: var(--ilu-raiz); stroke-width: 6; stroke-linecap: round; }
-  .raiz { fill: none; stroke: var(--ilu-raiz); stroke-width: 3; stroke-linecap: round; }
+  .raizes-finas { fill: none; stroke: var(--ilu-raiz); stroke-width: 1.4; stroke-linecap: round; opacity: .6; }
+  .hifa { fill: none; stroke: var(--ilu-parede); stroke-width: 1; stroke-linecap: round; opacity: .6; }
+  .bacteria { fill: var(--ilu-sol); opacity: .85; }
+  .coco { fill: var(--ilu-colina); }
+  .nematoide { fill: none; stroke: var(--ilu-parede); stroke-width: 1.4; stroke-linecap: round; opacity: .85; }
+  .artropode ellipse { fill: var(--ilu-solo-exposto); }
+  .artropode path { fill: none; stroke: var(--ilu-solo-exposto); stroke-width: .9; stroke-linecap: round; }
+  .placa { fill: var(--superficie); stroke: var(--ceu); stroke-width: 2.5; }
+  .placa-texto { fill: var(--tinta); font: 700 18px var(--fonte-texto); }
+  .ponto:hover .placa, .ponto:focus-visible .placa, .ponto.ativo .placa { stroke-width: 4; }
   .minhoca { fill: none; stroke: var(--ilu-solo-exposto); stroke-width: 4; stroke-linecap: round; }
 
   /* Interação */

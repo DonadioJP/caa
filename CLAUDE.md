@@ -99,7 +99,7 @@ Produtores rurais no celular, com sinal fraco. Páginas leves, nada que dependa 
 
 ## Pendências
 
-A lista atualizada fica no fim do `README.md`. O modelo de guia está completo (Caderno de Campo no fim da página, tabela de referências com achado principal, Exemplo real, Árvore de decisão, Resumo em PDF).
+O JP tirou a lista de pendências do `README.md` em 27/12/2026; não a recrie lá. O modelo de guia está completo (Caderno de Campo no fim da página, tabela de referências com achado principal, Exemplo real, Árvore de decisão, Resumo em PDF).
 
 ## Produção de guias
 

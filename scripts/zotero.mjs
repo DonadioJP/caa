@@ -55,7 +55,7 @@ async function colecoes() {
   return new Map(lista.map((c) => [caminho(c), c]));
 }
 
-/** producao/.../colostro → "CAA > Áreas de Produção > ... > Colostro: ..." (pela taxonomia). */
+/** producao/.../colostro → "CAA > Criação de Animais > ... > Colostro: ..." (pela taxonomia). */
 function pastaDoGuia(caminhoDoGuia) {
   const partes = caminhoDoGuia.split('/');
   const nomes = ['CAA'];

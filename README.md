@@ -40,9 +40,8 @@ caa/
     │   └── ferramentas.yaml   ← lista de calculadoras
     ├── content/
     │   ├── guias/             ← um guia = uma pasta (veja abaixo)
-    │   ├── caderno/           ← entradas avulsas do Caderno de Campo
     │   └── builds/            ← Open Machines
-    ├── components/guia/       ← Protocolo, Checklist, Dica, Caderno…
+    ├── components/guia/       ← Protocolo, Checklist, Dica…
     ├── layouts/               ← Base (todas as páginas) e Guia (template do guia)
     ├── lib/                   ← funções auxiliares
     ├── pages/                 ← rotas do site
@@ -56,10 +55,8 @@ O caminho da pasta é o endereço do guia **e** define a seção. Não é precis
 ```
 src/content/guias/producao/bovinocultura-leite/bezerras/colostro/
 ├── guia.mdx       → a página do guia                      (obrigatório)
-├── roteiro.md     → roteiro do vídeo, não é publicado     (opcional)
-├── caderno.md     → Caderno de Campo, no fim da página    (opcional)
 ├── achados.csv    → planilha pública de achados, para baixar (opcional, gerada)
-└── imagens/       → figuras usadas no guia e no vídeo
+└── imagens/       → figuras usadas no guia
 ```
 
 Endereços gerados:
@@ -168,24 +165,6 @@ resumo:
 
 Como funciona: a página `/resumos/<guia>/` tem o tamanho exato de um A4; depois do `astro build`, `scripts/gerar-resumos.mjs` a abre no Chromium (Playwright) e salva `/resumos/<guia>.pdf`. O build **para com erro** se um resumo passar de uma página. O tamanho do arquivo não tem limite, e o texto tem no mínimo 9 pt. No `npm run dev` não há PDF: o botão abre a página do resumo, que mostra como o PDF vai ficar.
 
-### caderno.md — Caderno de Campo
-
-Texto em primeira pessoa e em tom narrativo: uma história de campo, um bastidor, uma conversa com um produtor. Não precisa de frontmatter. Aparece sempre como o último bloco da página, depois das Referências, com o visual de caderno pautado.
-
-### roteiro.md — vídeo
-
-Cerca de 15 minutos, com a sua narração em áudio (você não aparece) sobre esquemas, fotos, capas de artigos e livros, trechos e cartelas, que mudam a cada 20 a 30 s. O Claude monta o vídeo no FilmCraft (`/editar-video`), e você abre o projeto e muda o que quiser. O roteiro é em tópicos por bloco (a ideia, os pontos, as fontes, o que mostrar e a duração), não texto para ler. Lista as imagens a mostrar em `imagensNecessarias`.
-
-Quando o vídeo estiver no PeerTube, atualize o guia:
-
-```yaml
-video:
-  status: publicado
-  formato: campo
-  url: https://<instancia>/videos/embed/<id>
-  duracao: "6:40"
-```
-
 ## Identidade visual
 
 O conceito é **o corte da paisagem**: céu, pasto e solo. Cada camada tem uma função na interface:
@@ -194,7 +173,7 @@ O conceito é **o corte da paisagem**: céu, pasto e solo. Cada camada tem uma f
 |---|---|---|
 | Pasto (verde) | `--pasto` | a marca e a prática: botão, "Em 1 minuto", Protocolo |
 | Céu (azul) | `--ceu` | aprender: links, vídeo, calculadora |
-| Terra (marrom) | `--terra` | o campo: Dica, Checklist, Caderno, selo de evidência |
+| Terra (marrom) | `--terra` | o campo: Dica, Checklist, selo de evidência |
 | Sol (âmbar) | `--sol` | só avisos |
 
 - Cores, fontes e escala: `src/styles/global.css` (temas Dia e Anoitecer). Todo texto passa contraste AA.
@@ -230,71 +209,10 @@ Nome, descrição e contagem de guias aparecem sozinhos, vindos de `taxonomia.ts
 
 Mouse: passar por cima mostra o resumo. Toque: o primeiro toque mostra o resumo, o segundo abre. Teclado: Tab percorre os elementos, Enter abre. No celular o desenho desliza para os lados.
 
-## Completude dos guias
-
-Cada guia mostra no cabeçalho o que já tem: **Texto, N min de leitura · Vídeo**. O tempo de leitura é calculado do texto do guia, a 200 palavras por minuto (`minutosDeLeitura` em `src/lib/conteudo.ts`). Um guia pode ser publicado só com texto e referências e ganhar o vídeo depois.
-
-O **painel de produção** em `/painel/` compara os guias planejados (em `taxonomia.ts`) com o que já existe. Para que um guia planejado seja reconhecido, o nome da pasta deve ser igual ao slug planejado.
-
-## Novo guia, passo a passo
-
-Com o Claude Code: artigos no Zotero, `/esquema <guia>` (o Claude propõe, o JP ajusta), `/montar <guia>`, leitura e aprovação do JP, `/publicar <guia>` e `/roteiro <guia>`; o vídeo sai com `/editar-video <guia>`. Veja "Produção de guias" no `CLAUDE.md`. À mão:
-
-1. Crie a pasta na seção certa, com o nome do slug planejado.
-2. Copie `guia.mdx` de um guia existente e preencha.
-3. Adicione as referências no Zotero (vão para `biblioteca.bib` sozinhas).
-4. Rode `npm run dev` e confira.
-5. Quando der: `roteiro.md` e o vídeo.
-
 ## Programas e Zotero
 
 Todos de código aberto; confira a licença antes de instalar outro.
 
 - **PDFs:** `poppler` (`pdftotext`, `pdftoppm`).
-- **Vídeo:** `ffmpeg`, `auto-editor`, `whisper.cpp` e o FilmCraft (editor de vídeo, MIT/Apache-2.0, instalador `.msi` em getartcraft.com/apps/filmcraft). O Claude monta o projeto pelo servidor MCP `filmcraft` (`claude mcp add filmcraft -- "C:\Program Files\ArtCraft\FilmCraft\filmcraft-cli.exe" mcp`), sem abrir a janela, e você abre o `.fcproj` depois. No Windows: `uv tool install auto-editor`; o `whisper-bin-x64.zip` de uma versão do whisper.cpp que traga binários (hoje a v1.9.2) e o modelo `ggml-large-v3-turbo.bin` ficam em `%LOCALAPPDATA%\Programs\whisper.cpp\`, com um atalho `whisper-cli` em `~/.local/bin`. Confira o SHA-256 de cada download.
 - **Zotero:** em Configurações → Avançado, permita outros aplicativos. As pastas dos guias são criadas com `node scripts/gerar-colecoes-zotero.mjs`.
 - O hook de aprovação vale só para os commits feitos pelo Claude Code.
-
-## Pendências
-
-### O que é agroecologia? (publicar tudo junto)
-
-- [ ] JP revisa e edita o guia e o roteiro; mudanças maiores vão para o Claude, feitas sobre a versão editada
-- [ ] Fonte e licença das 12 fotos do vídeo (em `imagens/`); trocar a de gado sob árvores (parece de banco de imagens) e decidir sobre a ilustração do sistema tradicional (parece feita por IA)
-- [ ] No guia, conferir a frase sobre Holandesa e Jersey: está atribuída a Dumont et al. (2013), mas vem de Sijpestijn et al. (2022)
-- [ ] Zotero: ano de Matheus et al. (está 2027) e título de Herrero et al. (2010), pelo DOI
-- [ ] Imagens do vídeo: esquemas dos 10 elementos e dos cinco princípios (Claude); capas de Wezel et al. (2009), Loconto e Fouilleux (2019) e Dumont et al. (2013) (JP)
-- [ ] Gravar a narração no Audacity (WAV, mono, 48 kHz) em `videos/brutos/o-que-e-agroecologia.wav`
-- [ ] `/editar-video o-que-e-agroecologia`; o JP ajusta o projeto no FilmCraft e exporta
-- [ ] Enviar ao PeerTube (vídeo, legenda, licença CC BY-SA) e pôr o endereço no guia
-- [ ] `git push` (publica o site) e conferir a página, a planilha e o QR code
-
-### Vídeo de apresentação do canal (fundamentos/como-usar)
-
-- [ ] Conferir o que está marcado "a confirmar": nome do programa de doutorado, frase de Paulo Freire, concentração da terra (IBGE), insegurança alimentar (Rede PENSSAN ou IBGE), datas e quatro liberdades do software livre
-- [ ] Imagens: quatro esquemas e as capturas de tela do portal (Claude); fotos de lavoura de soja ou porto de grãos, de pesquisa em ciência animal e de máquina de projeto aberto, e as capas dos livros (JP)
-- [ ] Gravar a narração, editar e publicar
-- [ ] Depois: escrever o guia "Como usar este portal"
-
-### Ferramentas e canal
-
-- [ ] Teste do vídeo: gravar 1 minuto em `videos/brutos/teste.wav` e rodar a edição completa
-- [ ] Escolher a instância do PeerTube para o CAATube
-
-### Próximos guias
-
-- [ ] Escolher o próximo guia e pôr os artigos na pasta dele no Zotero (etapa 1 da produção)
-- [ ] Guia de colostro: rascunho parado, feito pelo processo antigo
-- [ ] Primeira calculadora (colostro)
-
-### Feito
-
-- [x] Primeiro guia pelo processo novo: O que é agroecologia?, referência longa com 215 achados, publicado no repositório
-- [x] Vídeos com narração em áudio, montados no FilmCraft (servidor MCP, sem janela); Audacity com FFmpeg
-- [x] Repositório público e hospedagem aberta (GitHub Pages, publicação automática a cada push)
-- [x] Caderno de Campo no fim da página do guia (`caderno.md`)
-- [x] Tabela de referências com achado principal (`achados`)
-- [x] Componente Exemplo real (vídeo, entrevista, estudo de caso)
-- [x] Componente de árvore de decisão
-- [x] Resumo em PDF de uma página para cada guia
-- [x] Exportação automática do Zotero para `bibliografia/biblioteca.bib`

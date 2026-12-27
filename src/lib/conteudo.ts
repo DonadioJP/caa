@@ -80,7 +80,6 @@ export const rotulos = {
     forte: 'Evidência forte',
     moderada: 'Evidência moderada',
     limitada: 'Evidência limitada',
-    posicionamento: 'Texto de posicionamento',
   },
   nivel: {
     introdutorio: 'Introdutório',
