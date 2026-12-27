@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 668" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">O caminho dos nutrientes numa propriedade a pasto</title>
+  <desc id="d">Mapa de fluxos. À esquerda entram ração e adubos de fora, a fixação das leguminosas e a deposição da atmosfera. Dentro do limite da propriedade, os nutrientes circulam: o solo alimenta o pasto, o pasto alimenta o rebanho, o rebanho devolve esterco e urina, que voltam ao solo. À direita saem leite, animais e outros produtos vendidos. Setas tracejadas mostram as perdas: gases para o ar, e lixiviação e enxurrada para a água.</desc>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#3B6B2A"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7A3F22"/></marker>
+    <marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#4E5A4A"/></marker>
+  </defs>
+  <rect width="700" height="668" fill="#F7F9F5"/>
+  <text x="24" y="40" font-size="23" fill="#1B2318" font-weight="700" font-family="Alegreya, Georgia, serif">O caminho dos nutrientes numa propriedade a pasto</text>
+  <text x="24" y="66" font-size="18" fill="#4E5A4A">O rebanho aproveita uma parte e desloca o resto, mas não cria nutriente</text>
+  <rect x="196" y="150" width="316" height="390" rx="14" fill="#FFFFFF" stroke="#3B6B2A" stroke-width="3"/>
+  <text x="354" y="178" font-size="18" fill="#3B6B2A" font-weight="700" text-anchor="middle">dentro da porteira</text>
+  <text x="24" y="128" font-size="21" fill="#7A3F22" font-weight="700">Entra</text>
+  <text x="676" y="128" font-size="21" fill="#7A3F22" font-weight="700" text-anchor="end">Sai</text>
+  <rect x="24" y="205" width="140" height="62" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/>
+  <text x="94.0" y="231" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Ração, adubos</text>
+  <text x="94.0" y="253" font-size="18" fill="#4E5A4A" text-anchor="middle">de fora</text>
+  <rect x="24" y="305" width="140" height="62" rx="8" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="94.0" y="331" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Leguminosas</text>
+  <text x="94.0" y="353" font-size="18" fill="#4E5A4A" text-anchor="middle">fixam nitrogênio</text>
+  <rect x="24" y="405" width="140" height="62" rx="8" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="2"/>
+  <text x="94.0" y="431" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Atmosfera</text>
+  <text x="94.0" y="453" font-size="18" fill="#4E5A4A" text-anchor="middle">deposição</text>
+  <path d="M166 236H192" fill="none" stroke="#7A3F22" stroke-width="3" marker-end="url(#m)"/>
+  <path d="M166 336H192" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <path d="M166 436H192" fill="none" stroke="#4E5A4A" stroke-width="3" marker-end="url(#c)"/>
+  <rect x="284" y="200" width="140" height="54" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/>
+  <text x="354.0" y="233" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Rebanho</text>
+  <rect x="214" y="335" width="104" height="54" rx="8" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="2"/>
+  <text x="266.0" y="368" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Pasto</text>
+  <rect x="386" y="325" width="110" height="74" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/>
+  <text x="441.0" y="357" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Esterco</text>
+  <text x="441.0" y="379" font-size="18" fill="#4E5A4A" text-anchor="middle">e urina</text>
+  <rect x="284" y="464" width="140" height="54" rx="8" fill="#F5E9E0" stroke="#7A3F22" stroke-width="2"/>
+  <text x="354.0" y="497" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Solo</text>
+  <path d="M262 333C262 292 280 272 304 257" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <path d="M404 257C428 272 441 292 441 321" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <path d="M441 401C441 440 440 470 428 482" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <path d="M282 482C264 474 262 440 262 393" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <rect x="544" y="205" width="132" height="62" rx="8" fill="#FFFFFF" stroke="#7A3F22" stroke-width="2"/>
+  <text x="610.0" y="242" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Leite</text>
+  <rect x="544" y="305" width="132" height="72" rx="8" fill="#FFFFFF" stroke="#7A3F22" stroke-width="2"/>
+  <text x="610.0" y="336" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">Animais e</text>
+  <text x="610.0" y="358" font-size="18" fill="#4E5A4A" text-anchor="middle">outros vendidos</text>
+  <path d="M514 236H540" fill="none" stroke="#7A3F22" stroke-width="3" marker-end="url(#m)"/>
+  <path d="M514 340H540" fill="none" stroke="#7A3F22" stroke-width="3" marker-end="url(#m)"/>
+  <path d="M354 148V112" fill="none" stroke="#4E5A4A" stroke-width="3" marker-end="url(#c)" stroke-dasharray="7 6"/>
+  <text x="354" y="100" font-size="18" fill="#4E5A4A" text-anchor="middle">gases: amônia e óxido nitroso</text>
+  <path d="M354 542V576" fill="none" stroke="#4E5A4A" stroke-width="3" marker-end="url(#c)" stroke-dasharray="7 6"/>
+  <text x="354" y="598" font-size="18" fill="#4E5A4A" text-anchor="middle">lixiviação e enxurrada</text>
+  <path d="M24 622H66" fill="none" stroke="#3B6B2A" stroke-width="3" marker-end="url(#g)"/>
+  <text x="76" y="628" font-size="18" fill="#1B2318">circula</text>
+  <path d="M156 622H198" fill="none" stroke="#7A3F22" stroke-width="3" marker-end="url(#m)"/>
+  <text x="206" y="628" font-size="18" fill="#1B2318">entra ou sai</text>
+  <path d="M322 622H364" fill="none" stroke="#4E5A4A" stroke-width="3" marker-end="url(#c)" stroke-dasharray="7 6"/>
+  <text x="374" y="628" font-size="18" fill="#1B2318">perda</text>
+  <text x="24" y="656" font-size="18" fill="#4E5A4A">Esquema a partir de Muller (2015), Palhares (2013) e Cai e Akiyama (2016).</text>
+</svg>
