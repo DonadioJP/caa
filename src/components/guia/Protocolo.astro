@@ -11,10 +11,11 @@ const { titulo = 'Protocolo' } = Astro.props;
   .rotulo { color: var(--pasto); }
   h4 { margin: .15rem 0 .75rem; font-size: 1.25rem; }
   .protocolo :global(ol) { list-style: none; counter-reset: passo; padding: 0; margin: 0; display: grid; gap: .6rem; }
-  .protocolo :global(ol > li) { counter-increment: passo; display: grid; grid-template-columns: 2rem 1fr; gap: .6rem; align-items: start; }
+  .protocolo :global(ol > li) { counter-increment: passo; position: relative; min-height: 2rem; padding: .2rem 0 0 2.6rem; }
   .protocolo :global(ol > li)::before {
-    content: counter(passo); display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+    content: counter(passo); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
     background: var(--pasto); color: var(--sobre-pasto); font-weight: 700; font-size: .95rem; font-variant-numeric: tabular-nums;
   }
-  .protocolo :global(ol > li > p) { margin: .2rem 0 0; }
+  .protocolo :global(ol > li > p) { margin: 0; }
+  .protocolo :global(ol > li > p + p) { margin-top: .4rem; }
 </style>

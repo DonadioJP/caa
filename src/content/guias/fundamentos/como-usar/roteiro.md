@@ -21,7 +21,7 @@ Vídeo de apresentação do canal e do portal. Diferente dos vídeos dos guias: 
 
 **Ideia:** o Brasil produz comida para o mundo, e mesmo assim tem gente que não come direito; este canal nasce dessa contradição.
 
-- apresentação: João Pedro, engenheiro agrônomo, doutorando em [nome do programa a confirmar], pesquisador da produção animal
+- apresentação: João Pedro, engenheiro agrônomo, doutorando em [nome do programa a confirmar], pesquisador da criação animal
 - a pergunta-gancho: por que um país que se chama de "celeiro do mundo" convive com a fome?
 - o que é o canal: criação animal em bases agroecológicas, começando pelo leite a pasto, explicada para quem produz, estuda, pesquisa e faz extensão
 - tudo aberto e gratuito, sem anúncio, para usar, copiar e adaptar

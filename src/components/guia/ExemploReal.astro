@@ -11,12 +11,12 @@
  *   </ExemploReal>
  *
  *   <ExemploReal tipo="estudo" titulo="Banco de colostro no Sítio X"
- *     contexto="..." feito="..." resultados="..." />
+ *     contexto="..." feito="..." resultados="..." />   (resultados é opcional)
  */
 type Props =
   | { tipo: 'video'; url: string; titulo: string; legenda?: string }
   | { tipo: 'entrevista'; nome: string; funcao?: string; local?: string }
-  | { tipo: 'estudo'; titulo: string; contexto: string; feito: string; resultados: string };
+  | { tipo: 'estudo'; titulo: string; contexto: string; feito: string; resultados?: string };
 
 const p = Astro.props;
 const rotulo = { video: 'Vídeo', entrevista: 'Entrevista', estudo: 'Estudo de caso' }[p.tipo];
@@ -50,7 +50,7 @@ const rotulo = { video: 'Vídeo', entrevista: 'Entrevista', estudo: 'Estudo de c
       <dl>
         <dt>Contexto</dt><dd>{p.contexto}</dd>
         <dt>O que foi feito</dt><dd>{p.feito}</dd>
-        <dt>Resultados</dt><dd>{p.resultados}</dd>
+        {p.resultados && <><dt>Resultados</dt><dd>{p.resultados}</dd></>}
       </dl>
     </>
   )}

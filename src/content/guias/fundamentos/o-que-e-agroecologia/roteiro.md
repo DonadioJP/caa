@@ -94,7 +94,7 @@ imagensNecessarias:
 
 **Ideia:** o problema não são os animais, e sim o modo como eles entram no sistema.
 
-- por muito tempo, a produção animal ficou de fora do pensamento agroecológico (Dumont et al., 2013)
+- por muito tempo, a criação animal ficou de fora do pensamento agroecológico (Dumont et al., 2013)
 - o problema está menos nos animais e mais no modo como são incorporados aos agroecossistemas (Gliessman, 2006)
 - o modelo separou o animal da terra: de 1961 a 2001, mais de 60% do milho e da cevada do mundo virou ração (Dumont et al., 2013)
 - a proposta é religar: o pasto alimenta o animal, o esterco volta ao solo
@@ -113,7 +113,7 @@ imagensNecessarias:
 - **Leite a pasto na França**: na rede RAD, menos leite por vaca (5.700 contra 6.300 L), menos concentrado (cerca de 450 contra 800 kg por vaca) e mais renda (Bonaudo et al., 2014); ressalva: poucas fazendas, sem controle estatístico
 - **Pastoreio racional no Brasil**: a COOPAVA, cooperativa do MST no Rio Grande do Sul, dividiu o pasto em cerca de 260 piquetes e mudou o trato, sem bater, gritar ou usar cães; segundo o veterinário, só a mudança no trato deu 25% mais leite, e o lucro por hectare dobrou, sobretudo pela economia em insumos (Hernandez, 2020); ressalva: são relatos
 - **O animal certo para o lugar**: raças locais sobrevivem e produzem melhor em ambientes difíceis (Dumont et al., 2013); em Guadalupe, novilhas Crioulas em pastagem nativa ganharam de 400 a 750 g por dia sem suplemento (Ozier-Lafontaine e Lesueur-Jannoyer, 2014)
-- **Integrar não é sempre usar menos**: na Amazônia, pastejo rotativo e leguminosas podem levar a lotação de 1 para mais de 2 cabeças por hectare de pasto, mas com mais herbicida e adubo (Latawiec et al., 2014)
+- **Integrar não é sempre usar menos**: na Amazônia, pastoreio rotativo e leguminosas podem levar a lotação de 1 para mais de 2 cabeças por hectare de pasto, mas com mais herbicida e adubo (Latawiec et al., 2014)
 - **Bem-estar**: na França, bezerros criados com a mãe tiveram menos estresse, mas o manejo esbarra em instalações e mercado (Dumont et al., 2025)
 - fechar o bloco: o que mais trava esses sistemas está fora da porteira, na política e na infraestrutura; redes de cooperação ajudam (Dumont et al., 2025)
 
