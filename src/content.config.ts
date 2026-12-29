@@ -72,10 +72,12 @@ const guias = defineCollection({
      *       pasto: { titulo: "princípios ecológicos", itens: ["..."] }
      *       solo: { titulo: "ciclos", itens: ["..."] }
      *       legenda: "Uma frase sob o desenho."   (opcional)
+     *     semPdf: true               (o guia não tem resumo em PDF nem o botão)
      *     nota: "O que se sabe, numa frase."      (opcional; aparece sob o corte)
      */
     resumo: z
       .object({
+        semPdf: z.boolean().optional(),
         mensagem: z.string().max(400).optional(),
         diagrama: image().optional(),
         legenda: z.string().optional(),

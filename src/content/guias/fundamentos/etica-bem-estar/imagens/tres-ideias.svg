@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 690" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Três ideias de bem-estar</title>
+  <desc id="d">Três círculos que se cruzam. O primeiro: o animal funciona bem, tem saúde, cresce e se reproduz. O segundo: o animal se sente bem, sem dor nem medo e com conforto. O terceiro: o animal vive a sua natureza, pasta, anda, descansa e convive com o rebanho. No centro, as três juntas.</desc>
+  <rect width="700" height="690" fill="#F7F9F5"/>
+  <text x="24" y="40" font-size="25" fill="#1B2318" font-weight="700" font-family="Alegreya, Georgia, serif">Três ideias de bem-estar</text>
+  <text x="24" y="66" font-size="18" fill="#4E5A4A">Elas se cruzam, mas nem sempre concordam</text>
+  <circle cx="235" cy="260" r="170" fill="#E8F1E0" fill-opacity=".75" stroke="#3B6B2A" stroke-width="3"/>
+  <circle cx="465" cy="260" r="170" fill="#E4F0F8" fill-opacity=".75" stroke="#1F6596" stroke-width="3"/>
+  <circle cx="350" cy="450" r="170" fill="#F5E9E0" fill-opacity=".75" stroke="#7A3F22" stroke-width="3"/>
+  <text x="195" y="200" font-size="22" fill="#3B6B2A" font-weight="700" text-anchor="middle">Funciona bem</text>
+  <text x="190" y="228" font-size="18" fill="#4E5A4A" text-anchor="middle">tem saúde, cresce</text>
+  <text x="180" y="251" font-size="18" fill="#4E5A4A" text-anchor="middle">e se reproduz</text>
+  <text x="507" y="200" font-size="22" fill="#1F6596" font-weight="700" text-anchor="middle">Sente-se bem</text>
+  <text x="512" y="228" font-size="18" fill="#4E5A4A" text-anchor="middle">sem dor nem medo,</text>
+  <text x="520" y="251" font-size="18" fill="#4E5A4A" text-anchor="middle">com conforto</text>
+  <text x="350" y="510" font-size="22" fill="#7A3F22" font-weight="700" text-anchor="middle">Vive a sua natureza</text>
+  <text x="350" y="538" font-size="18" fill="#4E5A4A" text-anchor="middle">pasta, anda, descansa</text>
+  <text x="350" y="561" font-size="18" fill="#4E5A4A" text-anchor="middle">e convive com o rebanho</text>
+  <text x="350" y="322" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">As três</text>
+  <text x="350" y="345" font-size="19" fill="#1B2318" font-weight="700" text-anchor="middle">juntas</text>
+  <text x="24" y="648" font-size="17" fill="#4E5A4A">Exemplos para uma vaca a pasto.</text>
+  <text x="24" y="672" font-size="17" fill="#4E5A4A">Esquema a partir de Fraser e Weary (2021) e Verhoog et al. (2004).</text>
+</svg>

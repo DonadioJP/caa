@@ -1,6 +1,6 @@
 ---
 /**
- * RESUMO DE UMA PÁGINA (A4) de cada guia publicado.
+ * RESUMO DE UMA PÁGINA (A4) de cada guia publicado, exceto os que têm resumo.semPdf.
  * Esta página é a fonte do PDF: depois do `astro build`,
  * scripts/gerar-resumos.mjs a abre no Chromium (Playwright) e salva
  * /resumos/<guia>.pdf. Sempre no tema claro.
@@ -24,7 +24,7 @@ import { VACA } from '../../../marca/paisagem.mjs';
 import { guiasPublicos, secaoDoGuia, urlDoGuia, url } from '../../lib/conteudo';
 
 export async function getStaticPaths() {
-  return (await guiasPublicos()).map((guia) => ({ params: { slug: guia.id }, props: { guia } }));
+  return (await guiasPublicos()).filter((guia) => !guia.data.resumo.semPdf).map((guia) => ({ params: { slug: guia.id }, props: { guia } }));
 }
 
 const { guia } = Astro.props;

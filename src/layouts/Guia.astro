@@ -49,9 +49,11 @@ const data = (dt: Date) => dt.toLocaleDateString('pt-BR', { timeZone: 'UTC' });
     </div>
     <Completude c={c} />
     <ul class="tags">{d.tags.map((t) => <li><a href={url(`tags/${slugTag(t)}/`)}>#{t}</a></li>)}</ul>
-    <div class="acoes">
-      <a class="botao secundario" href={urlDoResumo}>Resumo em PDF</a>
-    </div>
+    {!d.resumo.semPdf && (
+      <div class="acoes">
+        <a class="botao secundario" href={urlDoResumo}>Resumo em PDF</a>
+      </div>
+    )}
   </header>
 
   <EmUmMinuto itens={d.emUmMinuto} />

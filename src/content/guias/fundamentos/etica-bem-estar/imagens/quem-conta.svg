@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 680" role="img" aria-labelledby="t d" font-family="'Alegreya Sans', 'Segoe UI', sans-serif">
+  <title id="t">Quem conta na decisão?</title>
+  <desc id="d">Quatro círculos, um dentro do outro. No menor, a posição antropocêntrica: só as pessoas contam. Depois, a zoocêntrica: contam os animais que sentem. Depois, a biocêntrica: conta todo ser vivo. No maior, a ecocêntrica: contam as espécies e os ecossistemas.</desc>
+  <rect width="700" height="680" fill="#F7F9F5"/>
+  <text x="24" y="40" font-size="25" fill="#1B2318" font-weight="700" font-family="Alegreya, Georgia, serif">Quem conta na decisão?</text>
+  <text x="24" y="66" font-size="18" fill="#4E5A4A">Quatro posições éticas, da mais restrita à mais ampla</text>
+  <circle cx="350" cy="345" r="255" fill="#F5E9E0" stroke="#7A3F22" stroke-width="3"/>
+  <circle cx="350" cy="405" r="195" fill="#E8F1E0" stroke="#3B6B2A" stroke-width="3"/>
+  <circle cx="350" cy="465" r="135" fill="#E4F0F8" stroke="#1F6596" stroke-width="3"/>
+  <circle cx="350" cy="516" r="84" fill="#FFFFFF" stroke="#4E5A4A" stroke-width="3"/>
+  <text x="350" y="125" font-size="21" fill="#7A3F22" font-weight="700" text-anchor="middle">Ecocêntrica</text>
+  <text x="350" y="152" font-size="17" fill="#4E5A4A" text-anchor="middle">espécies e ecossistemas</text>
+  <text x="350" y="247" font-size="21" fill="#3B6B2A" font-weight="700" text-anchor="middle">Biocêntrica</text>
+  <text x="350" y="274" font-size="17" fill="#4E5A4A" text-anchor="middle">todo ser vivo</text>
+  <text x="350" y="368" font-size="21" fill="#1F6596" font-weight="700" text-anchor="middle">Zoocêntrica</text>
+  <text x="350" y="395" font-size="17" fill="#4E5A4A" text-anchor="middle">os animais que sentem</text>
+  <text x="350" y="508" font-size="18" fill="#1B2318" font-weight="700" text-anchor="middle">Antropocêntrica</text>
+  <text x="350" y="534" font-size="17" fill="#4E5A4A" text-anchor="middle">só as pessoas</text>
+  <text x="24" y="638" font-size="17" fill="#4E5A4A">A ecocêntrica olha a espécie, e não cada animal.</text>
+  <text x="24" y="662" font-size="17" fill="#4E5A4A">Esquema a partir de Verhoog et al. (2004).</text>
+</svg>

@@ -1,203 +1,204 @@
-﻿Order,Seção,Guia,Descrição,Situação,Vídeo,Endereço
-1,Fundamentos,O que é agroecologia?,"O que o termo significa como ciência, prática e movimento",publicado,,fundamentos/o-que-e-agroecologia
-1,Fundamentos,Princípios da criação animal agroecológica,Os princípios que orientam a criação animal no portal,publicado,,fundamentos/principios
-1,Fundamentos,Pensamento sistêmico e ciclos de nutrientes,Ver a propriedade como sistema e acompanhar os nutrientes dentro dela,publicado,,fundamentos/pensamento-sistemico
-1,Fundamentos,Ética e bem-estar animal,Conceitos de bem-estar e as questões éticas da criação animal,planejado,,fundamentos/etica-bem-estar
-1,Fundamentos,Soberania alimentar e produção local,"Relação entre criação animal, soberania alimentar e mercados locais",planejado,,fundamentos/soberania-alimentar
-1,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Compreendendo o clima local para planejamento,Levantar e interpretar os dados de clima da região para planejar,planejado,,bases-ecologicas/clima/clima-local
-1,Bases Ecológicas e Manejo da Paisagem > Solo,"Conhecendo o solo: textura, estrutura e biologia","Reconhecer textura, estrutura e vida do solo",planejado,,bases-ecologicas/solo/conhecendo-o-solo
-1,Bases Ecológicas e Manejo da Paisagem > Água,Exigências hídricas dos animais,Quanta água cada categoria precisa e o que muda essa necessidade,planejado,,bases-ecologicas/agua/exigencias-hidricas
-1,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Introdução aos sistemas silvipastoris,O que são sistemas silvipastoris e os tipos de arranjo,planejado,,bases-ecologicas/silvipastoris/introducao
-1,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Identificação e seleção de espécies forrageiras,Reconhecer e escolher forrageiras para cada condição,planejado,,bases-ecologicas/pastagens/especies-forrageiras
-1,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Introdução ao manejo agroecológico de pastagens,Visão geral dos métodos de pastoreio e suas bases,planejado,,bases-ecologicas/pastoreio/introducao
-1,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Identificação de áreas degradadas,Reconhecer áreas degradadas na propriedade,planejado,,bases-ecologicas/restauracao/areas-degradadas
-1,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Panorama geral,A produção de leite a pasto no Brasil em visão geral,planejado,,producao/bovinocultura-leite/fundamentos-da-area/panorama
-1,Infraestrutura e Equipamentos,Cercas permanentes e temporárias,Escolher e construir cercas fixas e móveis,planejado,,infraestrutura/cercas
-1,"Gestão, Economia e Sociedade",Planejamento da propriedade,Planejar a propriedade como um todo,planejado,,gestao/planejamento-propriedade
-2,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Padrões de chuva e produtividade,Como a distribuição da chuva se relaciona com a produção de pasto,planejado,,bases-ecologicas/clima/chuva-produtividade
-2,Bases Ecológicas e Manejo da Paisagem > Solo,Saúde do solo,O que é saúde do solo e como avaliá-la,planejado,,bases-ecologicas/solo/saude-do-solo
-2,Bases Ecológicas e Manejo da Paisagem > Água,Desenho e posicionamento de bebedouros,Dimensionar e posicionar bebedouros nos piquetes,planejado,,bases-ecologicas/agua/bebedouros
-2,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Seleção de espécies arbóreas,Critérios para escolher espécies de árvores,planejado,,bases-ecologicas/silvipastoris/selecao-especies
-2,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Pastagens polifíticas,Montar e manejar pastagens com várias espécies,planejado,,bases-ecologicas/pastagens/pastagens-polifiticas
-2,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio contínuo: características e limitações,Como funciona o pastoreio contínuo e onde ele limita,planejado,,bases-ecologicas/pastoreio/pastoreio-continuo
-2,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Avaliação de risco de degradação,Avaliar o risco de uma área degradar,planejado,,bases-ecologicas/restauracao/risco-degradacao
-2,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Sistemas de criação,Comparar os sistemas de criação de bovinos de leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/sistemas-criacao
-2,Infraestrutura e Equipamentos,Cerca elétrica: instalação e solução de problemas,"Instalar, testar e consertar a cerca elétrica",planejado,,infraestrutura/cerca-eletrica
-2,"Gestão, Economia e Sociedade",Administração e gestão de pessoas,Administrar a propriedade e as relações de trabalho,planejado,,gestao/administracao
-3,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Manejo de seca,Preparar o rebanho e a pastagem para a falta de chuva,planejado,,bases-ecologicas/clima/manejo-seca
-3,Bases Ecológicas e Manejo da Paisagem > Solo,Matéria orgânica do solo,"Papel, manutenção e aumento da matéria orgânica",planejado,,bases-ecologicas/solo/materia-organica
-3,Bases Ecológicas e Manejo da Paisagem > Água,Qualidade da água: testes e tratamento,Testar e tratar a água dos animais,planejado,,bases-ecologicas/agua/qualidade-da-agua
-3,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Estabelecimento de árvores em pastagens,Plantar e proteger árvores em áreas com animais,planejado,,bases-ecologicas/silvipastoris/estabelecimento
-3,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Gramíneas tropicais,Principais gramíneas tropicais e seu manejo,planejado,,bases-ecologicas/pastagens/gramineas-tropicais
-3,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio Racional Voisin (PRV),Os fundamentos do PRV e sua aplicação,planejado,,bases-ecologicas/pastoreio/prv
-3,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Caminhos de recuperação (ativo e passivo),Comparar a recuperação ativa e a passiva,planejado,,bases-ecologicas/restauracao/caminhos-recuperacao
-3,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Ciclo de vida e fases produtivas,As fases da vida do animal e o que cada uma pede,planejado,,producao/bovinocultura-leite/fundamentos-da-area/ciclo-de-vida
-3,Infraestrutura e Equipamentos,Sistemas de água para pastejo rotativo,Levar água a todos os piquetes,planejado,,infraestrutura/agua-pastejo-rotativo
-3,"Gestão, Economia e Sociedade",Economia e comercialização,"Custos, renda e venda da produção",planejado,,gestao/economia
-4,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Estresse térmico em sistemas pastoris,Reconhecer e reduzir o estresse por calor em animais a pasto,planejado,,bases-ecologicas/clima/estresse-termico
-4,Bases Ecológicas e Manejo da Paisagem > Solo,Compactação sob pastejo,"Causas, sinais e manejo da compactação em áreas pastejadas",planejado,,bases-ecologicas/solo/compactacao
-4,Bases Ecológicas e Manejo da Paisagem > Água,Manejo de bacias hidrográficas,Planejar a propriedade dentro da bacia hidrográfica,planejado,,bases-ecologicas/agua/bacias-hidrograficas
-4,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Manejo da sombra,Planejar e manejar a sombra para pasto e animais,planejado,,bases-ecologicas/silvipastoris/manejo-sombra
-4,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Gramíneas temperadas,Principais gramíneas de clima temperado e seu manejo,planejado,,bases-ecologicas/pastagens/gramineas-temperadas
-4,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio adaptativo multipiquetes,Ajustar o pastoreio às condições com vários piquetes,planejado,,bases-ecologicas/pastoreio/pastoreio-adaptativo
-4,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Ressemeadura de pastagens degradadas,Ressemear pastagens degradadas,planejado,,bases-ecologicas/restauracao/ressemeadura
-4,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Raças e recursos genéticos,Raças e cruzamentos para leite a pasto,planejado,,producao/bovinocultura-leite/fundamentos-da-area/racas
-4,Infraestrutura e Equipamentos,Bebedouros de baixo custo,Construir bebedouros com materiais acessíveis,planejado,,infraestrutura/bebedouros-baixo-custo
-4,"Gestão, Economia e Sociedade",Cadeias curtas e mercados diferenciados,Vender direto e em mercados diferenciados,planejado,,gestao/cadeias-curtas
-5,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Geadas e frio: proteção,Proteger animais e pastagens de geadas e do frio,planejado,,bases-ecologicas/clima/geadas-frio
-5,Bases Ecológicas e Manejo da Paisagem > Solo,"Biologia do solo (bactérias, fungos, minhocas)",Os organismos do solo e o que fazem,planejado,,bases-ecologicas/solo/biologia-do-solo
-5,Bases Ecológicas e Manejo da Paisagem > Água,Matas ciliares e zonas ripárias,Proteger e recuperar a vegetação na beira da água,planejado,,bases-ecologicas/agua/matas-ciliares
-5,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Árvores forrageiras e arbustos,Árvores e arbustos como alimento para o rebanho,planejado,,bases-ecologicas/silvipastoris/arvores-forrageiras
-5,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Leguminosas forrageiras,Introduzir e manter leguminosas na pastagem,planejado,,bases-ecologicas/pastagens/leguminosas
-5,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Cálculo de taxa de lotação,Calcular quantos animais a área sustenta,planejado,,bases-ecologicas/pastoreio/taxa-lotacao
-5,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Redução da compactação,Opções para aliviar a compactação do solo,planejado,,bases-ecologicas/restauracao/reducao-compactacao
-5,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Anatomia e fisiologia geral,Noções de anatomia e fisiologia de bovinos de leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/anatomia-fisiologia
-5,Infraestrutura e Equipamentos,Estruturas de sombra,Estruturas fixas e móveis de sombra,planejado,,infraestrutura/estruturas-sombra
-5,"Gestão, Economia e Sociedade","Políticas públicas, crédito e PRONAF",Programas públicos e crédito para a produção familiar,planejado,,gestao/politicas-publicas
-6,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Ventos: erosão e conforto,"Efeitos do vento no solo e nos animais, e formas de proteção",planejado,,bases-ecologicas/clima/ventos
-6,Bases Ecológicas e Manejo da Paisagem > Solo,Infiltração de água no solo,Como a água entra no solo e como medir a infiltração,planejado,,bases-ecologicas/solo/infiltracao
-6,Bases Ecológicas e Manejo da Paisagem > Água,Irrigação de pastagens,Quando e como irrigar pastagens,planejado,,bases-ecologicas/agua/irrigacao
-6,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Produção de madeira integrada,Combinar produção de madeira e pastejo,planejado,,bases-ecologicas/silvipastoris/madeira
-6,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Qualidade da forragem,Avaliar a qualidade da forragem e o que a altera,planejado,,bases-ecologicas/pastagens/qualidade-forragem
-6,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Período de descanso e ocupação,Definir tempos de descanso e de ocupação,planejado,,bases-ecologicas/pastoreio/descanso-ocupacao
-6,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Reconstrução da matéria orgânica do solo,Recuperar a matéria orgânica de solos degradados,planejado,,bases-ecologicas/restauracao/materia-organica
-6,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Anatomia e fisiologia digestiva,Como funciona a digestão dos ruminantes,planejado,,producao/bovinocultura-leite/fundamentos-da-area/fisiologia-digestiva
-6,Infraestrutura e Equipamentos,Corredores de manejo,Planejar corredores para animais e pessoas,planejado,,infraestrutura/corredores
-6,"Gestão, Economia e Sociedade","Educação, extensão rural e socialização do conhecimento",Aprender e ensinar com produtores e comunidades,planejado,,gestao/extensao
-7,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Microclima e gestão,Como a paisagem e as árvores mudam o clima perto do solo,planejado,,bases-ecologicas/clima/microclima
-7,Bases Ecológicas e Manejo da Paisagem > Solo,"pH, calagem e gessagem",Acidez do solo e uso de calcário e gesso,planejado,,bases-ecologicas/solo/ph-calagem-gessagem
-7,Bases Ecológicas e Manejo da Paisagem > Água,Manejo de áreas úmidas,Usar e conservar áreas úmidas na propriedade,planejado,,bases-ecologicas/agua/areas-umidas
-7,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Frutíferas em pastagens,Integrar frutíferas e animais,planejado,,bases-ecologicas/silvipastoris/frutiferas
-7,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Produtividade da pastagem,Estimar a produção de forragem,planejado,,bases-ecologicas/pastagens/produtividade
-7,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Divisão de piquetes,"Planejar número, tamanho e desenho dos piquetes",planejado,,bases-ecologicas/pastoreio/divisao-piquetes
-7,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Integração de espécies nativas,Usar espécies nativas na recuperação,planejado,,bases-ecologicas/restauracao/especies-nativas
-7,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Planejamento e decisão,Planejar e tomar decisões na atividade leiteira,planejado,,producao/bovinocultura-leite/fundamentos-da-area/planejamento
-7,Infraestrutura e Equipamentos,Sala de ordenha e curral de espera,Projetar a sala de ordenha e o curral de espera,planejado,,infraestrutura/sala-ordenha
-7,"Gestão, Economia e Sociedade",Transição agroecológica e sucessão familiar,Fazer a transição agroecológica e preparar a sucessão,planejado,,gestao/transicao
-8,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,NDVI e ferramentas de monitoramento,Acompanhar a pastagem com imagens de satélite e NDVI,planejado,,bases-ecologicas/clima/ndvi-monitoramento
-8,Bases Ecológicas e Manejo da Paisagem > Solo,Ciclagem de nutrientes,"O caminho dos nutrientes entre solo, planta e animal",planejado,,bases-ecologicas/solo/ciclagem-nutrientes
-8,Bases Ecológicas e Manejo da Paisagem > Água,Captação de água da chuva,Captar e armazenar água da chuva,planejado,,bases-ecologicas/agua/captacao-chuva
-8,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Cercas vivas,Implantar e manejar cercas vivas,planejado,,bases-ecologicas/silvipastoris/cercas-vivas
-8,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Vazios forrageiros,Prever e cobrir os períodos de falta de pasto,planejado,,bases-ecologicas/pastagens/vazios-forrageiros
-8,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Sinais de subpastoreio e superpastoreio,Reconhecer uso insuficiente e excessivo da pastagem,planejado,,bases-ecologicas/pastoreio/sinais-pastoreio
-8,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Manejo do fogo,"Riscos, prevenção e uso do fogo",planejado,,bases-ecologicas/restauracao/manejo-fogo
-8,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Manejo geral e rotinas,Organizar as rotinas diárias e sazonais,planejado,,producao/bovinocultura-leite/fundamentos-da-area/manejo-rotinas
-8,Infraestrutura e Equipamentos,Monitoramento remoto,Sensores e câmeras para acompanhar à distância,planejado,,infraestrutura/monitoramento-remoto
-8,"Gestão, Economia e Sociedade",Ciência cidadã e coprodução de conhecimento,Produzir conhecimento junto com quem está no campo,planejado,,gestao/ciencia-cidada
-9,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Adaptação às mudanças climáticas,Opções para adaptar a propriedade a um clima que muda,planejado,,bases-ecologicas/clima/mudancas-climaticas
-9,Bases Ecológicas e Manejo da Paisagem > Solo,Distribuição de fezes e urina,Como o rebanho distribui fezes e urina na pastagem e como manejar isso,planejado,,bases-ecologicas/solo/fezes-urina
-9,Bases Ecológicas e Manejo da Paisagem > Água,Sistemas de água por gravidade,Levar água aos piquetes por gravidade,planejado,,bases-ecologicas/agua/sistemas-gravidade
-9,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Benefícios de carbono e biodiversidade,O que as árvores acrescentam em carbono e biodiversidade,planejado,,bases-ecologicas/silvipastoris/carbono-biodiversidade
-9,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Sobressemeadura e renovação,Renovar e sobressemear pastagens,planejado,,bases-ecologicas/pastagens/sobressemeadura
-9,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio diferido,Reservar pasto para períodos de escassez,planejado,,bases-ecologicas/pastoreio/pastoreio-diferido
-9,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Restauração de áreas ripárias,Recuperar a vegetação na beira de rios e nascentes,planejado,,bases-ecologicas/restauracao/areas-riparias
-9,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,"Saúde, sanidade e distúrbios nutricionais","Principais problemas de saúde e de nutrição, em visão geral",planejado,,producao/bovinocultura-leite/fundamentos-da-area/saude-disturbios
-9,Infraestrutura e Equipamentos,Equipamentos de avaliação de solo,Equipamentos simples para avaliar o solo,planejado,,infraestrutura/equipamentos-solo
-10,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Pegada de carbono da produção animal,O que entra na conta de carbono da produção e como ler o resultado,planejado,,bases-ecologicas/clima/pegada-carbono
-10,Bases Ecológicas e Manejo da Paisagem > Solo,Amostragem e interpretação de análise de solo,Coletar amostras e ler o laudo de análise,planejado,,bases-ecologicas/solo/analise-de-solo
-10,Bases Ecológicas e Manejo da Paisagem > Água,Água em sistemas silvipastoris,"Relação entre árvores, água e pastagem",planejado,,bases-ecologicas/agua/agua-silvipastoril
-10,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Comportamento animal em sistemas silvipastoris,Como os animais usam a área e a sombra,planejado,,bases-ecologicas/silvipastoris/comportamento-animal
-10,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Plantas indicadoras,O que plantas espontâneas podem indicar sobre a área,planejado,,bases-ecologicas/pastagens/plantas-indicadoras
-10,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio mob e em faixa diária,Pastoreio de alta densidade e faixas diárias,planejado,,bases-ecologicas/pastoreio/mob-faixa
-10,Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Monitoramento da recuperação,Indicadores para acompanhar a recuperação,planejado,,bases-ecologicas/restauracao/monitoramento
-10,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Indicadores de eficiência e produtividade,Indicadores para acompanhar o desempenho do sistema,planejado,,producao/bovinocultura-leite/fundamentos-da-area/indicadores
-10,Infraestrutura e Equipamentos,Carrinho de ordenha móvel,Montar um carrinho de ordenha móvel,planejado,,infraestrutura/carrinho-ordenha
-11,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,"Gases de efeito estufa (metano, N₂O)",Fontes de metano e óxido nitroso na pecuária e opções de mitigação,planejado,,bases-ecologicas/clima/gases-efeito-estufa
-11,Bases Ecológicas e Manejo da Paisagem > Solo,Compostagem para fertilidade,Fazer e usar composto na propriedade,planejado,,bases-ecologicas/solo/compostagem
-11,Bases Ecológicas e Manejo da Paisagem > Água,Reuso e conservação de água,Reaproveitar e economizar água na propriedade,planejado,,bases-ecologicas/agua/reuso-conservacao
-11,Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Planejamento de densidade arbórea,Definir número e arranjo de árvores por área,planejado,,bases-ecologicas/silvipastoris/densidade-arborea
-11,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,"Conservação de forragem (feno, silagem, pré-secado)","Fazer feno, silagem e pré-secado",planejado,,bases-ecologicas/pastagens/conservacao-forragem
-11,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Integração lavoura-pecuária,Combinar lavouras e animais na mesma área,planejado,,bases-ecologicas/pastoreio/ilp
-11,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Qualidade do produto,O que define a qualidade do leite e de seus derivados,planejado,,producao/bovinocultura-leite/fundamentos-da-area/qualidade-produto
-11,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Coleiras com GPS para cada vaca,Localizar cada vaca com coleiras de GPS,planejado,,infraestrutura/tecnologias-pastoreio/coleiras-gps
-12,Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Ferramentas meteorológicas gratuitas,Onde encontrar e como usar dados meteorológicos gratuitos,planejado,,bases-ecologicas/clima/ferramentas-meteorologicas
-12,Bases Ecológicas e Manejo da Paisagem > Solo,Biofertilizantes e inoculantes,"Tipos, preparo e uso de biofertilizantes e inoculantes",planejado,,bases-ecologicas/solo/biofertilizantes
-12,Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Planejamento forrageiro anual,Planejar a oferta e a demanda de forragem no ano,planejado,,bases-ecologicas/pastagens/planejamento-forrageiro
-12,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Calendário de pastoreio anual,Organizar o pastoreio ao longo do ano,planejado,,bases-ecologicas/pastoreio/calendario
-12,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Comercialização e políticas públicas,Canais de venda e políticas para o leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/comercializacao
-12,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Torre de transmissão da localização,Receber e transmitir a localização do rebanho,planejado,,infraestrutura/tecnologias-pastoreio/torre-transmissao
-13,Bases Ecológicas e Manejo da Paisagem > Solo,Redução de insumos externos,Caminhos para depender menos de insumos comprados,planejado,,bases-ecologicas/solo/insumos-externos
-13,Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Suplementação em pastoreio,Quando e como suplementar animais a pasto,planejado,,bases-ecologicas/pastoreio/suplementacao
-13,Áreas de Produção > Bovinocultura de Leite a Pasto > Fundamentos da Área,Formação e gestão de pessoas,Formar equipes e organizar o trabalho,planejado,,producao/bovinocultura-leite/fundamentos-da-area/gestao-pessoas
-13,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Porteiras automáticas,Abrir e fechar porteiras de forma automática,planejado,,infraestrutura/tecnologias-pastoreio/porteiras-automaticas
-14,Bases Ecológicas e Manejo da Paisagem > Solo,Sequestro de carbono no solo,O que se sabe sobre guardar carbono em solos de pastagem,planejado,,bases-ecologicas/solo/sequestro-carbono
-14,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,"Colostro: importância, qualidade e manejo","Importância, avaliação, fornecimento e conservação do colostro",rascunho,,producao/bovinocultura-leite/bezerras/colostro
-14,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Sinal sonoro para a troca de piquete,Treinar o rebanho a trocar de piquete com som,planejado,,infraestrutura/tecnologias-pastoreio/sinal-sonoro
-15,Bases Ecológicas e Manejo da Paisagem > Solo,Minhocas como indicadoras,Usar minhocas para avaliar o solo,planejado,,bases-ecologicas/solo/minhocas-indicadoras
-15,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Alimentação: do leite à dieta sólida,Fornecer leite e introduzir alimentos sólidos,planejado,,producao/bovinocultura-leite/bezerras/alimentacao
-15,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Bebedouro central automático para quatro piquetes,Um bebedouro automático para quatro piquetes,planejado,,infraestrutura/tecnologias-pastoreio/bebedouro-central
-16,Bases Ecológicas e Manejo da Paisagem > Solo,Degradação do solo: identificação e recuperação,Reconhecer a degradação do solo e escolher como recuperar,planejado,,bases-ecologicas/solo/degradacao-do-solo
-16,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Alojamento: sistemas e conforto,Comparar tipos de alojamento e o conforto que oferecem,planejado,,producao/bovinocultura-leite/bezerras/alojamento
-16,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Esvaziamento automático de bebedouros,Esvaziar bebedouros de forma automática,planejado,,infraestrutura/tecnologias-pastoreio/esvaziamento-bebedouros
-17,Bases Ecológicas e Manejo da Paisagem > Solo,Avaliação visual do solo,"Avaliar o solo a campo, sem laboratório",planejado,,bases-ecologicas/solo/avaliacao-visual
-17,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Acesso a pasto,Dar acesso a pasto às bezerras: quando e como,planejado,,producao/bovinocultura-leite/bezerras/acesso-pasto
-17,Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Avaliação da pastagem por drone de voo baixo,Avaliar a pastagem com drone em voo baixo,planejado,,infraestrutura/tecnologias-pastoreio/drone-monitoramento
-18,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Separação vaca-bezerra,Opções de contato ou separação entre vaca e bezerra,planejado,,producao/bovinocultura-leite/bezerras/vaca-bezerra
-19,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Doenças comuns e prevenção,Reconhecer e prevenir as doenças mais comuns,planejado,,producao/bovinocultura-leite/bezerras/doencas
-20,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Controle da dor,Avaliar e controlar a dor em procedimentos,planejado,,producao/bovinocultura-leite/bezerras/dor
-21,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Higiene e biossegurança,Higiene e barreiras contra a entrada de doenças,planejado,,producao/bovinocultura-leite/bezerras/higiene
-22,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Cama e conforto,Tipos e manejo da cama,planejado,,producao/bovinocultura-leite/bezerras/cama
-23,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Enriquecimento ambiental,"Objetos, contato e ambiente que enriquecem a vida da bezerra",planejado,,producao/bovinocultura-leite/bezerras/enriquecimento
-24,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Registro e monitoramento,O que registrar e como acompanhar as bezerras,planejado,,producao/bovinocultura-leite/bezerras/registros
-25,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Estratégias de desmame,Comparar métodos de desmame,planejado,,producao/bovinocultura-leite/bezerras/desmame
-26,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Cruzamento leite-corte,Uso de touros de corte em rebanhos leiteiros e destino das crias,planejado,,producao/bovinocultura-leite/bezerras/cruzamento-leite-corte
-27,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Manejo pós-desmame,Cuidados depois do desmame,planejado,,producao/bovinocultura-leite/bezerras/pos-desmame
-28,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Manejo em grupo,Criar bezerras em grupo: formação e manejo,planejado,,producao/bovinocultura-leite/bezerras/grupo
-29,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Cuidados neonatais,Cuidados nas primeiras horas e dias de vida,planejado,,producao/bovinocultura-leite/bezerras/cuidados-neonatais
-30,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Descorna e mochação,"Métodos, momento e cuidados na descorna e na mochação",planejado,,producao/bovinocultura-leite/bezerras/descorna
-31,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Transporte de bezerras,Preparar e transportar bezerras,planejado,,producao/bovinocultura-leite/bezerras/transporte
-32,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Estresse térmico,Reconhecer e reduzir o estresse por calor e frio,planejado,,producao/bovinocultura-leite/bezerras/estresse-termico
-33,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Interação humano-animal,Como o trato das pessoas se relaciona com o comportamento das bezerras,planejado,,producao/bovinocultura-leite/bezerras/interacao-humano-animal
-34,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Indicadores comportamentais,Comportamentos que ajudam a avaliar o bem-estar,planejado,,producao/bovinocultura-leite/bezerras/indicadores-comportamentais
-35,Áreas de Produção > Bovinocultura de Leite a Pasto > Bezerras,Crescimento e desenvolvimento,Medir e acompanhar o crescimento,planejado,,producao/bovinocultura-leite/bezerras/crescimento
-36,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Metas de crescimento e idade ao primeiro parto,Definir metas de crescimento até o primeiro parto,planejado,,producao/bovinocultura-leite/novilhas/metas-crescimento
-37,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Alimentação de novilhas,Alimentar novilhas a pasto,planejado,,producao/bovinocultura-leite/novilhas/alimentacao
-38,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Manejo sanitário,Plano sanitário da recria,planejado,,producao/bovinocultura-leite/novilhas/sanidade
-39,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Comportamento e bem-estar,Comportamento e bem-estar de novilhas,planejado,,producao/bovinocultura-leite/novilhas/comportamento
-40,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Seleção para reposição,Escolher novilhas para reposição,planejado,,producao/bovinocultura-leite/novilhas/selecao
-41,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Integração ao rebanho adulto,Introduzir novilhas no rebanho adulto,planejado,,producao/bovinocultura-leite/novilhas/integracao-rebanho
-42,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Monitoramento de condição corporal,Avaliar a condição corporal na recria,planejado,,producao/bovinocultura-leite/novilhas/condicao-corporal
-43,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Redução da idade ao primeiro parto,Quando e como antecipar o primeiro parto,planejado,,producao/bovinocultura-leite/novilhas/idade-primeiro-parto
-44,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Pastoreio específico,Manejo do pastoreio para novilhas,planejado,,producao/bovinocultura-leite/novilhas/pastoreio
-45,Áreas de Produção > Bovinocultura de Leite a Pasto > Novilhas,Manejo reprodutivo,Preparar e conduzir a reprodução das novilhas,planejado,,producao/bovinocultura-leite/novilhas/manejo-reprodutivo
-46,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Bem-estar e comportamento,Avaliar e promover o bem-estar das vacas,planejado,,producao/bovinocultura-leite/vacas-adultas/bem-estar
-47,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Saúde: doenças metabólicas e infecciosas,Principais doenças e sua prevenção,planejado,,producao/bovinocultura-leite/vacas-adultas/saude
-48,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Nutrição da vaca em lactação,Alimentar a vaca em cada fase da lactação,planejado,,producao/bovinocultura-leite/vacas-adultas/nutricao-lactacao
-49,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Manejo de vacas em lactação,Organizar o manejo do lote em lactação,planejado,,producao/bovinocultura-leite/vacas-adultas/manejo-lactacao
-50,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Conforto térmico e sombreamento,Sombra e outras formas de conforto térmico,planejado,,producao/bovinocultura-leite/vacas-adultas/conforto-termico
-51,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Longevidade e descarte voluntário,Vida produtiva da vaca e decisões de descarte,planejado,,producao/bovinocultura-leite/vacas-adultas/longevidade-descarte
-52,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Monitoramento de condição corporal,Avaliar a condição corporal ao longo do ciclo,planejado,,producao/bovinocultura-leite/vacas-adultas/condicao-corporal
-53,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Período seco: importância e duração,Função e duração do período seco,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/periodo-seco
-54,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Nutrição da vaca seca,Alimentar a vaca seca,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/nutricao
-55,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Manejo de transição,Cuidados nas semanas em torno do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/transicao
-56,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Preparação para o parto,Preparar a vaca e o local do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/preparacao-parto
-57,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Monitoramento do parto,Acompanhar o parto e saber quando intervir,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/monitoramento-parto
-58,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Programação fetal,Como as condições da gestação se relacionam com a vida da cria,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/programacao-fetal
-59,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Cuidados pós-parto,Cuidados com a vaca depois do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/pos-parto
-60,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Transtornos metabólicos,Reconhecer e prevenir transtornos metabólicos,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/transtornos-metabolicos
-61,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Retenção de placenta,"Causas, prevenção e conduta na retenção de placenta",planejado,,producao/bovinocultura-leite/vaca-prenha-seca/retencao-placenta
-62,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Reinício da lactação,Começar bem a nova lactação,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/reinicio-lactacao
-63,Áreas de Produção > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Manejo da vaca recém-parida,Acompanhar a vaca nos primeiros dias depois do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/recem-parida
-64,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Papel do touro no sistema,Funções do touro no rebanho leiteiro a pasto,planejado,,producao/bovinocultura-leite/touro/papel
-65,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Seleção e avaliação genética,Escolher touros e ler avaliações genéticas,planejado,,producao/bovinocultura-leite/touro/selecao-genetica
-66,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Comportamento e bem-estar,"Comportamento, bem-estar e segurança no trato com touros",planejado,,producao/bovinocultura-leite/touro/comportamento
-67,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Nutrição e condição corporal,Alimentação e condição corporal do touro,planejado,,producao/bovinocultura-leite/touro/nutricao
-68,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Saúde e manejo sanitário,Plano sanitário do touro,planejado,,producao/bovinocultura-leite/touro/saude
-69,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Instalações e manejo,Instalações e manejo seguro,planejado,,producao/bovinocultura-leite/touro/instalacoes
-70,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,"Manejo reprodutivo (libido, estação de monta)","Libido, estação de monta e relação touro:vaca",planejado,,producao/bovinocultura-leite/touro/manejo-reprodutivo
-71,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Avaliação andrológica,O exame andrológico e como ler o resultado,planejado,,producao/bovinocultura-leite/touro/andrologica
-72,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Coleta e processamento de sêmen,"Coletar, avaliar e processar sêmen",planejado,,producao/bovinocultura-leite/touro/semen
-73,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Touro de repasse,Uso do touro de repasse após a inseminação,planejado,,producao/bovinocultura-leite/touro/repasse
-74,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Integração ao rebanho,Introduzir o touro no rebanho,planejado,,producao/bovinocultura-leite/touro/integracao-rebanho
-75,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Touro em sistemas silvipastoris,Manejo do touro em áreas com árvores,planejado,,producao/bovinocultura-leite/touro/silvipastoril
-76,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Descarte e longevidade,Critérios de descarte e vida útil,planejado,,producao/bovinocultura-leite/touro/descarte
-77,Áreas de Produção > Bovinocultura de Leite a Pasto > Touro,Registro genealógico,Registro genealógico e documentação,planejado,,producao/bovinocultura-leite/touro/registro
-78,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Boas práticas de ordenha,"As boas práticas da ordenha, do preparo à limpeza",planejado,,producao/bovinocultura-leite/ordenha/boas-praticas
-79,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Preparação do úbere e higiene,Preparar e higienizar o úbere e os tetos,planejado,,producao/bovinocultura-leite/ordenha/preparacao-ubere
-80,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Rotina de ordenha,Organizar a sequência e os horários da ordenha,planejado,,producao/bovinocultura-leite/ordenha/rotina
-81,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Equipamentos de ordenha,"Escolher, usar e manter os equipamentos",planejado,,producao/bovinocultura-leite/ordenha/equipamentos
-82,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,"Qualidade do leite (CCS, CBT)",Entender e melhorar CCS e CBT,planejado,,producao/bovinocultura-leite/ordenha/qualidade-leite
-83,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Mastite: prevenção e controle,"Reconhecer, prevenir e controlar a mastite",planejado,,producao/bovinocultura-leite/ordenha/mastite
-84,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Ordenha em sistemas a pasto,Ordenhar perto do pasto e em estruturas móveis,planejado,,producao/bovinocultura-leite/ordenha/ordenha-a-pasto
-85,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Bem-estar na ordenha,Bem-estar da vaca e do ordenhador,planejado,,producao/bovinocultura-leite/ordenha/bem-estar
-86,Áreas de Produção > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Manejo de primíparas na ordenha,Acostumar e conduzir primíparas na ordenha,planejado,,producao/bovinocultura-leite/ordenha/primiparas
+﻿Seção,Guia,Descrição,Situação,Vídeo,Endereço,Order
+Fundamentos,O que é agroecologia?,"O que o termo significa como ciência, prática e movimento",publicado,,fundamentos/o-que-e-agroecologia,1
+Fundamentos,Princípios da criação animal agroecológica,Os princípios que orientam a criação animal no portal,publicado,,fundamentos/principios,1
+Fundamentos,Pensamento sistêmico e ciclos de nutrientes,Ver a propriedade como sistema e acompanhar os nutrientes dentro dela,publicado,,fundamentos/pensamento-sistemico,1
+Fundamentos,Ética e bem-estar animal,Conceitos de bem-estar e as questões éticas da criação animal,publicado,,fundamentos/etica-bem-estar,1
+Fundamentos,Soberania alimentar e produção local,"Relação entre criação animal, soberania alimentar e mercados locais",publicado,,fundamentos/soberania-alimentar,1
+Fundamentos,Definição de termos,,publicado,,fundamentos/definicao-de-termos,
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Compreendendo o clima local para planejamento,Levantar e interpretar os dados de clima da região para planejar,planejado,,bases-ecologicas/clima/clima-local,1
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Padrões de chuva e produtividade,Como a distribuição da chuva se relaciona com a produção de pasto,planejado,,bases-ecologicas/clima/chuva-produtividade,2
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Manejo de seca,Preparar o rebanho e a pastagem para a falta de chuva,planejado,,bases-ecologicas/clima/manejo-seca,3
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Estresse térmico em sistemas pastoris,Reconhecer e reduzir o estresse por calor em animais a pasto,planejado,,bases-ecologicas/clima/estresse-termico,4
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Geadas e frio: proteção,Proteger animais e pastagens de geadas e do frio,planejado,,bases-ecologicas/clima/geadas-frio,5
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Ventos: erosão e conforto,"Efeitos do vento no solo e nos animais, e formas de proteção",planejado,,bases-ecologicas/clima/ventos,6
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Microclima e gestão,Como a paisagem e as árvores mudam o clima perto do solo,planejado,,bases-ecologicas/clima/microclima,7
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,NDVI e ferramentas de monitoramento,Acompanhar a pastagem com imagens de satélite e NDVI,planejado,,bases-ecologicas/clima/ndvi-monitoramento,8
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Adaptação às mudanças climáticas,Opções para adaptar a propriedade a um clima que muda,planejado,,bases-ecologicas/clima/mudancas-climaticas,9
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Pegada de carbono da criação animal,O que entra na conta de carbono da produção e como ler o resultado,planejado,,bases-ecologicas/clima/pegada-carbono,10
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,"Gases de efeito estufa (metano, N₂O)",Fontes de metano e óxido nitroso na pecuária e opções de mitigação,planejado,,bases-ecologicas/clima/gases-efeito-estufa,11
+Bases Ecológicas e Manejo da Paisagem > Clima e Ambiente,Ferramentas meteorológicas gratuitas,Onde encontrar e como usar dados meteorológicos gratuitos,planejado,,bases-ecologicas/clima/ferramentas-meteorologicas,12
+Bases Ecológicas e Manejo da Paisagem > Solo,"Conhecendo o solo: textura, estrutura e biologia","Reconhecer textura, estrutura e vida do solo",planejado,,bases-ecologicas/solo/conhecendo-o-solo,1
+Bases Ecológicas e Manejo da Paisagem > Solo,Saúde do solo,O que é saúde do solo e como avaliá-la,planejado,,bases-ecologicas/solo/saude-do-solo,2
+Bases Ecológicas e Manejo da Paisagem > Solo,Matéria orgânica do solo,"Papel, manutenção e aumento da matéria orgânica",planejado,,bases-ecologicas/solo/materia-organica,3
+Bases Ecológicas e Manejo da Paisagem > Solo,Compactação sob pastoreio,"Causas, sinais e manejo da compactação em áreas pastoreadas",planejado,,bases-ecologicas/solo/compactacao,4
+Bases Ecológicas e Manejo da Paisagem > Solo,"Biologia do solo (bactérias, fungos, minhocas)",Os organismos do solo e o que fazem,planejado,,bases-ecologicas/solo/biologia-do-solo,5
+Bases Ecológicas e Manejo da Paisagem > Solo,Infiltração de água no solo,Como a água entra no solo e como medir a infiltração,planejado,,bases-ecologicas/solo/infiltracao,6
+Bases Ecológicas e Manejo da Paisagem > Solo,"pH, calagem e gessagem",Acidez do solo e uso de calcário e gesso,planejado,,bases-ecologicas/solo/ph-calagem-gessagem,7
+Bases Ecológicas e Manejo da Paisagem > Solo,Ciclagem de nutrientes,"O caminho dos nutrientes entre solo, planta e animal",planejado,,bases-ecologicas/solo/ciclagem-nutrientes,8
+Bases Ecológicas e Manejo da Paisagem > Solo,Distribuição de fezes e urina,Como o rebanho distribui fezes e urina na pastagem e como manejar isso,planejado,,bases-ecologicas/solo/fezes-urina,9
+Bases Ecológicas e Manejo da Paisagem > Solo,Amostragem e interpretação de análise de solo,Coletar amostras e ler o laudo de análise,planejado,,bases-ecologicas/solo/analise-de-solo,10
+Bases Ecológicas e Manejo da Paisagem > Solo,Compostagem para fertilidade,Fazer e usar composto na propriedade,planejado,,bases-ecologicas/solo/compostagem,11
+Bases Ecológicas e Manejo da Paisagem > Solo,Biofertilizantes e inoculantes,"Tipos, preparo e uso de biofertilizantes e inoculantes",planejado,,bases-ecologicas/solo/biofertilizantes,12
+Bases Ecológicas e Manejo da Paisagem > Solo,Redução de insumos externos,Caminhos para depender menos de insumos comprados,planejado,,bases-ecologicas/solo/insumos-externos,13
+Bases Ecológicas e Manejo da Paisagem > Solo,Sequestro de carbono no solo,O que se sabe sobre guardar carbono em solos de pastagem,planejado,,bases-ecologicas/solo/sequestro-carbono,14
+Bases Ecológicas e Manejo da Paisagem > Solo,Minhocas como indicadoras,Usar minhocas para avaliar o solo,planejado,,bases-ecologicas/solo/minhocas-indicadoras,15
+Bases Ecológicas e Manejo da Paisagem > Solo,Degradação do solo: identificação e recuperação,Reconhecer a degradação do solo e escolher como recuperar,planejado,,bases-ecologicas/solo/degradacao-do-solo,16
+Bases Ecológicas e Manejo da Paisagem > Solo,Avaliação visual do solo,"Avaliar o solo a campo, sem laboratório",planejado,,bases-ecologicas/solo/avaliacao-visual,17
+Bases Ecológicas e Manejo da Paisagem > Água,Exigências hídricas dos animais,Quanta água cada categoria precisa e o que muda essa necessidade,planejado,,bases-ecologicas/agua/exigencias-hidricas,1
+Bases Ecológicas e Manejo da Paisagem > Água,Desenho e posicionamento de bebedouros,Dimensionar e posicionar bebedouros nos piquetes,planejado,,bases-ecologicas/agua/bebedouros,2
+Bases Ecológicas e Manejo da Paisagem > Água,Qualidade da água: testes e tratamento,Testar e tratar a água dos animais,planejado,,bases-ecologicas/agua/qualidade-da-agua,3
+Bases Ecológicas e Manejo da Paisagem > Água,Manejo de bacias hidrográficas,Planejar a propriedade dentro da bacia hidrográfica,planejado,,bases-ecologicas/agua/bacias-hidrograficas,4
+Bases Ecológicas e Manejo da Paisagem > Água,Matas ciliares e zonas ripárias,Proteger e recuperar a vegetação na beira da água,planejado,,bases-ecologicas/agua/matas-ciliares,5
+Bases Ecológicas e Manejo da Paisagem > Água,Irrigação de pastagens,Quando e como irrigar pastagens,planejado,,bases-ecologicas/agua/irrigacao,6
+Bases Ecológicas e Manejo da Paisagem > Água,Manejo de áreas úmidas,Usar e conservar áreas úmidas na propriedade,planejado,,bases-ecologicas/agua/areas-umidas,7
+Bases Ecológicas e Manejo da Paisagem > Água,Captação de água da chuva,Captar e armazenar água da chuva,planejado,,bases-ecologicas/agua/captacao-chuva,8
+Bases Ecológicas e Manejo da Paisagem > Água,Sistemas de água por gravidade,Levar água aos piquetes por gravidade,planejado,,bases-ecologicas/agua/sistemas-gravidade,9
+Bases Ecológicas e Manejo da Paisagem > Água,Água em sistemas silvipastoris,"Relação entre árvores, água e pastagem",planejado,,bases-ecologicas/agua/agua-silvipastoril,10
+Bases Ecológicas e Manejo da Paisagem > Água,Reuso e conservação de água,Reaproveitar e economizar água na propriedade,planejado,,bases-ecologicas/agua/reuso-conservacao,11
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Introdução aos sistemas silvipastoris,O que são sistemas silvipastoris e os tipos de arranjo,planejado,,bases-ecologicas/silvipastoris/introducao,1
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Seleção de espécies arbóreas,Critérios para escolher espécies de árvores,planejado,,bases-ecologicas/silvipastoris/selecao-especies,2
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Estabelecimento de árvores em pastagens,Plantar e proteger árvores em áreas com animais,planejado,,bases-ecologicas/silvipastoris/estabelecimento,3
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Manejo da sombra,Planejar e manejar a sombra para pasto e animais,planejado,,bases-ecologicas/silvipastoris/manejo-sombra,4
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Árvores forrageiras e arbustos,Árvores e arbustos como alimento para o rebanho,planejado,,bases-ecologicas/silvipastoris/arvores-forrageiras,5
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Produção de madeira integrada,Combinar produção de madeira e pastoreio,planejado,,bases-ecologicas/silvipastoris/madeira,6
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Frutíferas em pastagens,Integrar frutíferas e animais,planejado,,bases-ecologicas/silvipastoris/frutiferas,7
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Cercas vivas,Implantar e manejar cercas vivas,planejado,,bases-ecologicas/silvipastoris/cercas-vivas,8
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Benefícios de carbono e biodiversidade,O que as árvores acrescentam em carbono e biodiversidade,planejado,,bases-ecologicas/silvipastoris/carbono-biodiversidade,9
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Comportamento animal em sistemas silvipastoris,Como os animais usam a área e a sombra,planejado,,bases-ecologicas/silvipastoris/comportamento-animal,10
+Bases Ecológicas e Manejo da Paisagem > Árvores e Sistemas Silvipastoris,Planejamento de densidade arbórea,Definir número e arranjo de árvores por área,planejado,,bases-ecologicas/silvipastoris/densidade-arborea,11
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Identificação e seleção de espécies forrageiras,Reconhecer e escolher forrageiras para cada condição,planejado,,bases-ecologicas/pastagens/especies-forrageiras,1
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Pastagens polifíticas,Montar e manejar pastagens com várias espécies,planejado,,bases-ecologicas/pastagens/pastagens-polifiticas,2
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Gramíneas tropicais,Principais gramíneas tropicais e seu manejo,planejado,,bases-ecologicas/pastagens/gramineas-tropicais,3
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Gramíneas temperadas,Principais gramíneas de clima temperado e seu manejo,planejado,,bases-ecologicas/pastagens/gramineas-temperadas,4
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Leguminosas forrageiras,Introduzir e manter leguminosas na pastagem,planejado,,bases-ecologicas/pastagens/leguminosas,5
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Qualidade da forragem,Avaliar a qualidade da forragem e o que a altera,planejado,,bases-ecologicas/pastagens/qualidade-forragem,6
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Produtividade da pastagem,Estimar a produção de forragem,planejado,,bases-ecologicas/pastagens/produtividade,7
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Vazios forrageiros,Prever e cobrir os períodos de falta de pasto,planejado,,bases-ecologicas/pastagens/vazios-forrageiros,8
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Sobressemeadura e renovação,Renovar e sobressemear pastagens,planejado,,bases-ecologicas/pastagens/sobressemeadura,9
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Plantas indicadoras,O que plantas espontâneas podem indicar sobre a área,planejado,,bases-ecologicas/pastagens/plantas-indicadoras,10
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,"Conservação de forragem (feno, silagem, pré-secado)","Fazer feno, silagem e pré-secado",planejado,,bases-ecologicas/pastagens/conservacao-forragem,11
+Bases Ecológicas e Manejo da Paisagem > Pastagens e Forragem,Planejamento forrageiro anual,Planejar a oferta e a demanda de forragem no ano,planejado,,bases-ecologicas/pastagens/planejamento-forrageiro,12
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Introdução ao manejo agroecológico de pastagens,Visão geral dos métodos de pastoreio e suas bases,planejado,,bases-ecologicas/pastoreio/introducao,1
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio contínuo: características e limitações,Como funciona o pastoreio contínuo e onde ele limita,planejado,,bases-ecologicas/pastoreio/pastoreio-continuo,2
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio Racional Voisin (PRV),Os fundamentos do PRV e sua aplicação,planejado,,bases-ecologicas/pastoreio/prv,3
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio adaptativo multipiquetes,Ajustar o pastoreio às condições com vários piquetes,planejado,,bases-ecologicas/pastoreio/pastoreio-adaptativo,4
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Cálculo de taxa de lotação,Calcular quantos animais a área sustenta,planejado,,bases-ecologicas/pastoreio/taxa-lotacao,5
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Período de descanso e ocupação,Definir tempos de descanso e de ocupação,planejado,,bases-ecologicas/pastoreio/descanso-ocupacao,6
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Divisão de piquetes,"Planejar número, tamanho e desenho dos piquetes",planejado,,bases-ecologicas/pastoreio/divisao-piquetes,7
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Sinais de subpastoreio e superpastoreio,Reconhecer uso insuficiente e excessivo da pastagem,planejado,,bases-ecologicas/pastoreio/sinais-pastoreio,8
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio diferido,Reservar pasto para períodos de escassez,planejado,,bases-ecologicas/pastoreio/pastoreio-diferido,9
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Pastoreio mob e em faixa diária,Pastoreio de alta densidade e faixas diárias,planejado,,bases-ecologicas/pastoreio/mob-faixa,10
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Integração lavoura-pecuária,Combinar lavouras e animais na mesma área,planejado,,bases-ecologicas/pastoreio/ilp,11
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Calendário de pastoreio anual,Organizar o pastoreio ao longo do ano,planejado,,bases-ecologicas/pastoreio/calendario,12
+Bases Ecológicas e Manejo da Paisagem > Manejo do Pastoreio,Suplementação em pastoreio,Quando e como suplementar animais a pasto,planejado,,bases-ecologicas/pastoreio/suplementacao,13
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Identificação de áreas degradadas,Reconhecer áreas degradadas na propriedade,planejado,,bases-ecologicas/restauracao/areas-degradadas,1
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Avaliação de risco de degradação,Avaliar o risco de uma área degradar,planejado,,bases-ecologicas/restauracao/risco-degradacao,2
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Caminhos de recuperação (ativo e passivo),Comparar a recuperação ativa e a passiva,planejado,,bases-ecologicas/restauracao/caminhos-recuperacao,3
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Ressemeadura de pastagens degradadas,Ressemear pastagens degradadas,planejado,,bases-ecologicas/restauracao/ressemeadura,4
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Redução da compactação,Opções para aliviar a compactação do solo,planejado,,bases-ecologicas/restauracao/reducao-compactacao,5
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Reconstrução da matéria orgânica do solo,Recuperar a matéria orgânica de solos degradados,planejado,,bases-ecologicas/restauracao/materia-organica,6
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Integração de espécies nativas,Usar espécies nativas na recuperação,planejado,,bases-ecologicas/restauracao/especies-nativas,7
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Manejo do fogo,"Riscos, prevenção e uso do fogo",planejado,,bases-ecologicas/restauracao/manejo-fogo,8
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Restauração de áreas ripárias,Recuperar a vegetação na beira de rios e nascentes,planejado,,bases-ecologicas/restauracao/areas-riparias,9
+Bases Ecológicas e Manejo da Paisagem > Restauração Ecológica,Monitoramento da recuperação,Indicadores para acompanhar a recuperação,planejado,,bases-ecologicas/restauracao/monitoramento,10
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Panorama geral,A produção de leite a pasto no Brasil em visão geral,planejado,,producao/bovinocultura-leite/fundamentos-da-area/panorama,1
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Sistemas de criação,Comparar os sistemas de criação de bovinos de leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/sistemas-criacao,2
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Ciclo de vida e fases produtivas,As fases da vida do animal e o que cada uma pede,planejado,,producao/bovinocultura-leite/fundamentos-da-area/ciclo-de-vida,3
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Raças e recursos genéticos,Raças e cruzamentos para leite a pasto,planejado,,producao/bovinocultura-leite/fundamentos-da-area/racas,4
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Anatomia e fisiologia geral,Noções de anatomia e fisiologia de bovinos de leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/anatomia-fisiologia,5
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Anatomia e fisiologia digestiva,Como funciona a digestão dos ruminantes,planejado,,producao/bovinocultura-leite/fundamentos-da-area/fisiologia-digestiva,6
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Planejamento e decisão,Planejar e tomar decisões na atividade leiteira,planejado,,producao/bovinocultura-leite/fundamentos-da-area/planejamento,7
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Manejo geral e rotinas,Organizar as rotinas diárias e sazonais,planejado,,producao/bovinocultura-leite/fundamentos-da-area/manejo-rotinas,8
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,"Saúde, sanidade e distúrbios nutricionais","Principais problemas de saúde e de nutrição, em visão geral",planejado,,producao/bovinocultura-leite/fundamentos-da-area/saude-disturbios,9
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Indicadores de eficiência e produtividade,Indicadores para acompanhar o desempenho do sistema,planejado,,producao/bovinocultura-leite/fundamentos-da-area/indicadores,10
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Qualidade do produto,O que define a qualidade do leite e de seus derivados,planejado,,producao/bovinocultura-leite/fundamentos-da-area/qualidade-produto,11
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Comercialização e políticas públicas,Canais de venda e políticas para o leite,planejado,,producao/bovinocultura-leite/fundamentos-da-area/comercializacao,12
+Criação de Animais > Bovinocultura de Leite a Pasto > Fundamentos da Área,Formação e gestão de pessoas,Formar equipes e organizar o trabalho,planejado,,producao/bovinocultura-leite/fundamentos-da-area/gestao-pessoas,13
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,"Colostro: importância, qualidade e manejo","Importância, avaliação, fornecimento e conservação do colostro",rascunho,,producao/bovinocultura-leite/bezerras/colostro,14
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Alimentação: do leite à dieta sólida,Fornecer leite e introduzir alimentos sólidos,planejado,,producao/bovinocultura-leite/bezerras/alimentacao,15
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Alojamento: sistemas e conforto,Comparar tipos de alojamento e o conforto que oferecem,planejado,,producao/bovinocultura-leite/bezerras/alojamento,16
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Acesso a pasto,Dar acesso a pasto às bezerras: quando e como,planejado,,producao/bovinocultura-leite/bezerras/acesso-pasto,17
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Separação vaca-bezerra,Opções de contato ou separação entre vaca e bezerra,planejado,,producao/bovinocultura-leite/bezerras/vaca-bezerra,18
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Doenças comuns e prevenção,Reconhecer e prevenir as doenças mais comuns,planejado,,producao/bovinocultura-leite/bezerras/doencas,19
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Controle da dor,Avaliar e controlar a dor em procedimentos,planejado,,producao/bovinocultura-leite/bezerras/dor,20
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Higiene e biossegurança,Higiene e barreiras contra a entrada de doenças,planejado,,producao/bovinocultura-leite/bezerras/higiene,21
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Cama e conforto,Tipos e manejo da cama,planejado,,producao/bovinocultura-leite/bezerras/cama,22
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Enriquecimento ambiental,"Objetos, contato e ambiente que enriquecem a vida da bezerra",planejado,,producao/bovinocultura-leite/bezerras/enriquecimento,23
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Registro e monitoramento,O que registrar e como acompanhar as bezerras,planejado,,producao/bovinocultura-leite/bezerras/registros,24
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Estratégias de desmame,Comparar métodos de desmame,planejado,,producao/bovinocultura-leite/bezerras/desmame,25
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Cruzamento leite-corte,Uso de touros de corte em rebanhos leiteiros e destino das crias,planejado,,producao/bovinocultura-leite/bezerras/cruzamento-leite-corte,26
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Manejo pós-desmame,Cuidados depois do desmame,planejado,,producao/bovinocultura-leite/bezerras/pos-desmame,27
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Manejo em grupo,Criar bezerras em grupo: formação e manejo,planejado,,producao/bovinocultura-leite/bezerras/grupo,28
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Cuidados neonatais,Cuidados nas primeiras horas e dias de vida,planejado,,producao/bovinocultura-leite/bezerras/cuidados-neonatais,29
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Descorna e mochação,"Métodos, momento e cuidados na descorna e na mochação",planejado,,producao/bovinocultura-leite/bezerras/descorna,30
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Transporte de bezerras,Preparar e transportar bezerras,planejado,,producao/bovinocultura-leite/bezerras/transporte,31
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Estresse térmico,Reconhecer e reduzir o estresse por calor e frio,planejado,,producao/bovinocultura-leite/bezerras/estresse-termico,32
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Interação humano-animal,Como o trato das pessoas se relaciona com o comportamento das bezerras,planejado,,producao/bovinocultura-leite/bezerras/interacao-humano-animal,33
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Indicadores comportamentais,Comportamentos que ajudam a avaliar o bem-estar,planejado,,producao/bovinocultura-leite/bezerras/indicadores-comportamentais,34
+Criação de Animais > Bovinocultura de Leite a Pasto > Bezerras,Crescimento e desenvolvimento,Medir e acompanhar o crescimento,planejado,,producao/bovinocultura-leite/bezerras/crescimento,35
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Metas de crescimento e idade ao primeiro parto,Definir metas de crescimento até o primeiro parto,planejado,,producao/bovinocultura-leite/novilhas/metas-crescimento,36
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Alimentação de novilhas,Alimentar novilhas a pasto,planejado,,producao/bovinocultura-leite/novilhas/alimentacao,37
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Manejo sanitário,Plano sanitário da recria,planejado,,producao/bovinocultura-leite/novilhas/sanidade,38
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Comportamento e bem-estar,Comportamento e bem-estar de novilhas,planejado,,producao/bovinocultura-leite/novilhas/comportamento,39
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Seleção para reposição,Escolher novilhas para reposição,planejado,,producao/bovinocultura-leite/novilhas/selecao,40
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Integração ao rebanho adulto,Introduzir novilhas no rebanho adulto,planejado,,producao/bovinocultura-leite/novilhas/integracao-rebanho,41
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Monitoramento de condição corporal,Avaliar a condição corporal na recria,planejado,,producao/bovinocultura-leite/novilhas/condicao-corporal,42
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Redução da idade ao primeiro parto,Quando e como antecipar o primeiro parto,planejado,,producao/bovinocultura-leite/novilhas/idade-primeiro-parto,43
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Pastoreio específico,Manejo do pastoreio para novilhas,planejado,,producao/bovinocultura-leite/novilhas/pastoreio,44
+Criação de Animais > Bovinocultura de Leite a Pasto > Novilhas,Manejo reprodutivo,Preparar e conduzir a reprodução das novilhas,planejado,,producao/bovinocultura-leite/novilhas/manejo-reprodutivo,45
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Bem-estar e comportamento,Avaliar e promover o bem-estar das vacas,planejado,,producao/bovinocultura-leite/vacas-adultas/bem-estar,46
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Saúde: doenças metabólicas e infecciosas,Principais doenças e sua prevenção,planejado,,producao/bovinocultura-leite/vacas-adultas/saude,47
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Nutrição da vaca em lactação,Alimentar a vaca em cada fase da lactação,planejado,,producao/bovinocultura-leite/vacas-adultas/nutricao-lactacao,48
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Manejo de vacas em lactação,Organizar o manejo do lote em lactação,planejado,,producao/bovinocultura-leite/vacas-adultas/manejo-lactacao,49
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Conforto térmico e sombreamento,Sombra e outras formas de conforto térmico,planejado,,producao/bovinocultura-leite/vacas-adultas/conforto-termico,50
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Longevidade e descarte voluntário,Vida produtiva da vaca e decisões de descarte,planejado,,producao/bovinocultura-leite/vacas-adultas/longevidade-descarte,51
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Leiteiras,Monitoramento de condição corporal,Avaliar a condição corporal ao longo do ciclo,planejado,,producao/bovinocultura-leite/vacas-adultas/condicao-corporal,52
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Período seco: importância e duração,Função e duração do período seco,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/periodo-seco,53
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Nutrição da vaca seca,Alimentar a vaca seca,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/nutricao,54
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Manejo de transição,Cuidados nas semanas em torno do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/transicao,55
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Preparação para o parto,Preparar a vaca e o local do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/preparacao-parto,56
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Monitoramento do parto,Acompanhar o parto e saber quando intervir,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/monitoramento-parto,57
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Programação fetal,Como as condições da gestação se relacionam com a vida da cria,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/programacao-fetal,58
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Cuidados pós-parto,Cuidados com a vaca depois do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/pos-parto,59
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Transtornos metabólicos,Reconhecer e prevenir transtornos metabólicos,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/transtornos-metabolicos,60
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Retenção de placenta,"Causas, prevenção e conduta na retenção de placenta",planejado,,producao/bovinocultura-leite/vaca-prenha-seca/retencao-placenta,61
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Reinício da lactação,Começar bem a nova lactação,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/reinicio-lactacao,62
+Criação de Animais > Bovinocultura de Leite a Pasto > Vacas Prenhas e Secas,Manejo da vaca recém-parida,Acompanhar a vaca nos primeiros dias depois do parto,planejado,,producao/bovinocultura-leite/vaca-prenha-seca/recem-parida,63
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Papel do touro no sistema,Funções do touro no rebanho leiteiro a pasto,planejado,,producao/bovinocultura-leite/touro/papel,64
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Seleção e avaliação genética,Escolher touros e ler avaliações genéticas,planejado,,producao/bovinocultura-leite/touro/selecao-genetica,65
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Comportamento e bem-estar,"Comportamento, bem-estar e segurança no trato com touros",planejado,,producao/bovinocultura-leite/touro/comportamento,66
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Nutrição e condição corporal,Alimentação e condição corporal do touro,planejado,,producao/bovinocultura-leite/touro/nutricao,67
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Saúde e manejo sanitário,Plano sanitário do touro,planejado,,producao/bovinocultura-leite/touro/saude,68
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Instalações e manejo,Instalações e manejo seguro,planejado,,producao/bovinocultura-leite/touro/instalacoes,69
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,"Manejo reprodutivo (libido, estação de monta)","Libido, estação de monta e relação touro:vaca",planejado,,producao/bovinocultura-leite/touro/manejo-reprodutivo,70
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Avaliação andrológica,O exame andrológico e como ler o resultado,planejado,,producao/bovinocultura-leite/touro/andrologica,71
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Coleta e processamento de sêmen,"Coletar, avaliar e processar sêmen",planejado,,producao/bovinocultura-leite/touro/semen,72
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Touro de repasse,Uso do touro de repasse após a inseminação,planejado,,producao/bovinocultura-leite/touro/repasse,73
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Integração ao rebanho,Introduzir o touro no rebanho,planejado,,producao/bovinocultura-leite/touro/integracao-rebanho,74
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Touro em sistemas silvipastoris,Manejo do touro em áreas com árvores,planejado,,producao/bovinocultura-leite/touro/silvipastoril,75
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Descarte e longevidade,Critérios de descarte e vida útil,planejado,,producao/bovinocultura-leite/touro/descarte,76
+Criação de Animais > Bovinocultura de Leite a Pasto > Touro,Registro genealógico,Registro genealógico e documentação,planejado,,producao/bovinocultura-leite/touro/registro,77
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Boas práticas de ordenha,"As boas práticas da ordenha, do preparo à limpeza",planejado,,producao/bovinocultura-leite/ordenha/boas-praticas,78
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Preparação do úbere e higiene,Preparar e higienizar o úbere e os tetos,planejado,,producao/bovinocultura-leite/ordenha/preparacao-ubere,79
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Rotina de ordenha,Organizar a sequência e os horários da ordenha,planejado,,producao/bovinocultura-leite/ordenha/rotina,80
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Equipamentos de ordenha,"Escolher, usar e manter os equipamentos",planejado,,producao/bovinocultura-leite/ordenha/equipamentos,81
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,"Qualidade do leite (CCS, CBT)",Entender e melhorar CCS e CBT,planejado,,producao/bovinocultura-leite/ordenha/qualidade-leite,82
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Mastite: prevenção e controle,"Reconhecer, prevenir e controlar a mastite",planejado,,producao/bovinocultura-leite/ordenha/mastite,83
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Ordenha em sistemas a pasto,Ordenhar perto do pasto e em estruturas móveis,planejado,,producao/bovinocultura-leite/ordenha/ordenha-a-pasto,84
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Bem-estar na ordenha,Bem-estar da vaca e do ordenhador,planejado,,producao/bovinocultura-leite/ordenha/bem-estar,85
+Criação de Animais > Bovinocultura de Leite a Pasto > Manejo de Ordenha,Manejo de primíparas na ordenha,Acostumar e conduzir primíparas na ordenha,planejado,,producao/bovinocultura-leite/ordenha/primiparas,86
+Infraestrutura e Equipamentos,Cercas permanentes e temporárias,Escolher e construir cercas fixas e móveis,planejado,,infraestrutura/cercas,1
+Infraestrutura e Equipamentos,Cerca elétrica: instalação e solução de problemas,"Instalar, testar e consertar a cerca elétrica",planejado,,infraestrutura/cerca-eletrica,2
+Infraestrutura e Equipamentos,Sistemas de água para pastoreio rotativo,Levar água a todos os piquetes,planejado,,infraestrutura/agua-pastoreio-rotativo,3
+Infraestrutura e Equipamentos,Bebedouros de baixo custo,Construir bebedouros com materiais acessíveis,planejado,,infraestrutura/bebedouros-baixo-custo,4
+Infraestrutura e Equipamentos,Estruturas de sombra,Estruturas fixas e móveis de sombra,planejado,,infraestrutura/estruturas-sombra,5
+Infraestrutura e Equipamentos,Corredores de manejo,Planejar corredores para animais e pessoas,planejado,,infraestrutura/corredores,6
+Infraestrutura e Equipamentos,Sala de ordenha e curral de espera,Projetar a sala de ordenha e o curral de espera,planejado,,infraestrutura/sala-ordenha,7
+Infraestrutura e Equipamentos,Monitoramento remoto,Sensores e câmeras para acompanhar à distância,planejado,,infraestrutura/monitoramento-remoto,8
+Infraestrutura e Equipamentos,Equipamentos de avaliação de solo,Equipamentos simples para avaliar o solo,planejado,,infraestrutura/equipamentos-solo,9
+Infraestrutura e Equipamentos,Carrinho de ordenha móvel,Montar um carrinho de ordenha móvel,planejado,,infraestrutura/carrinho-ordenha,10
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Coleiras com GPS para cada vaca,Localizar cada vaca com coleiras de GPS,planejado,,infraestrutura/tecnologias-pastoreio/coleiras-gps,11
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Torre de transmissão da localização,Receber e transmitir a localização do rebanho,planejado,,infraestrutura/tecnologias-pastoreio/torre-transmissao,12
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Porteiras automáticas,Abrir e fechar porteiras de forma automática,planejado,,infraestrutura/tecnologias-pastoreio/porteiras-automaticas,13
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Sinal sonoro para a troca de piquete,Treinar o rebanho a trocar de piquete com som,planejado,,infraestrutura/tecnologias-pastoreio/sinal-sonoro,14
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Bebedouro central automático para quatro piquetes,Um bebedouro automático para quatro piquetes,planejado,,infraestrutura/tecnologias-pastoreio/bebedouro-central,15
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Esvaziamento automático de bebedouros,Esvaziar bebedouros de forma automática,planejado,,infraestrutura/tecnologias-pastoreio/esvaziamento-bebedouros,16
+Infraestrutura e Equipamentos > Tecnologias para o Manejo do Pastoreio,Avaliação da pastagem por drone de voo baixo,Avaliar a pastagem com drone em voo baixo,planejado,,infraestrutura/tecnologias-pastoreio/drone-monitoramento,17
+"Gestão, Economia e Sociedade",Planejamento da propriedade,Planejar a propriedade como um todo,planejado,,gestao/planejamento-propriedade,1
+"Gestão, Economia e Sociedade",Administração e gestão de pessoas,Administrar a propriedade e as relações de trabalho,planejado,,gestao/administracao,2
+"Gestão, Economia e Sociedade",Economia e comercialização,"Custos, renda e venda da produção",planejado,,gestao/economia,3
+"Gestão, Economia e Sociedade",Cadeias curtas e mercados diferenciados,Vender direto e em mercados diferenciados,planejado,,gestao/cadeias-curtas,4
+"Gestão, Economia e Sociedade","Políticas públicas, crédito e PRONAF",Programas públicos e crédito para a produção familiar,planejado,,gestao/politicas-publicas,5
+"Gestão, Economia e Sociedade","Educação, extensão rural e socialização do conhecimento",Aprender e ensinar com produtores e comunidades,planejado,,gestao/extensao,6
+"Gestão, Economia e Sociedade",Transição agroecológica e sucessão familiar,Fazer a transição agroecológica e preparar a sucessão,planejado,,gestao/transicao,7
+"Gestão, Economia e Sociedade",Ciência cidadã e coprodução de conhecimento,Produzir conhecimento junto com quem está no campo,planejado,,gestao/ciencia-cidada,8
